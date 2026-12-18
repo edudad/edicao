@@ -1,0 +1,23 @@
+# Google AI (Gemini, Imagen, Veo)
+google-genai>=1.0.0
+
+# Free Neural Text-to-Speech (pt-BR with word timestamps)
+edge-tts>=7.0.0
+
+# Local AI Transcription (word-level timestamps for auto-subtitles & smart cuts)
+faster-whisper>=1.1.0
+
+# Video, Audio & Image Processing
+moviepy>=2.1.0
+pillow>=11.0.0
+numpy>=2.0.0
+scipy>=1.14.0
+pydub>=0.25.1
+audioop-lts>=0.2.1
+
+# Media & Utilities
+yt-dlp>=2025.1.0
+requests>=2.32.0
+python-dotenv>=1.0.1
+rich>=13.9.0
+pydantic>=2.9.0

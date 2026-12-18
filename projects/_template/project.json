@@ -1,0 +1,39 @@
+{
+  "category": "Celulares",
+  "eyebrow": "COMPARAÇÕES EM ALTA",
+  "productA": "Apple iPhone 17",
+  "productB": "Apple iPhone 17 Pro Max",
+  "initialA": "17",
+  "initialB": "PM",
+  "subtitle": "Compare especificações técnicas e veja qual leva vantagem em cada detalhe.",
+  "specs": [
+    {
+      "label": "Tela",
+      "valueA": "6.3\" OLED 120Hz",
+      "valueB": "6.9\" OLED 120Hz",
+      "winner": "B"
+    },
+    {
+      "label": "Câmera Principal",
+      "valueA": "48 MP Dual",
+      "valueB": "48 MP Pro + Zoom 5x",
+      "winner": "B"
+    },
+    {
+      "label": "Bateria",
+      "valueA": "Até 22h vídeo",
+      "valueB": "Até 33h vídeo",
+      "winner": "B"
+    },
+    {
+      "label": "Custo-Benefício",
+      "valueA": "Mais acessível",
+      "valueB": "Linha Premium",
+      "winner": "A"
+    }
+  ],
+  "verdictTitle": "Qual escolher?",
+  "verdictText": "Vá de iPhone 17 se quer leveza e melhor custo-benefício; escolha o Pro Max se prioriza bateria máxima e zoom óptico.",
+  "ctaUrl": "comparadois.com.br",
+  "narration": "iPhone 17 ou iPhone 17 Pro Max? Vamos direto ao ponto. O Pro Max vence em tela maior, zoom óptico de cinco vezes e bateria para o dia inteiro. Já o iPhone 17 entrega o melhor custo-benefício com muito mais leveza. Compare todos os detalhes em comparadois.com.br."
+}

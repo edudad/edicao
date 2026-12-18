@@ -1,0 +1,50 @@
+---
+name: remotion-motion-graphics
+description: >-
+  Use this skill to create, customize, preview, or render programmatic React/Remotion
+  motion graphics following the official Comparadois Shorts 9:16 layout: 35/65 split-screen
+  opening hook (hook B-roll top 35% / creator's real recorded video bottom 65%), flipping
+  to 65/35 (Comparadois site top 65% / contextual B-rolls bottom 35%) with Whisper-synced
+  captions, plus the reusable CTA outro composition.
+---
+
+# Estúdio de Motion Graphics (Remotion) — Padrão Oficial Comparadois
+
+O estúdio fica em `d:\Projetos\edicao\studio` e importa automaticamente os tokens de `brand/theme.json`.
+
+## Layout Padrão Oficial de Shorts 9:16 (`1080x1920`, 30fps)
+Use [ShortsIphone17RealFinal.tsx](../../../studio/src/ShortsIphone17RealFinal.tsx) como base estrutural aplicando sempre esta sequência exata:
+
+1. **Abertura / Gancho (`0s` até o fim do vídeo gravado — Proporção 35% / 65%):**
+   - **Topo (`35%`, `height: 634px`, card arredondado `34px`):** B-roll animado ilustrando a pergunta gancho (ex.: diferença de preço, destaque técnico ou duelo visual).
+   - **Base (`65%`, `height: 1190px`, card arredondado `34px`):** Vídeo **real gravado e tratado** do criador (`OffthreadVideo`, `objectFit: 'cover'`, `objectPosition: 'center center'`). **Proibido** gerar avatar em vídeo IA ou usar bolha flutuante.
+   - **Legendas:** Centralizadas na divisória entre os dois painéis (`top: 684px`).
+2. **Desenvolvimento (após o gancho até o veredito — Proporção 65% / 35%):**
+   - Transição suave (`0,40s`, `Easing.inOut(Easing.cubic)`) invertendo as alturas:
+     - **Topo (`65%`, `height: 1190px`):** Navegação interativa completa no site `comparadois.com.br` (`🔒 comparadois.com.br/...`, header `vs Comparadois`, cards de preço `MENOR PREÇO`, placar azul `#0071e3` vs laranja `#ff7a1a`, `TouchCursor` clicando em *"Mostrar só diferenças"*, tabela técnica com `✓` verde `#eaf8ef`/`#0f5a2a`, nota de custo-benefício e veredito `Qual escolher?`).
+     - **Base (`35%`, `height: 634px`):** **B-rolls contextuais animados** ilustrando cada argumento narrado (preço/economia, câmera/chip, bateria, tela, custo-benefício).
+   - **Áudio:** Voz clonada oficial (`voice_jpe9hji9h37c`) via Gemini TTS.
+   - **Legendas:** Acompanham a divisória (`top: 1240px`), pílula `#181b22` com palavra ativa em `#4da3ff`, lidas de `voice_full.words.json`.
+3. **Encerramento Reutilizável (NÃO renderizar de novo a cada vídeo):**
+   - A composição da vinheta final já existe em [OutroComparadois9x16.tsx](../../../studio/src/OutroComparadois9x16.tsx) e está pré-renderizada em `assets/outros/outro_comparadois_9x16.mp4`.
+   - Renderize cada novo Short até o final do veredito e anexe a vinheta com `pipeline/concat_outro.py`.
+
+## Comandos Principais (executar dentro de `studio/`)
+- **Preview interativo:** `npm run dev`
+- **Renderizar vídeo principal (sem outro):**
+  ```powershell
+  npx remotion render src/index.ts <CompositionId> 'd:\Projetos\edicao\projects\<slug>\work\main_body.mp4' --timeout=60000 --concurrency=4
+  ```
+- **Anexar vinheta final oficial:**
+  ```powershell
+  & 'd:\Projetos\edicao\.venv\Scripts\python.exe' d:\Projetos\edicao\pipeline\concat_outro.py 'd:\Projetos\edicao\projects\<slug>\work\main_body.mp4' 'd:\Projetos\edicao\exports\<slug>_shorts_final.mp4'
+  ```
+- **Gerar frame PNG de validação:**
+  ```powershell
+  npx remotion still src/index.ts <CompositionId> 'd:\Projetos\edicao\exports\thumb.png' --frame=45
+  ```
+
+## Regras Obrigatórias
+1. Importe cores e raios de `studio/src/theme.ts` (`LIGHT`, `DARK`, `RADIUS`).
+2. Carregue `Inter` via `@remotion/google-fonts/Inter` e salve fotos/áudios/vídeos locais em `studio/public/<slug>/` referenciados com `staticFile()`.
+3. Registre toda nova composição em `studio/src/Root.tsx`.

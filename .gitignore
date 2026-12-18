@@ -1,0 +1,50 @@
+# Environments & Secrets (NEVER commit .env!)
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Remotion
+studio/node_modules/
+studio/.remotion/
+studio/out/
+
+# Local AI Models (heavy binaries)
+models/
+
+# Personal Voice Samples, Consent Recordings & Webcam Reference Photos (Privacy)
+assets/voice/
+assets/avatars/ref/
+assets/avatars/meu_avatar/
+assets/avatars/avatar_*.jpg
+studio/public/avatar_oficial.jpg
+
+# Heavy Media, Raw Footage, Intermediate Work & Rendered Exports
+footage/raw/*
+!footage/raw/.gitkeep
+footage/broll/*
+!footage/broll/.gitkeep
+footage/audio/*
+!footage/audio/.gitkeep
+exports/*
+!exports/.gitkeep
+projects/*/work/
+assets/outros/outro_preview.png
+
+# Ignore all generated media by default
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.ass
+
+# Keep ONLY the official lightweight reusable Comparadois CTA outro
+!assets/outros/outro_comparadois_9x16.mp4
+!assets/outros/outro_comparadois_9x16.mp3
+!studio/public/outros/outro_comparadois_9x16.mp3
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,687 @@
+[
+  {
+    "word": "Espera",
+    "start": 0.0,
+    "end": 0.2
+  },
+  {
+    "word": "aí,",
+    "start": 0.2,
+    "end": 0.32
+  },
+  {
+    "word": "se",
+    "start": 0.6,
+    "end": 0.74
+  },
+  {
+    "word": "pagaria",
+    "start": 0.74,
+    "end": 1.2
+  },
+  {
+    "word": "mais",
+    "start": 1.2,
+    "end": 1.42
+  },
+  {
+    "word": "de",
+    "start": 1.42,
+    "end": 1.62
+  },
+  {
+    "word": "R",
+    "start": 1.62,
+    "end": 2.02
+  },
+  {
+    "word": "$4",
+    "start": 2.02,
+    "end": 2.02
+  },
+  {
+    "word": ".000",
+    "start": 2.02,
+    "end": 2.42
+  },
+  {
+    "word": "a",
+    "start": 2.42,
+    "end": 2.88
+  },
+  {
+    "word": "mais",
+    "start": 2.88,
+    "end": 3.14
+  },
+  {
+    "word": "no",
+    "start": 3.14,
+    "end": 3.26
+  },
+  {
+    "word": "iPhone",
+    "start": 3.26,
+    "end": 3.42
+  },
+  {
+    "word": "17",
+    "start": 3.42,
+    "end": 3.98
+  },
+  {
+    "word": "Pro",
+    "start": 3.98,
+    "end": 4.2
+  },
+  {
+    "word": "Max,",
+    "start": 4.2,
+    "end": 4.56
+  },
+  {
+    "word": "sendo",
+    "start": 4.82,
+    "end": 5.04
+  },
+  {
+    "word": "que",
+    "start": 5.04,
+    "end": 5.2
+  },
+  {
+    "word": "a",
+    "start": 5.2,
+    "end": 5.34
+  },
+  {
+    "word": "tela",
+    "start": 5.34,
+    "end": 5.5
+  },
+  {
+    "word": "já",
+    "start": 5.5,
+    "end": 5.74
+  },
+  {
+    "word": "é",
+    "start": 5.74,
+    "end": 5.94
+  },
+  {
+    "word": "120",
+    "start": 5.94,
+    "end": 6.18
+  },
+  {
+    "word": "Hz",
+    "start": 6.18,
+    "end": 6.6
+  },
+  {
+    "word": "nos",
+    "start": 6.6,
+    "end": 6.84
+  },
+  {
+    "word": "dois,",
+    "start": 6.84,
+    "end": 7.14
+  },
+  {
+    "word": "bora",
+    "start": 7.66,
+    "end": 7.94
+  },
+  {
+    "word": "tirar",
+    "start": 7.94,
+    "end": 8.14
+  },
+  {
+    "word": "a",
+    "start": 8.14,
+    "end": 8.28
+  },
+  {
+    "word": "prova",
+    "start": 8.28,
+    "end": 8.5
+  },
+  {
+    "word": "aqui",
+    "start": 8.5,
+    "end": 8.68
+  },
+  {
+    "word": "no",
+    "start": 8.68,
+    "end": 8.76
+  },
+  {
+    "word": "compara",
+    "start": 8.76,
+    "end": 9.06
+  },
+  {
+    "word": "-dois.",
+    "start": 9.06,
+    "end": 9.48
+  },
+  {
+    "word": "Olha",
+    "start": 10.1,
+    "end": 10.4
+  },
+  {
+    "word": "o",
+    "start": 10.4,
+    "end": 10.52
+  },
+  {
+    "word": "preço.",
+    "start": 10.52,
+    "end": 10.66
+  },
+  {
+    "word": "O",
+    "start": 11.1,
+    "end": 11.2
+  },
+  {
+    "word": "iPhone",
+    "start": 11.2,
+    "end": 11.4
+  },
+  {
+    "word": "17",
+    "start": 11.4,
+    "end": 12.0
+  },
+  {
+    "word": "sai",
+    "start": 12.0,
+    "end": 12.26
+  },
+  {
+    "word": "por",
+    "start": 12.26,
+    "end": 12.46
+  },
+  {
+    "word": "R",
+    "start": 12.46,
+    "end": 12.6
+  },
+  {
+    "word": "$5",
+    "start": 12.6,
+    "end": 12.66
+  },
+  {
+    "word": ".909,",
+    "start": 12.66,
+    "end": 13.82
+  },
+  {
+    "word": "enquanto",
+    "start": 13.96,
+    "end": 14.28
+  },
+  {
+    "word": "o",
+    "start": 14.28,
+    "end": 14.46
+  },
+  {
+    "word": "Pro",
+    "start": 14.46,
+    "end": 14.58
+  },
+  {
+    "word": "Max",
+    "start": 14.58,
+    "end": 14.96
+  },
+  {
+    "word": "já",
+    "start": 14.96,
+    "end": 15.14
+  },
+  {
+    "word": "pula",
+    "start": 15.14,
+    "end": 15.36
+  },
+  {
+    "word": "para",
+    "start": 15.36,
+    "end": 15.52
+  },
+  {
+    "word": "mais",
+    "start": 15.52,
+    "end": 15.78
+  },
+  {
+    "word": "de",
+    "start": 15.78,
+    "end": 15.9
+  },
+  {
+    "word": "R",
+    "start": 15.9,
+    "end": 15.98
+  },
+  {
+    "word": "$10",
+    "start": 15.98,
+    "end": 15.98
+  },
+  {
+    "word": ".000.",
+    "start": 15.98,
+    "end": 16.9
+  },
+  {
+    "word": "Descendo",
+    "start": 16.96,
+    "end": 17.32
+  },
+  {
+    "word": "para",
+    "start": 17.32,
+    "end": 17.48
+  },
+  {
+    "word": "o",
+    "start": 17.48,
+    "end": 17.54
+  },
+  {
+    "word": "placar,",
+    "start": 17.54,
+    "end": 17.9
+  },
+  {
+    "word": "beleza,",
+    "start": 18.14,
+    "end": 18.38
+  },
+  {
+    "word": "o",
+    "start": 18.78,
+    "end": 18.8
+  },
+  {
+    "word": "Pro",
+    "start": 18.8,
+    "end": 18.92
+  },
+  {
+    "word": "Max",
+    "start": 18.92,
+    "end": 19.2
+  },
+  {
+    "word": "ganha",
+    "start": 19.2,
+    "end": 19.5
+  },
+  {
+    "word": "em",
+    "start": 19.5,
+    "end": 19.58
+  },
+  {
+    "word": "5",
+    "start": 19.58,
+    "end": 19.88
+  },
+  {
+    "word": "de",
+    "start": 19.88,
+    "end": 20.02
+  },
+  {
+    "word": "7",
+    "start": 20.02,
+    "end": 20.26
+  },
+  {
+    "word": "pontos.",
+    "start": 20.26,
+    "end": 20.6
+  },
+  {
+    "word": "Vem",
+    "start": 21.08,
+    "end": 21.14
+  },
+  {
+    "word": "com",
+    "start": 21.14,
+    "end": 21.28
+  },
+  {
+    "word": "12",
+    "start": 21.28,
+    "end": 21.6
+  },
+  {
+    "word": "GB",
+    "start": 21.6,
+    "end": 21.84
+  },
+  {
+    "word": "de",
+    "start": 21.84,
+    "end": 22.02
+  },
+  {
+    "word": "RAM,",
+    "start": 22.02,
+    "end": 22.24
+  },
+  {
+    "word": "3",
+    "start": 22.52,
+    "end": 22.68
+  },
+  {
+    "word": "câmeras",
+    "start": 22.68,
+    "end": 23.34
+  },
+  {
+    "word": "e",
+    "start": 23.34,
+    "end": 23.6
+  },
+  {
+    "word": "uma",
+    "start": 23.6,
+    "end": 23.7
+  },
+  {
+    "word": "bateria",
+    "start": 23.7,
+    "end": 24.14
+  },
+  {
+    "word": "bem",
+    "start": 24.14,
+    "end": 24.42
+  },
+  {
+    "word": "maior,",
+    "start": 24.42,
+    "end": 24.74
+  },
+  {
+    "word": "de",
+    "start": 24.92,
+    "end": 25.04
+  },
+  {
+    "word": "R",
+    "start": 25.04,
+    "end": 25.14
+  },
+  {
+    "word": "$4",
+    "start": 25.14,
+    "end": 25.38
+  },
+  {
+    "word": ".800",
+    "start": 25.38,
+    "end": 26.0
+  },
+  {
+    "word": "mAh.",
+    "start": 26.0,
+    "end": 26.76
+  },
+  {
+    "word": "Só",
+    "start": 27.33,
+    "end": 27.64
+  },
+  {
+    "word": "que",
+    "start": 27.64,
+    "end": 27.78
+  },
+  {
+    "word": "o",
+    "start": 27.78,
+    "end": 27.84
+  },
+  {
+    "word": "iPhone",
+    "start": 27.84,
+    "end": 28.04
+  },
+  {
+    "word": "17",
+    "start": 28.04,
+    "end": 28.58
+  },
+  {
+    "word": "tem",
+    "start": 28.58,
+    "end": 28.9
+  },
+  {
+    "word": "a",
+    "start": 28.9,
+    "end": 29.0
+  },
+  {
+    "word": "mesma",
+    "start": 29.0,
+    "end": 29.36
+  },
+  {
+    "word": "tela",
+    "start": 29.36,
+    "end": 29.72
+  },
+  {
+    "word": "OLED,",
+    "start": 29.72,
+    "end": 30.04
+  },
+  {
+    "word": "é",
+    "start": 30.44,
+    "end": 30.58
+  },
+  {
+    "word": "bem",
+    "start": 30.58,
+    "end": 30.8
+  },
+  {
+    "word": "mais",
+    "start": 30.8,
+    "end": 30.98
+  },
+  {
+    "word": "leve",
+    "start": 30.98,
+    "end": 31.22
+  },
+  {
+    "word": "na",
+    "start": 31.22,
+    "end": 31.36
+  },
+  {
+    "word": "mão",
+    "start": 31.36,
+    "end": 31.58
+  },
+  {
+    "word": "e",
+    "start": 31.58,
+    "end": 31.94
+  },
+  {
+    "word": "sai",
+    "start": 31.94,
+    "end": 32.08
+  },
+  {
+    "word": "41",
+    "start": 32.08,
+    "end": 32.6
+  },
+  {
+    "word": "%",
+    "start": 32.6,
+    "end": 33.06
+  },
+  {
+    "word": "mais",
+    "start": 33.06,
+    "end": 33.32
+  },
+  {
+    "word": "barato.",
+    "start": 33.32,
+    "end": 33.74
+  },
+  {
+    "word": "No",
+    "start": 34.06,
+    "end": 34.18
+  },
+  {
+    "word": "custo",
+    "start": 34.18,
+    "end": 34.46
+  },
+  {
+    "word": "-benefício,",
+    "start": 34.46,
+    "end": 35.0
+  },
+  {
+    "word": "não",
+    "start": 35.16,
+    "end": 35.28
+  },
+  {
+    "word": "deu",
+    "start": 35.28,
+    "end": 35.4
+  },
+  {
+    "word": "nem",
+    "start": 35.4,
+    "end": 35.54
+  },
+  {
+    "word": "chance,",
+    "start": 35.54,
+    "end": 35.88
+  },
+  {
+    "word": "9",
+    "start": 36.2,
+    "end": 36.44
+  },
+  {
+    "word": ".3",
+    "start": 36.44,
+    "end": 37.06
+  },
+  {
+    "word": "contra",
+    "start": 37.06,
+    "end": 37.5
+  },
+  {
+    "word": "6",
+    "start": 37.5,
+    "end": 37.88
+  },
+  {
+    "word": ".2.",
+    "start": 37.88,
+    "end": 38.42
+  },
+  {
+    "word": "Curtiu?",
+    "start": 39.02,
+    "end": 39.5
+  },
+  {
+    "word": "Para",
+    "start": 39.88,
+    "end": 39.96
+  },
+  {
+    "word": "comparar",
+    "start": 39.96,
+    "end": 40.36
+  },
+  {
+    "word": "qualquer",
+    "start": 40.36,
+    "end": 40.52
+  },
+  {
+    "word": "celular",
+    "start": 40.52,
+    "end": 40.9
+  },
+  {
+    "word": "rapidinho",
+    "start": 40.9,
+    "end": 41.48
+  },
+  {
+    "word": "assim,",
+    "start": 41.48,
+    "end": 41.68
+  },
+  {
+    "word": "entra",
+    "start": 41.98,
+    "end": 42.1
+  },
+  {
+    "word": "lá",
+    "start": 42.1,
+    "end": 42.3
+  },
+  {
+    "word": "no",
+    "start": 42.3,
+    "end": 42.4
+  },
+  {
+    "word": "compara",
+    "start": 42.4,
+    "end": 42.72
+  },
+  {
+    "word": "-dois",
+    "start": 42.72,
+    "end": 42.98
+  },
+  {
+    "word": ".com",
+    "start": 42.98,
+    "end": 43.36
+  },
+  {
+    "word": ".br.",
+    "start": 43.36,
+    "end": 43.82
+  }
+]

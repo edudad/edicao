@@ -1,0 +1,146 @@
+{
+  "brand": {
+    "name": "Comparadois",
+    "url": "https://www.comparadois.com.br",
+    "tagline": "Compare dois produtos. Escolha com clareza.",
+    "language": "pt-BR",
+    "tone": "Direto, objetivo, prático, analítico e focado em clareza (estilo Apple clean tech)"
+  },
+  "colors": {
+    "light": {
+      "bg": "#f3f5f9",
+      "surface": "#ffffff",
+      "surface2": "#f5f5f7",
+      "surface3": "#ececf0",
+      "glass": "#fbfbfdb8",
+      "primary": "#0071e3",
+      "primaryHover": "#0077ed",
+      "primarySoft": "#eaf3ff",
+      "onPrimary": "#ffffff",
+      "heroBg": "#0b4a94",
+      "heroBorder": "#083a75",
+      "heroTitle": "#ffffff",
+      "heroSub": "#dbeafe",
+      "sectionCompareBg": "#edf3fc",
+      "sectionCompareBorder": "#d6e4f8",
+      "sectionDealsBg": "#eaf7ef",
+      "sectionDealsBorder": "#c4e8d2",
+      "ink": "#1d1d1f",
+      "ink2": "#424245",
+      "muted": "#6e6e73",
+      "line": "#e8e8ed",
+      "lineStrong": "#d2d2d7",
+      "win": "#1d9b4a",
+      "winSoft": "#eaf8ef",
+      "winInk": "#0f5a2a",
+      "danger": "#d70015",
+      "dangerSoft": "#fff0f1",
+      "dangerInk": "#8a0010",
+      "star": "#f5a000",
+      "heart": "#e0245e",
+      "dockBg": "#181b22",
+      "dockBorder": "#2d3340",
+      "dockInk": "#f5f7fa",
+      "dockMuted": "#9aa3b2",
+      "dockCta": "#0a84ff"
+    },
+    "dark": {
+      "bg": "#0b0b0f",
+      "surface": "#17171c",
+      "surface2": "#202026",
+      "surface3": "#2b2b33",
+      "glass": "#0b0b0fb8",
+      "primary": "#4da3ff",
+      "primaryHover": "#6cb3ff",
+      "primarySoft": "#14263d",
+      "onPrimary": "#00172e",
+      "heroBg": "#102a4c",
+      "heroBorder": "#1f477a",
+      "heroTitle": "#ffffff",
+      "heroSub": "#bdd8fa",
+      "sectionCompareBg": "#111b2b",
+      "sectionCompareBorder": "#203452",
+      "ink": "#f5f5f7",
+      "ink2": "#d2d2d7",
+      "muted": "#a1a1a6",
+      "line": "#2a2a31",
+      "lineStrong": "#3b3b44",
+      "win": "#34c759",
+      "winSoft": "#12301d",
+      "winInk": "#7ee09a",
+      "danger": "#ff6b78",
+      "dangerSoft": "#3a1318",
+      "dangerInk": "#ffb3ba"
+    }
+  },
+  "typography": {
+    "fontFamily": "Inter, 'SF Pro Display', 'Segoe UI', Roboto, system-ui, sans-serif",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "extrabold": 800
+    },
+    "letterSpacing": {
+      "tight": "-0.035em",
+      "title": "-0.022em",
+      "product": "-0.01em",
+      "eyebrow": "0.05em"
+    }
+  },
+  "layout": {
+    "radius": {
+      "sm": 10,
+      "md": 14,
+      "lg": 22,
+      "xl": 30,
+      "pill": 999
+    },
+    "shadows": {
+      "card": "0 4px 20px rgba(0, 0, 0, 0.08)",
+      "elevated": "0 18px 44px rgba(0, 0, 0, 0.14)"
+    },
+    "motion": {
+      "easing": [0.22, 1, 0.36, 1],
+      "defaultDurationSec": 0.35,
+      "springConfig": {
+        "damping": 200,
+        "stiffness": 180,
+        "mass": 0.8
+      }
+    }
+  },
+  "videoFormats": {
+    "youtube": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "aspectRatio": "16:9"
+    },
+    "shorts": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "aspectRatio": "9:16"
+    },
+    "square": {
+      "width": 1080,
+      "height": 1080,
+      "fps": 30,
+      "aspectRatio": "1:1"
+    }
+  },
+  "captions": {
+    "fontName": "Inter",
+    "fontSize16x9": 58,
+    "fontSize9x16": 72,
+    "primaryColor": "#ffffff",
+    "highlightColor": "#0a84ff",
+    "winnerHighlightColor": "#34c759",
+    "backgroundColor": "#181b22",
+    "outlineColor": "#0b0b0f",
+    "outlineWidth": 3,
+    "maxWordsPerLine": 4
+  }
+}

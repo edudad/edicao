@@ -1,0 +1,670 @@
+{
+  "voice": "pt-BR-FranciscaNeural",
+  "words": [
+    {
+      "word": "Peraí",
+      "start": 0.094,
+      "end": 0.478
+    },
+    {
+      "word": "você",
+      "start": 0.664,
+      "end": 0.861
+    },
+    {
+      "word": "pagaria",
+      "start": 0.872,
+      "end": 1.289
+    },
+    {
+      "word": "mais",
+      "start": 1.3,
+      "end": 1.541
+    },
+    {
+      "word": "de",
+      "start": 1.552,
+      "end": 1.64
+    },
+    {
+      "word": "quatro",
+      "start": 1.651,
+      "end": 1.98
+    },
+    {
+      "word": "mil",
+      "start": 1.991,
+      "end": 2.144
+    },
+    {
+      "word": "reais",
+      "start": 2.155,
+      "end": 2.451
+    },
+    {
+      "word": "a",
+      "start": 2.462,
+      "end": 2.583
+    },
+    {
+      "word": "mais",
+      "start": 2.594,
+      "end": 2.868
+    },
+    {
+      "word": "no",
+      "start": 2.879,
+      "end": 2.956
+    },
+    {
+      "word": "iPhone",
+      "start": 2.967,
+      "end": 3.339
+    },
+    {
+      "word": "17 Pro",
+      "start": 3.35,
+      "end": 4.041
+    },
+    {
+      "word": "Max",
+      "start": 4.052,
+      "end": 4.458
+    },
+    {
+      "word": "sendo",
+      "start": 4.666,
+      "end": 4.962
+    },
+    {
+      "word": "que",
+      "start": 4.973,
+      "end": 5.05
+    },
+    {
+      "word": "a",
+      "start": 5.061,
+      "end": 5.127
+    },
+    {
+      "word": "tela",
+      "start": 5.138,
+      "end": 5.368
+    },
+    {
+      "word": "já",
+      "start": 5.379,
+      "end": 5.521
+    },
+    {
+      "word": "é",
+      "start": 5.532,
+      "end": 5.587
+    },
+    {
+      "word": "120 Hertz",
+      "start": 5.598,
+      "end": 6.629
+    },
+    {
+      "word": "nos",
+      "start": 6.64,
+      "end": 6.804
+    },
+    {
+      "word": "dois",
+      "start": 6.815,
+      "end": 7.21
+    },
+    {
+      "word": "Bora",
+      "start": 7.434,
+      "end": 7.697
+    },
+    {
+      "word": "tirar",
+      "start": 7.708,
+      "end": 7.961
+    },
+    {
+      "word": "a",
+      "start": 7.971,
+      "end": 8.026
+    },
+    {
+      "word": "prova",
+      "start": 8.037,
+      "end": 8.289
+    },
+    {
+      "word": "aqui",
+      "start": 8.3,
+      "end": 8.454
+    },
+    {
+      "word": "no",
+      "start": 8.465,
+      "end": 8.553
+    },
+    {
+      "word": "Comparadois",
+      "start": 8.564,
+      "end": 9.287
+    },
+    {
+      "word": "Olha",
+      "start": 9.518,
+      "end": 9.748
+    },
+    {
+      "word": "o",
+      "start": 9.759,
+      "end": 9.792
+    },
+    {
+      "word": "preço",
+      "start": 9.803,
+      "end": 10.197
+    },
+    {
+      "word": "o",
+      "start": 10.428,
+      "end": 10.472
+    },
+    {
+      "word": "iPhone",
+      "start": 10.482,
+      "end": 10.877
+    },
+    {
+      "word": "17 sai",
+      "start": 10.888,
+      "end": 11.656
+    },
+    {
+      "word": "por",
+      "start": 11.667,
+      "end": 11.798
+    },
+    {
+      "word": "cinco",
+      "start": 11.809,
+      "end": 12.138
+    },
+    {
+      "word": "mil",
+      "start": 12.149,
+      "end": 12.281
+    },
+    {
+      "word": "novecentos",
+      "start": 12.292,
+      "end": 12.73
+    },
+    {
+      "word": "e",
+      "start": 12.741,
+      "end": 12.829
+    },
+    {
+      "word": "nove",
+      "start": 12.84,
+      "end": 13.18
+    },
+    {
+      "word": "enquanto",
+      "start": 13.377,
+      "end": 13.728
+    },
+    {
+      "word": "o",
+      "start": 13.739,
+      "end": 13.772
+    },
+    {
+      "word": "Pro",
+      "start": 13.783,
+      "end": 13.947
+    },
+    {
+      "word": "Max",
+      "start": 13.958,
+      "end": 14.287
+    },
+    {
+      "word": "já",
+      "start": 14.298,
+      "end": 14.397
+    },
+    {
+      "word": "pula",
+      "start": 14.419,
+      "end": 14.693
+    },
+    {
+      "word": "pra",
+      "start": 14.704,
+      "end": 14.857
+    },
+    {
+      "word": "mais",
+      "start": 14.868,
+      "end": 15.11
+    },
+    {
+      "word": "de",
+      "start": 15.121,
+      "end": 15.197
+    },
+    {
+      "word": "dez",
+      "start": 15.208,
+      "end": 15.482
+    },
+    {
+      "word": "mil",
+      "start": 15.493,
+      "end": 15.735
+    },
+    {
+      "word": "Descendo",
+      "start": 15.965,
+      "end": 16.371
+    },
+    {
+      "word": "pro",
+      "start": 16.382,
+      "end": 16.513
+    },
+    {
+      "word": "placar",
+      "start": 16.524,
+      "end": 16.897
+    },
+    {
+      "word": "beleza",
+      "start": 16.919,
+      "end": 17.412
+    },
+    {
+      "word": "o",
+      "start": 17.478,
+      "end": 17.544
+    },
+    {
+      "word": "Pro",
+      "start": 17.555,
+      "end": 17.697
+    },
+    {
+      "word": "Max",
+      "start": 17.708,
+      "end": 18.037
+    },
+    {
+      "word": "ganha",
+      "start": 18.048,
+      "end": 18.322
+    },
+    {
+      "word": "em",
+      "start": 18.333,
+      "end": 18.41
+    },
+    {
+      "word": "cinco",
+      "start": 18.421,
+      "end": 18.739
+    },
+    {
+      "word": "de",
+      "start": 18.75,
+      "end": 18.838
+    },
+    {
+      "word": "sete",
+      "start": 18.849,
+      "end": 19.145
+    },
+    {
+      "word": "pontos",
+      "start": 19.156,
+      "end": 19.605
+    },
+    {
+      "word": "vem",
+      "start": 19.825,
+      "end": 20.022
+    },
+    {
+      "word": "com",
+      "start": 20.033,
+      "end": 20.208
+    },
+    {
+      "word": "doze",
+      "start": 20.219,
+      "end": 20.515
+    },
+    {
+      "word": "giga",
+      "start": 20.526,
+      "end": 20.811
+    },
+    {
+      "word": "de",
+      "start": 20.822,
+      "end": 20.921
+    },
+    {
+      "word": "RAM",
+      "start": 20.932,
+      "end": 21.173
+    },
+    {
+      "word": "três",
+      "start": 21.36,
+      "end": 21.601
+    },
+    {
+      "word": "câmeras",
+      "start": 21.612,
+      "end": 21.985
+    },
+    {
+      "word": "e",
+      "start": 21.996,
+      "end": 22.105
+    },
+    {
+      "word": "uma",
+      "start": 22.116,
+      "end": 22.237
+    },
+    {
+      "word": "bateria",
+      "start": 22.248,
+      "end": 22.653
+    },
+    {
+      "word": "bem",
+      "start": 22.664,
+      "end": 22.829
+    },
+    {
+      "word": "maior",
+      "start": 22.84,
+      "end": 23.213
+    },
+    {
+      "word": "de",
+      "start": 23.355,
+      "end": 23.487
+    },
+    {
+      "word": "quatro",
+      "start": 23.498,
+      "end": 23.816
+    },
+    {
+      "word": "mil",
+      "start": 23.827,
+      "end": 24.024
+    },
+    {
+      "word": "e",
+      "start": 24.035,
+      "end": 24.079
+    },
+    {
+      "word": "oitocentos",
+      "start": 24.09,
+      "end": 24.66
+    },
+    {
+      "word": "miliampere-hora",
+      "start": 24.671,
+      "end": 25.482
+    },
+    {
+      "word": "Só",
+      "start": 25.713,
+      "end": 25.921
+    },
+    {
+      "word": "que",
+      "start": 25.932,
+      "end": 26.02
+    },
+    {
+      "word": "o",
+      "start": 26.031,
+      "end": 26.075
+    },
+    {
+      "word": "iPhone",
+      "start": 26.086,
+      "end": 26.469
+    },
+    {
+      "word": "17 tem",
+      "start": 26.48,
+      "end": 27.215
+    },
+    {
+      "word": "a",
+      "start": 27.226,
+      "end": 27.281
+    },
+    {
+      "word": "mesma",
+      "start": 27.292,
+      "end": 27.621
+    },
+    {
+      "word": "tela",
+      "start": 27.632,
+      "end": 27.84
+    },
+    {
+      "word": "OLED",
+      "start": 27.851,
+      "end": 28.257
+    },
+    {
+      "word": "é",
+      "start": 28.498,
+      "end": 28.564
+    },
+    {
+      "word": "bem",
+      "start": 28.575,
+      "end": 28.783
+    },
+    {
+      "word": "mais",
+      "start": 28.794,
+      "end": 29.013
+    },
+    {
+      "word": "leve",
+      "start": 29.024,
+      "end": 29.331
+    },
+    {
+      "word": "na",
+      "start": 29.342,
+      "end": 29.441
+    },
+    {
+      "word": "mão",
+      "start": 29.452,
+      "end": 29.704
+    },
+    {
+      "word": "e",
+      "start": 29.77,
+      "end": 29.803
+    },
+    {
+      "word": "sai",
+      "start": 29.814,
+      "end": 30.044
+    },
+    {
+      "word": "quarenta",
+      "start": 30.055,
+      "end": 30.406
+    },
+    {
+      "word": "e",
+      "start": 30.417,
+      "end": 30.482
+    },
+    {
+      "word": "um",
+      "start": 30.493,
+      "end": 30.592
+    },
+    {
+      "word": "por",
+      "start": 30.603,
+      "end": 30.713
+    },
+    {
+      "word": "cento",
+      "start": 30.724,
+      "end": 31.02
+    },
+    {
+      "word": "mais",
+      "start": 31.031,
+      "end": 31.217
+    },
+    {
+      "word": "barato",
+      "start": 31.228,
+      "end": 31.711
+    },
+    {
+      "word": "No",
+      "start": 31.941,
+      "end": 32.061
+    },
+    {
+      "word": "custo-benefício",
+      "start": 32.072,
+      "end": 32.884
+    },
+    {
+      "word": "não",
+      "start": 32.917,
+      "end": 33.048
+    },
+    {
+      "word": "deu",
+      "start": 33.059,
+      "end": 33.235
+    },
+    {
+      "word": "nem",
+      "start": 33.246,
+      "end": 33.388
+    },
+    {
+      "word": "chance",
+      "start": 33.399,
+      "end": 33.805
+    },
+    {
+      "word": "nove",
+      "start": 34.024,
+      "end": 34.32
+    },
+    {
+      "word": "ponto",
+      "start": 34.331,
+      "end": 34.616
+    },
+    {
+      "word": "três",
+      "start": 34.627,
+      "end": 34.912
+    },
+    {
+      "word": "contra",
+      "start": 34.923,
+      "end": 35.23
+    },
+    {
+      "word": "seis",
+      "start": 35.241,
+      "end": 35.504
+    },
+    {
+      "word": "ponto",
+      "start": 35.515,
+      "end": 35.768
+    },
+    {
+      "word": "dois",
+      "start": 35.779,
+      "end": 36.173
+    },
+    {
+      "word": "Curtiu",
+      "start": 36.404,
+      "end": 36.875
+    },
+    {
+      "word": "Pra",
+      "start": 37.105,
+      "end": 37.226
+    },
+    {
+      "word": "comparar",
+      "start": 37.237,
+      "end": 37.675
+    },
+    {
+      "word": "qualquer",
+      "start": 37.686,
+      "end": 38.015
+    },
+    {
+      "word": "celular",
+      "start": 38.026,
+      "end": 38.421
+    },
+    {
+      "word": "rapidinho",
+      "start": 38.432,
+      "end": 38.914
+    },
+    {
+      "word": "assim",
+      "start": 38.925,
+      "end": 39.243
+    },
+    {
+      "word": "entra",
+      "start": 39.496,
+      "end": 39.693
+    },
+    {
+      "word": "lá",
+      "start": 39.704,
+      "end": 39.868
+    },
+    {
+      "word": "no",
+      "start": 39.879,
+      "end": 39.978
+    },
+    {
+      "word": "comparadois.com.br!",
+      "start": 39.989,
+      "end": 42.237
+    }
+  ]
+}
