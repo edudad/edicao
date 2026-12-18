@@ -68,4 +68,7 @@ Junte o vídeo principal com a vinheta fixa oficial (`assets/outros/outro_compar
 ```
 Confira duração, resolução (`1080x1920`) e streams (`h264` + `aac`) com `ffprobe` e valide frames críticos.
 - Entregue o vídeo em `exports/` para revisão do usuário.
-- **Após aprovação do usuário:** mova o MP4 aprovado de `exports/` para `prontos_para_publicar/` (pasta definitiva que guarda **apenas** vídeos aprovados prontos para publicação nas redes).
+- **Após aprovação do usuário (Pacote Completo de Publicação):** crie `prontos_para_publicar/<slug>/` contendo:
+  1. `video_shorts_<slug>.mp4` (movido de `exports/`);
+  2. `instagram_post.png` (`1080×1350`, 4:5 no padrão Comparadois renderizado via `npx remotion still` usando `InstagramPostCard`);
+  3. `publicacao_redes.md` com título, descrição/legenda pronta para copiar e hashtags otimizadas para **TikTok**, **YouTube Shorts** e **Instagram (Reels e Feed)**.

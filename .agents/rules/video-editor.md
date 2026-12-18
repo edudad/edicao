@@ -28,4 +28,7 @@ Você atua como um **Editor de Vídeo Profissional e Diretor de Motion Graphics*
 8. **Ambiente Local e Organização de Pastas:**
    - Python venv: `d:\Projetos\edicao\.venv\Scripts\python.exe` | FFmpeg 9.1 (`h264_amf`, fallback `libx264`) | Remotion Studio: `d:\Projetos\edicao\studio` (`--timeout=60000 --concurrency=4`).
    - Salvar arquivos de trabalho de cada vídeo em `projects/<slug-do-video>/` e renderizações em revisão/rascunho em `exports/`.
-   - **Fluxo de Aprovação (Pasta Definitiva):** Somente quando o usuário confirmar que o vídeo está **aprovado**, mover o MP4 definitivo de `exports/` para `prontos_para_publicar/` — essa pasta contém **exclusivamente** os vídeos finais aprovados e prontos para subir nas redes sociais.
+   - **Fluxo de Aprovação (Pacote Completo de Publicação):** Somente quando o usuário confirmar que o vídeo está **aprovado**, criar a pasta definitiva `prontos_para_publicar/<slug>/` contendo:
+     1. O MP4 final movido de `exports/` (`video_shorts_<slug>.mp4`);
+     2. Uma imagem 4:5 para Instagram Feed/Capa Reels (`instagram_post.png`, `1080×1350`, renderizada via `InstagramPostCard` no Remotion com custo zero de API);
+     3. O arquivo `publicacao_redes.md` com título, legenda pronta e hashtags otimizadas para **TikTok**, **YouTube Shorts** e **Instagram (Reels/Feed)**.

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Composition } from 'remotion';
+import { Composition, Still } from 'remotion';
 import { ComparisonVideo } from './ComparisonVideo';
 import { ShortsIphone17 } from './ShortsIphone17';
 import { ShortsIphone17V2 } from './ShortsIphone17V2';
@@ -12,6 +12,7 @@ import { ShortsIphone17Broll } from './ShortsIphone17Broll';
 import { ShortsIphone17RealFinal } from './ShortsIphone17RealFinal';
 import { OutroComparadois9x16 } from './OutroComparadois9x16';
 import { ShortsIphone18ProMax } from './ShortsIphone18ProMax';
+import { InstagramPostCard } from './InstagramPostCard';
 import { DEFAULT_COMPARISON_PROPS } from './theme';
 
 export const RemotionRoot: React.FC = () => {
@@ -152,6 +153,59 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      <Still
+        id="InstagramIphone18ProMax"
+        component={InstagramPostCard}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          mode: 'single' as const,
+          eyebrow: 'NOVO LANÇAMENTO',
+          title: 'iPhone 18 Pro Max: vale mais de R$ 12.600?',
+          price: 'R$ 12.609',
+          priceSub: 'Menor preço hoje · Mercado Livre',
+          imageFile: 'iphone18/iphone18_promax.webp',
+          highlights: [
+            { label: 'Chip & Desempenho', value: 'A20 Pro · 2,92M AnTuTu', accent: true },
+            { label: 'Bateria & Recarga', value: '5.567 mAh · 60 W', accent: true },
+            { label: 'Câmeras & Vídeo', value: '3× 48 MP · 4K 120 fps' },
+            { label: 'Tela & Conexão', value: '6,9" 120 Hz · Wi-Fi 7' },
+          ],
+          footerNote: '+ R$ 2.793 vs iPhone 17 Pro Max',
+        }}
+      />
+      <Still
+        id="InstagramIphone17VsProMax"
+        component={InstagramPostCard}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          mode: 'compare' as const,
+          eyebrow: 'DUELO COMPARADOIS',
+          title: 'iPhone 17 vs iPhone 17 Pro Max',
+          left: {
+            name: 'iPhone 17',
+            price: 'R$ 5.909',
+            score: '9,3/10',
+            imageFile: 'iphone17/iphone17.webp',
+            badge: 'CUSTO-BENEFÍCIO',
+            winner: true,
+          },
+          right: {
+            name: '17 Pro Max',
+            price: 'R$ 10.069',
+            score: '6,2/10',
+            imageFile: 'iphone17/iphone17_promax.webp',
+            badge: '5/7 SPECS',
+          },
+          highlights: [
+            'Os dois já têm tela OLED LTPO de 120 Hz e 3.000 nits',
+            'iPhone 17 sai 41% mais barato (- R$ 4.159 no bolso)',
+            'Pro Max entrega 12 GB RAM, 3 câmeras e 4.823 mAh',
+          ],
+          footerNote: 'Veredito: iPhone 17 é a escolha mais equilibrada',
+        }}
       />
     </>
   );

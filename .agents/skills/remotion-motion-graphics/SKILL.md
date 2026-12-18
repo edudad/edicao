@@ -28,6 +28,8 @@ Use [ShortsIphone17RealFinal.tsx](../../../studio/src/ShortsIphone17RealFinal.ts
 3. **Encerramento Reutilizável (NÃO renderizar de novo a cada vídeo):**
    - A composição da vinheta final já existe em [OutroComparadois9x16.tsx](../../../studio/src/OutroComparadois9x16.tsx) e está pré-renderizada em `assets/outros/outro_comparadois_9x16.mp4`.
    - Renderize cada novo Short até o final do veredito e anexe a vinheta com `pipeline/concat_outro.py`.
+4. **Imagem para Instagram (`1080×1350`, 4:5 — Custo Zero):**
+   - Use [InstagramPostCard.tsx](../../../studio/src/InstagramPostCard.tsx) (suporta `mode: 'single'` para ficha de produto ou `mode: 'compare'` para duelo lado a lado) registrado como `<Still>` em `studio/src/Root.tsx` e renderizado com `npx remotion still` em `prontos_para_publicar/<slug>/instagram_post.png` assim que o vídeo for aprovado.
 
 ## Comandos Principais (executar dentro de `studio/`)
 - **Preview interativo:** `npm run dev`
