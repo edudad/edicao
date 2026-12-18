@@ -28,6 +28,8 @@ footage/audio/*
 !footage/audio/.gitkeep
 exports/*
 !exports/.gitkeep
+prontos_para_publicar/*
+!prontos_para_publicar/.gitkeep
 projects/*/work/
 assets/outros/outro_preview.png
 

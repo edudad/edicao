@@ -48,3 +48,5 @@ Use [ShortsIphone17RealFinal.tsx](../../../studio/src/ShortsIphone17RealFinal.ts
 1. Importe cores e raios de `studio/src/theme.ts` (`LIGHT`, `DARK`, `RADIUS`).
 2. Carregue `Inter` via `@remotion/google-fonts/Inter` e salve fotos/áudios/vídeos locais em `studio/public/<slug>/` referenciados com `staticFile()`.
 3. Registre toda nova composição em `studio/src/Root.tsx`.
+4. **Trava Anti-Overscroll (zero tela branca no final):** o `scrollY` máximo da página do site **nunca** pode ultrapassar `alturaTotalConteudo - alturaViewport` (~`1098px` no painel `65%`). Sempre pré-validar o frame do meio e os **últimos 3 segundos do corpo** com `npx remotion still` antes do render final.
+5. **Revisão Obrigatória de Legendas:** sempre revisar `voice_full.words.json` antes de renderizar para fundir símbolos (`R$ 12.609`), nomes da marca (`Comparadois`) e corrigir termos técnicos (`GHz`, `mAh`, `fps`, `gigas`).

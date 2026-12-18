@@ -1,0 +1,757 @@
+[
+  {
+    "word": "Mais",
+    "start": 0.0,
+    "end": 0.44
+  },
+  {
+    "word": "de",
+    "start": 0.44,
+    "end": 0.68
+  },
+  {
+    "word": "12.600",
+    "start": 0.68,
+    "end": 1.82
+  },
+  {
+    "word": "reais",
+    "start": 1.82,
+    "end": 2.32
+  },
+  {
+    "word": "no",
+    "start": 2.32,
+    "end": 2.56
+  },
+  {
+    "word": "novo",
+    "start": 2.56,
+    "end": 2.9
+  },
+  {
+    "word": "iPhone",
+    "start": 2.9,
+    "end": 3.14
+  },
+  {
+    "word": "18",
+    "start": 3.14,
+    "end": 3.62
+  },
+  {
+    "word": "Pro",
+    "start": 3.62,
+    "end": 3.88
+  },
+  {
+    "word": "Max.",
+    "start": 3.88,
+    "end": 4.22
+  },
+  {
+    "word": "Será",
+    "start": 4.54,
+    "end": 4.8
+  },
+  {
+    "word": "que",
+    "start": 4.8,
+    "end": 4.96
+  },
+  {
+    "word": "as",
+    "start": 4.96,
+    "end": 5.04
+  },
+  {
+    "word": "novidades",
+    "start": 5.04,
+    "end": 5.66
+  },
+  {
+    "word": "dele",
+    "start": 5.66,
+    "end": 6.18
+  },
+  {
+    "word": "justificam",
+    "start": 6.18,
+    "end": 7.12
+  },
+  {
+    "word": "tudo",
+    "start": 7.12,
+    "end": 7.3
+  },
+  {
+    "word": "isso?",
+    "start": 7.3,
+    "end": 7.66
+  },
+  {
+    "word": "Bora",
+    "start": 8.08,
+    "end": 8.28
+  },
+  {
+    "word": "ver",
+    "start": 8.28,
+    "end": 8.44
+  },
+  {
+    "word": "a",
+    "start": 8.44,
+    "end": 8.56
+  },
+  {
+    "word": "ficha",
+    "start": 8.56,
+    "end": 8.84
+  },
+  {
+    "word": "técnica.",
+    "start": 8.84,
+    "end": 9.32
+  },
+  {
+    "word": "Olha",
+    "start": 9.58,
+    "end": 9.78
+  },
+  {
+    "word": "o",
+    "start": 9.78,
+    "end": 9.88
+  },
+  {
+    "word": "que",
+    "start": 9.88,
+    "end": 9.9
+  },
+  {
+    "word": "mudou",
+    "start": 9.9,
+    "end": 10.14
+  },
+  {
+    "word": "de",
+    "start": 10.14,
+    "end": 10.28
+  },
+  {
+    "word": "verdade",
+    "start": 10.28,
+    "end": 10.64
+  },
+  {
+    "word": "nesse",
+    "start": 10.64,
+    "end": 10.9
+  },
+  {
+    "word": "lançamento.",
+    "start": 10.9,
+    "end": 11.42
+  },
+  {
+    "word": "Começando",
+    "start": 11.7,
+    "end": 12.04
+  },
+  {
+    "word": "pelo",
+    "start": 12.04,
+    "end": 12.24
+  },
+  {
+    "word": "chip",
+    "start": 12.24,
+    "end": 12.44
+  },
+  {
+    "word": "Apple",
+    "start": 12.44,
+    "end": 12.76
+  },
+  {
+    "word": "A20",
+    "start": 12.76,
+    "end": 13.06
+  },
+  {
+    "word": "Pro,",
+    "start": 13.06,
+    "end": 13.46
+  },
+  {
+    "word": "que",
+    "start": 13.66,
+    "end": 13.76
+  },
+  {
+    "word": "encosta",
+    "start": 13.76,
+    "end": 14.02
+  },
+  {
+    "word": "nos",
+    "start": 14.02,
+    "end": 14.18
+  },
+  {
+    "word": "5",
+    "start": 14.18,
+    "end": 14.46
+  },
+  {
+    "word": "GHz",
+    "start": 14.46,
+    "end": 14.96
+  },
+  {
+    "word": "e",
+    "start": 14.96,
+    "end": 15.12
+  },
+  {
+    "word": "bate",
+    "start": 15.12,
+    "end": 15.24
+  },
+  {
+    "word": "quase",
+    "start": 15.24,
+    "end": 15.42
+  },
+  {
+    "word": "3",
+    "start": 15.42,
+    "end": 15.78
+  },
+  {
+    "word": "milhões",
+    "start": 15.78,
+    "end": 16.18
+  },
+  {
+    "word": "de",
+    "start": 16.18,
+    "end": 16.46
+  },
+  {
+    "word": "pontos",
+    "start": 16.46,
+    "end": 16.66
+  },
+  {
+    "word": "no",
+    "start": 16.66,
+    "end": 16.88
+  },
+  {
+    "word": "AnTuTu.",
+    "start": 16.88,
+    "end": 17.28
+  },
+  {
+    "word": "Junto",
+    "start": 17.4,
+    "end": 17.74
+  },
+  {
+    "word": "com",
+    "start": 17.74,
+    "end": 17.86
+  },
+  {
+    "word": "12",
+    "start": 17.86,
+    "end": 18.08
+  },
+  {
+    "word": "gigas",
+    "start": 18.08,
+    "end": 18.38
+  },
+  {
+    "word": "de",
+    "start": 18.38,
+    "end": 18.54
+  },
+  {
+    "word": "RAM",
+    "start": 18.54,
+    "end": 18.78
+  },
+  {
+    "word": "e",
+    "start": 18.78,
+    "end": 19.12
+  },
+  {
+    "word": "o",
+    "start": 19.12,
+    "end": 19.22
+  },
+  {
+    "word": "novo",
+    "start": 19.22,
+    "end": 19.36
+  },
+  {
+    "word": "iOS",
+    "start": 19.36,
+    "end": 19.72
+  },
+  {
+    "word": "27.",
+    "start": 19.72,
+    "end": 20.38
+  },
+  {
+    "word": "Mas",
+    "start": 20.86,
+    "end": 20.98
+  },
+  {
+    "word": "o",
+    "start": 20.98,
+    "end": 21.12
+  },
+  {
+    "word": "que",
+    "start": 21.12,
+    "end": 21.18
+  },
+  {
+    "word": "mais",
+    "start": 21.18,
+    "end": 21.36
+  },
+  {
+    "word": "chama",
+    "start": 21.36,
+    "end": 21.52
+  },
+  {
+    "word": "atenção",
+    "start": 21.52,
+    "end": 21.86
+  },
+  {
+    "word": "está",
+    "start": 21.86,
+    "end": 22.02
+  },
+  {
+    "word": "aqui",
+    "start": 22.02,
+    "end": 22.18
+  },
+  {
+    "word": "na",
+    "start": 22.18,
+    "end": 22.24
+  },
+  {
+    "word": "bateria.",
+    "start": 22.24,
+    "end": 22.74
+  },
+  {
+    "word": "5.567",
+    "start": 22.74,
+    "end": 24.6
+  },
+  {
+    "word": "mAh",
+    "start": 24.6,
+    "end": 25.2
+  },
+  {
+    "word": "com",
+    "start": 25.2,
+    "end": 25.58
+  },
+  {
+    "word": "carregamento",
+    "start": 25.58,
+    "end": 26.0
+  },
+  {
+    "word": "rápido",
+    "start": 26.0,
+    "end": 26.36
+  },
+  {
+    "word": "de",
+    "start": 26.36,
+    "end": 26.56
+  },
+  {
+    "word": "60",
+    "start": 26.56,
+    "end": 26.96
+  },
+  {
+    "word": "watts,",
+    "start": 26.96,
+    "end": 27.36
+  },
+  {
+    "word": "um",
+    "start": 27.7,
+    "end": 27.82
+  },
+  {
+    "word": "baita",
+    "start": 27.82,
+    "end": 28.2
+  },
+  {
+    "word": "salto",
+    "start": 28.2,
+    "end": 28.48
+  },
+  {
+    "word": "para",
+    "start": 28.48,
+    "end": 28.6
+  },
+  {
+    "word": "quem",
+    "start": 28.6,
+    "end": 28.72
+  },
+  {
+    "word": "vive",
+    "start": 28.72,
+    "end": 28.88
+  },
+  {
+    "word": "longe",
+    "start": 28.88,
+    "end": 29.2
+  },
+  {
+    "word": "da",
+    "start": 29.2,
+    "end": 29.38
+  },
+  {
+    "word": "tomada.",
+    "start": 29.38,
+    "end": 29.78
+  },
+  {
+    "word": "Nas",
+    "start": 30.28,
+    "end": 30.52
+  },
+  {
+    "word": "câmeras",
+    "start": 30.52,
+    "end": 31.1
+  },
+  {
+    "word": "são",
+    "start": 31.1,
+    "end": 31.34
+  },
+  {
+    "word": "três",
+    "start": 31.34,
+    "end": 31.58
+  },
+  {
+    "word": "lentes",
+    "start": 31.58,
+    "end": 31.82
+  },
+  {
+    "word": "traseiras",
+    "start": 31.82,
+    "end": 32.32
+  },
+  {
+    "word": "com",
+    "start": 32.32,
+    "end": 32.54
+  },
+  {
+    "word": "o",
+    "start": 32.54,
+    "end": 32.6
+  },
+  {
+    "word": "principal",
+    "start": 32.6,
+    "end": 32.86
+  },
+  {
+    "word": "de",
+    "start": 32.86,
+    "end": 33.02
+  },
+  {
+    "word": "48",
+    "start": 33.02,
+    "end": 33.42
+  },
+  {
+    "word": "megapixels,",
+    "start": 33.42,
+    "end": 34.24
+  },
+  {
+    "word": "front-out",
+    "start": 34.32,
+    "end": 34.66
+  },
+  {
+    "word": "de",
+    "start": 34.66,
+    "end": 34.84
+  },
+  {
+    "word": "18",
+    "start": 34.84,
+    "end": 35.14
+  },
+  {
+    "word": "e",
+    "start": 35.14,
+    "end": 35.6
+  },
+  {
+    "word": "vídeo",
+    "start": 35.6,
+    "end": 35.84
+  },
+  {
+    "word": "em",
+    "start": 35.84,
+    "end": 35.96
+  },
+  {
+    "word": "4K",
+    "start": 35.96,
+    "end": 36.42
+  },
+  {
+    "word": "a",
+    "start": 36.42,
+    "end": 36.52
+  },
+  {
+    "word": "120",
+    "start": 36.52,
+    "end": 37.14
+  },
+  {
+    "word": "fps.",
+    "start": 37.14,
+    "end": 37.48
+  },
+  {
+    "word": "A",
+    "start": 38.08,
+    "end": 38.3
+  },
+  {
+    "word": "tela",
+    "start": 38.3,
+    "end": 38.52
+  },
+  {
+    "word": "continua",
+    "start": 38.52,
+    "end": 38.9
+  },
+  {
+    "word": "gigante,",
+    "start": 38.9,
+    "end": 39.38
+  },
+  {
+    "word": "6,9",
+    "start": 39.72,
+    "end": 40.24
+  },
+  {
+    "word": "polegadas",
+    "start": 40.24,
+    "end": 40.86
+  },
+  {
+    "word": "OLED",
+    "start": 40.86,
+    "end": 41.18
+  },
+  {
+    "word": "de",
+    "start": 41.18,
+    "end": 41.5
+  },
+  {
+    "word": "120",
+    "start": 41.5,
+    "end": 41.9
+  },
+  {
+    "word": "Hz",
+    "start": 41.9,
+    "end": 42.28
+  },
+  {
+    "word": "e",
+    "start": 42.28,
+    "end": 42.5
+  },
+  {
+    "word": "3.000",
+    "start": 42.5,
+    "end": 42.82
+  },
+  {
+    "word": "nits,",
+    "start": 42.82,
+    "end": 43.12
+  },
+  {
+    "word": "agora",
+    "start": 43.38,
+    "end": 43.58
+  },
+  {
+    "word": "com",
+    "start": 43.58,
+    "end": 43.76
+  },
+  {
+    "word": "Wi-Fi",
+    "start": 43.76,
+    "end": 44.08
+  },
+  {
+    "word": "7",
+    "start": 44.08,
+    "end": 44.44
+  },
+  {
+    "word": "e",
+    "start": 44.44,
+    "end": 44.62
+  },
+  {
+    "word": "Bluetooth",
+    "start": 44.62,
+    "end": 44.82
+  },
+  {
+    "word": "6.0.",
+    "start": 44.82,
+    "end": 45.72
+  },
+  {
+    "word": "Só",
+    "start": 46.08,
+    "end": 46.18
+  },
+  {
+    "word": "fica",
+    "start": 46.18,
+    "end": 46.32
+  },
+  {
+    "word": "ligado",
+    "start": 46.32,
+    "end": 46.6
+  },
+  {
+    "word": "no",
+    "start": 46.6,
+    "end": 46.76
+  },
+  {
+    "word": "bolso.",
+    "start": 46.76,
+    "end": 47.14
+  },
+  {
+    "word": "Hoje",
+    "start": 47.3,
+    "end": 47.5
+  },
+  {
+    "word": "ele",
+    "start": 47.5,
+    "end": 47.62
+  },
+  {
+    "word": "aparece",
+    "start": 47.62,
+    "end": 47.86
+  },
+  {
+    "word": "por",
+    "start": 47.86,
+    "end": 48.14
+  },
+  {
+    "word": "12.609",
+    "start": 48.14,
+    "end": 49.22
+  },
+  {
+    "word": "reais,",
+    "start": 49.22,
+    "end": 49.5
+  },
+  {
+    "word": "quase",
+    "start": 49.5,
+    "end": 49.9
+  },
+  {
+    "word": "2.800",
+    "start": 49.9,
+    "end": 50.88
+  },
+  {
+    "word": "a",
+    "start": 50.88,
+    "end": 51.14
+  },
+  {
+    "word": "mais",
+    "start": 51.14,
+    "end": 51.38
+  },
+  {
+    "word": "que",
+    "start": 51.38,
+    "end": 51.52
+  },
+  {
+    "word": "o",
+    "start": 51.52,
+    "end": 51.56
+  },
+  {
+    "word": "17",
+    "start": 51.56,
+    "end": 51.92
+  },
+  {
+    "word": "Pro",
+    "start": 51.92,
+    "end": 52.16
+  },
+  {
+    "word": "Max.",
+    "start": 52.16,
+    "end": 52.38
+  }
+]

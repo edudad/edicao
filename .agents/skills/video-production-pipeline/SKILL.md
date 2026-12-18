@@ -26,7 +26,8 @@ Divida o roteiro em **2 blocos** (**sem escrever o CTA final**, pois a vinheta f
 ## Passo 3: Editar Vídeo Real do Gancho + Gerar Áudio Clonado (ZERO Vídeo IA)
 - **Regra absoluta:** **Nunca gerar vídeo no Google AI Studio** — usar a API do AI Studio **somente para áudio TTS**.
 1. **Tratamento do Gancho Gravado (`footage/raw/<gancho>.mp4`):**
-   - Cortar silêncios/sobras nas pontas e pausas longas com FFmpeg, ajustar leve aceleração (`~1.05x–1.08x`) para ritmo de Shorts, tratar áudio (`highpass=f=85, afftdn=nf=-26, acompressor, loudnorm=I=-14:TP=-1.5:LRA=11`) e cor (`eq=contrast=1.05:brightness=0.02:saturation=1.06`), salvando em `studio/public/<slug>/real_hook.mp4` (`30fps`).
+   - **Trava anti-corte obrigatória:** rodar `faster-whisper` + `silencedetect` no clipe bruto antes de cortar, removendo sobras/repetições mas preservando **no mínimo `0,35s–0,45s` de respiro após a última sílaba falada** + `afade=t=out` de `0,15s` na ponta para que a última palavra nunca corte na transição para o áudio clonado.
+   - Ajustar leve aceleração (`~1.05x–1.08x`) para ritmo de Shorts, tratar áudio (`highpass=f=85, afftdn=nf=-26, acompressor, loudnorm=I=-14:TP=-1.5:LRA=11`) e cor (`eq=contrast=1.05:brightness=0.02:saturation=1.06`), salvando em `studio/public/<slug>/real_hook.mp4` (`30fps`).
 2. **Narração do Corpo (Voz Clonada Oficial `voice_jpe9hji9h37c` — somente Bloco 2):**
    ```powershell
    & 'd:\Projetos\edicao\.venv\Scripts\python.exe' pipeline/gemini_tts.py `
@@ -66,3 +67,5 @@ Junte o vídeo principal com a vinheta fixa oficial (`assets/outros/outro_compar
   exports/<slug>_shorts_final.mp4
 ```
 Confira duração, resolução (`1080x1920`) e streams (`h264` + `aac`) com `ffprobe` e valide frames críticos.
+- Entregue o vídeo em `exports/` para revisão do usuário.
+- **Após aprovação do usuário:** mova o MP4 aprovado de `exports/` para `prontos_para_publicar/` (pasta definitiva que guarda **apenas** vídeos aprovados prontos para publicação nas redes).

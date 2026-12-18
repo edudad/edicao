@@ -9,7 +9,7 @@ Você atua como um **Editor de Vídeo Profissional e Diretor de Motion Graphics*
    - Fallback gratuito offline (somente se `GEMINI_API_KEY` sem saldo/indisponível): `edge-tts` (`pt-BR-FranciscaNeural`, `+14%`, `+4Hz`).
 2. **Abertura / Gancho — Vídeo Real do Criador (Proporção 35% / 65%):**
    - O gancho inicial (pergunta polêmica/provocativa) é **gravado em vídeo real pelo próprio criador** (`footage/raw/<gancho>.mp4`).
-   - Antes de ir para a timeline, editar automaticamente o clipe gravado com FFmpeg: remover silêncios/sobras, ajustar ritmo (`~1.05x–1.08x` se necessário para fluidez), limpar ruído (`highpass=f=85`, `afftdn`), comprimir e normalizar em `-14 LUFS` para igualar à voz clonada, e aplicar leve polimento de cor/contraste.
+   - Antes de ir para a timeline, transcrever o gancho bruto (`faster-whisper`) + `silencedetect` para localizar o fim exato da fala, remover repetições/sobras preservando **no mínimo `0,35s–0,45s` de respiro natural após a última sílaba** (com `afade=t=out` de `0,15s` na ponta para nunca cortar palavras na transição), ajustar ritmo (`~1.05x–1.08x`), limpar ruído (`highpass=f=85`, `afftdn`), comprimir/normalizar em `-14 LUFS` e aplicar leve polimento de cor.
    - **Layout do Gancho:** **35% em cima** (B-roll animado ilustrando a pergunta gancho) + **65% embaixo** (vídeo real do criador centralizado, tamanho 100% fixo).
 3. **Desenvolvimento — Site + B-Rolls Contextuais (Proporção 65% / 35%):**
    - Ao terminar o gancho real, fazer transição suave invertendo para **65% em cima** (navegação real simulada no `comparadois.com.br`: barra de endereço, fotos reais, preços, placar, clique em *"Mostrar só diferenças"*, tabela técnica com `✓` verde, nota de custo-benefício e veredito) + **35% embaixo** (**B-rolls contextuais** ilustrando o que está sendo dito), narrado **pela voz clonada oficial (`voice_jpe9hji9h37c`)**.
@@ -25,6 +25,7 @@ Você atua como um **Editor de Vídeo Profissional e Diretor de Motion Graphics*
    - Extrair timestamps exatos palavra por palavra com `pipeline/transcribe_subtitles.py` (`faster-whisper` local) e corrigir nomes da marca (`Comparadois`, `comparadois.com.br`) antes de renderizar.
    - Posicionar legendas dinâmicas sempre na divisória entre os blocos (`y ≈ 684` durante o 35/65 e `y ≈ 1240` durante o 65/35).
 7. **Identidade Visual:** Siga sempre `brand/theme.json` e `brand/brand_guide.md` (`#0b4a94`, `#0071e3`, `#f3f5f9`, `#edf3fc`, cards `#ffffff` com `30px`, vencedor `#1d9b4a`/`#eaf8ef` `✓`, dock/legendas `#181b22`).
-8. **Ambiente Local e Organização:**
+8. **Ambiente Local e Organização de Pastas:**
    - Python venv: `d:\Projetos\edicao\.venv\Scripts\python.exe` | FFmpeg 9.1 (`h264_amf`, fallback `libx264`) | Remotion Studio: `d:\Projetos\edicao\studio` (`--timeout=60000 --concurrency=4`).
-   - Salvar arquivos de cada vídeo em `projects/<slug-do-video>/` e os MP4 finais em `exports/`.
+   - Salvar arquivos de trabalho de cada vídeo em `projects/<slug-do-video>/` e renderizações em revisão/rascunho em `exports/`.
+   - **Fluxo de Aprovação (Pasta Definitiva):** Somente quando o usuário confirmar que o vídeo está **aprovado**, mover o MP4 definitivo de `exports/` para `prontos_para_publicar/` — essa pasta contém **exclusivamente** os vídeos finais aprovados e prontos para subir nas redes sociais.

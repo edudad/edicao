@@ -11,6 +11,7 @@ import { ShortsIphone17Final } from './ShortsIphone17Final';
 import { ShortsIphone17Broll } from './ShortsIphone17Broll';
 import { ShortsIphone17RealFinal } from './ShortsIphone17RealFinal';
 import { OutroComparadois9x16 } from './OutroComparadois9x16';
+import { ShortsIphone18ProMax } from './ShortsIphone18ProMax';
 import { DEFAULT_COMPARISON_PROPS } from './theme';
 
 export const RemotionRoot: React.FC = () => {
@@ -140,6 +141,14 @@ export const RemotionRoot: React.FC = () => {
         id="OutroComparadois9x16"
         component={OutroComparadois9x16}
         durationInFrames={200}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ShortsIphone18ProMax"
+        component={ShortsIphone18ProMax}
+        durationInFrames={1583}
         fps={30}
         width={1080}
         height={1920}
