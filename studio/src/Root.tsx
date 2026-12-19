@@ -14,6 +14,9 @@ import { OutroComparadois9x16 } from './OutroComparadois9x16';
 import { ShortsIphone18ProMax } from './ShortsIphone18ProMax';
 import { InstagramPostCard } from './InstagramPostCard';
 import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
+import { ShortsCompareVector } from './ShortsCompareVector';
+import words18ProVsS26 from '../public/iphone18_pro_vs_s26/voice_full.words.json';
+import words18PmVsS26u from '../public/iphone18_pm_vs_s26u/voice_full.words.json';
 import { DEFAULT_COMPARISON_PROPS } from './theme';
 
 export const RemotionRoot: React.FC = () => {
@@ -163,6 +166,202 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition
+        id="ShortsIphone18ProVsS26"
+        component={ShortsCompareVector}
+        durationInFrames={1538}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          audioFile: 'iphone18_pro_vs_s26/voice_full.mp3',
+          words: words18ProVsS26,
+          urlLabel: 'comparadois.com.br/celular/apple-iphone-18-pro-vs-samsung-galaxy-s26',
+          hookEndFrame: 285,
+          sceneStartsSec: [9.5, 18.3, 30.1, 38.5, 43.7],
+          scrollKeyframes: [545, 900, 1140, 1305],
+          hook: {
+            title: 'iPhone 18 Pro vs Galaxy S26',
+            leftShort: '18 Pro',
+            rightShort: 'Galaxy S26',
+            leftPill: 'A20 Pro',
+            rightPill: 'R$ 4.199',
+            priceDiffLabel: 'Diferença de preço:',
+            priceDiffValue: 'R$ 7.440',
+            bottomTag: '✓ Galaxy S26 sai 64% mais barato e já tem 12 GB RAM!',
+          },
+          left: {
+            name: 'Apple iPhone 18 Pro',
+            shortName: 'iPhone 18 Pro',
+            price: 'R$ 11.639,00',
+            priceShort: 'R$ 11.639',
+            imageFile: 'iphone18_pro_vs_s26/iphone18_pro.webp',
+            badge: '8 DE 14 SPECS',
+            meta: 'Novo · Mercado Livre',
+            wins: 8,
+            score: '4,1',
+            isCheaper: false,
+            isWinner: false,
+          },
+          right: {
+            name: 'Samsung Galaxy S26',
+            shortName: 'Galaxy S26',
+            price: 'R$ 4.199,00',
+            priceShort: 'R$ 4.199',
+            imageFile: 'iphone18_pro_vs_s26/galaxy_s26.webp',
+            badge: 'MENOR PREÇO · -64%',
+            meta: 'Novo · Mercado Livre',
+            wins: 6,
+            score: '9,2',
+            isCheaper: true,
+            isWinner: true,
+          },
+          totalSpecs: 14,
+          diffPercent: '64%',
+          diffAmount: 'R$ 7.440',
+          verdictTitle: 'Samsung Galaxy S26 é a escolha mais equilibrada',
+          verdictBullets: [
+            'Galaxy S26 lidera em custo-benefício (9,2 contra 4,1)',
+            'iPhone 18 Pro vence em 8 de 14 especificações',
+            'Galaxy S26 está 64% mais barato (- R$ 7.440)',
+          ],
+          sections: {
+            perfRows: [
+              { label: 'Processador', leftVal: 'Apple A20 Pro', rightVal: 'Exynos 2600', win: 'none' },
+              { label: 'Benchmark AnTuTu', leftVal: '2.850.000 pts', rightVal: '2.480.000 pts', win: 'left' },
+              { label: 'Geekbench Multi', leftVal: '12.550 pts', rightVal: '8.950 pts', win: 'left' },
+              { label: 'RAM / Armazenamento', leftVal: '12 GB · 256 GB', rightVal: '12 GB · 256 GB', win: 'tie' },
+            ],
+            camBatRows: [
+              { label: 'Câmera principal / Vídeo', leftVal: '48 MP · 4K 120fps', rightVal: '50 MP · 8K 30fps', win: 'right' },
+              { label: 'Câmera frontal', leftVal: '18 MP', rightVal: '12 MP', win: 'left' },
+              { label: 'Bateria / Recarga', leftVal: '4.288 mAh · 60 W', rightVal: '4.300 mAh · 25 W', win: 'right' },
+            ],
+            screenDimRows: [
+              { label: 'Tela / Taxa', leftVal: '6,3" 120 Hz · 3.000 nits', rightVal: '6,3" 120 Hz · 2.600 nits', win: 'left' },
+              { label: 'Wi-Fi / Proteção', leftVal: 'Wi-Fi 7 · IP68', rightVal: 'Wi-Fi 7 · IP68', win: 'tie' },
+              { label: 'Peso / Espessura', leftVal: '211 g · 0,88 cm', rightVal: '164 g · 0,72 cm', win: 'right' },
+            ],
+          },
+          brolls: {
+            priceBarLeftPct: 100,
+            priceBarRightPct: 36,
+            chipTitle: 'A20',
+            chipSub: 'PRO',
+            chipHeadline: '2,85M AnTuTu · 60 W · 3.000 nits',
+            chipCardLeft: { label: 'iPhone 18 Pro ✓', value: 'A20 Pro · 4,93 GHz', accent: true },
+            chipCardRight: { label: 'Galaxy S26', value: '2,48M · 12 GB RAM' },
+            camCard: { eyebrow: '3 CÂMERAS S26', value: '50 MP · 8K', sub: 'iPhone: 48 MP · 18 MP front' },
+            batCard: { eyebrow: 'BATERIA PARELHA', value: '4.300 mAh', sub: 'iPhone recarga 60 W' },
+            screenBadgeTop: '164 g',
+            screenBadgeBottom: '0,72 cm',
+            screenEyebrow: 'LEVE E COMPLETO NO S26',
+            screenHeadline: '6,3" 120 Hz · 12 GB RAM · Wi-Fi 7',
+            screenTags: ['256 GB nos dois', '50 MP · 8K', 'S26: 164 g ✓'],
+            winnerScore: '9,2',
+            winnerHeadline: 'Galaxy S26: 64% mais barato!',
+            ctaQuestion: 'Qual dos dois você levava? 👇',
+          },
+        }}
+      />
+      <Composition
+        id="ShortsIphone18ProMaxVsS26Ultra"
+        component={ShortsCompareVector}
+        durationInFrames={1550}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          audioFile: 'iphone18_pm_vs_s26u/voice_full.mp3',
+          words: words18PmVsS26u,
+          urlLabel: 'comparadois.com.br/celular/apple-iphone-18-pro-max-vs-samsung-galaxy-s26-ultra',
+          hookEndFrame: 327,
+          sceneStartsSec: [10.9, 20.0, 30.5, 37.5, 44.7],
+          scrollKeyframes: [595, 910, 1120, 1335],
+          hook: {
+            title: '18 Pro Max vs S26 Ultra',
+            leftShort: '18 Pro Max',
+            rightShort: 'S26 Ultra',
+            leftPill: '5.567 mAh',
+            rightPill: '200 MP',
+            priceDiffLabel: 'Diferença de preço:',
+            priceDiffValue: 'R$ 5.610',
+            bottomTag: '✓ S26 Ultra vence 8 de 15 specs e sai 44% mais barato!',
+          },
+          left: {
+            name: 'Apple iPhone 18 Pro Max',
+            shortName: '18 Pro Max',
+            price: 'R$ 12.609,00',
+            priceShort: 'R$ 12.609',
+            imageFile: 'iphone18_pm_vs_s26u/iphone18_promax.webp',
+            badge: '7 DE 15 SPECS',
+            meta: 'Novo · Mercado Livre',
+            wins: 7,
+            score: '5,5',
+            isCheaper: false,
+            isWinner: false,
+          },
+          right: {
+            name: 'Samsung Galaxy S26 Ultra',
+            shortName: 'S26 Ultra',
+            price: 'R$ 6.999,00',
+            priceShort: 'R$ 6.999',
+            imageFile: 'iphone18_pm_vs_s26u/galaxy_s26_ultra.webp',
+            badge: 'MENOR PREÇO · -44%',
+            meta: 'Novo · Mercado Livre',
+            wins: 8,
+            score: '9,6',
+            isCheaper: true,
+            isWinner: true,
+          },
+          totalSpecs: 15,
+          diffPercent: '44%',
+          diffAmount: 'R$ 5.610',
+          verdictTitle: 'Samsung Galaxy S26 Ultra é a escolha mais equilibrada',
+          verdictBullets: [
+            'Galaxy S26 Ultra lidera em custo-benefício (9,6 contra 5,5)',
+            'Galaxy S26 Ultra vence em 8 de 15 especificações',
+            'Galaxy S26 Ultra está 44% mais barato (- R$ 5.610)',
+          ],
+          sections: {
+            perfRows: [
+              { label: 'Processador', leftVal: 'Apple A20 Pro', rightVal: 'Snapdragon 8 Elite G5', win: 'none' },
+              { label: 'Benchmark AnTuTu', leftVal: '2.920.000 pts', rightVal: '3.200.000 pts', win: 'right' },
+              { label: 'Geekbench Multi', leftVal: '12.650 pts', rightVal: '10.850 pts', win: 'left' },
+              { label: 'RAM / Armazenamento', leftVal: '12 GB · 256 GB', rightVal: '12 GB · 256 GB', win: 'tie' },
+            ],
+            camBatRows: [
+              { label: 'Câmeras traseiras', leftVal: '3 lentes · 48 MP', rightVal: '4 lentes · 200 MP', win: 'right' },
+              { label: 'Vídeo / Frontal', leftVal: '4K 120fps · 18 MP', rightVal: '8K 30fps · 12 MP', win: 'right' },
+              { label: 'Bateria / Recarga', leftVal: '5.567 mAh · 60 W', rightVal: '5.000 mAh · 45 W', win: 'left' },
+            ],
+            screenDimRows: [
+              { label: 'Tela 6,9" 120 Hz', leftVal: '2868×1320 · 3.000 nits', rightVal: 'QHD+ 3120×1440', win: 'right' },
+              { label: 'Conectividade', leftVal: 'Wi-Fi 7 · BT 6.0', rightVal: 'Wi-Fi 7 · BT 5.4', win: 'left' },
+              { label: 'Peso / Espessura', leftVal: '249 g · 0,88 cm', rightVal: '218 g · 0,82 cm', win: 'right' },
+            ],
+          },
+          brolls: {
+            priceBarLeftPct: 100,
+            priceBarRightPct: 56,
+            chipTitle: 'SD 8',
+            chipSub: 'ELITE G5',
+            chipHeadline: '3,2M AnTuTu · Tela 6,9" QHD+',
+            chipCardLeft: { label: '18 Pro Max', value: 'A20 Pro · 2,92M' },
+            chipCardRight: { label: 'S26 Ultra ✓', value: '3,20M AnTuTu', accent: true },
+            camCard: { eyebrow: '4 LENTES ULTRA', value: '200 MP · 8K', sub: '31 g mais leve (218 g)' },
+            batCard: { eyebrow: 'FORÇA DO IPHONE', value: '5.567 mAh', sub: 'Recarga 60 W vs 45 W' },
+            screenBadgeTop: '60 W',
+            screenBadgeBottom: '5.567 mAh',
+            screenEyebrow: 'RESPOSTA DO IPHONE 18 PRO MAX',
+            screenHeadline: 'Bateria maior + 3.000 nits + 18 MP',
+            screenTags: ['5.567 mAh ✓', 'Recarga 60 W ✓', 'Frontal 18 MP ✓'],
+            winnerScore: '9,6',
+            winnerHeadline: 'S26 Ultra: 44% mais barato!',
+            ctaQuestion: 'Qual desses dois você levava? 👇',
+          },
+        }}
+      />
       <Still
         id="InstagramIphone18ProMax"
         component={InstagramPostCard}
@@ -246,6 +445,70 @@ export const RemotionRoot: React.FC = () => {
             '17 Pro traz chip A19 Pro, 12 GB RAM, 3 câmeras e 4K 120 fps',
           ],
           footerNote: 'Veredito: iPhone 17 é a escolha mais equilibrada',
+        }}
+      />
+      <Still
+        id="InstagramIphone18ProVsS26"
+        component={InstagramPostCard}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          mode: 'compare' as const,
+          eyebrow: 'DUELO COMPARADOIS',
+          title: 'iPhone 18 Pro vs Galaxy S26',
+          left: {
+            name: 'iPhone 18 Pro',
+            price: 'R$ 11.639',
+            score: '4,1/10',
+            imageFile: 'iphone18_pro_vs_s26/iphone18_pro.webp',
+            badge: '8/14 SPECS',
+          },
+          right: {
+            name: 'Galaxy S26',
+            price: 'R$ 4.199',
+            score: '9,2/10',
+            imageFile: 'iphone18_pro_vs_s26/galaxy_s26.webp',
+            badge: 'CUSTO-BENEFÍCIO',
+            winner: true,
+          },
+          highlights: [
+            'Galaxy S26 sai 64% mais barato (- R$ 7.440 no bolso)',
+            'S26 entrega 12 GB RAM, 50 MP em 8K, 4.300 mAh e pesa só 164 g',
+            'iPhone 18 Pro lidera no chip A20 Pro (2,85M) e recarga 60 W',
+          ],
+          footerNote: 'Veredito: Galaxy S26 é a escolha mais equilibrada',
+        }}
+      />
+      <Still
+        id="InstagramIphone18ProMaxVsS26Ultra"
+        component={InstagramPostCard}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          mode: 'compare' as const,
+          eyebrow: 'DUELO COMPARADOIS',
+          title: '18 Pro Max vs Galaxy S26 Ultra',
+          left: {
+            name: '18 Pro Max',
+            price: 'R$ 12.609',
+            score: '5,5/10',
+            imageFile: 'iphone18_pm_vs_s26u/iphone18_promax.webp',
+            badge: '7/15 SPECS',
+          },
+          right: {
+            name: 'S26 Ultra',
+            price: 'R$ 6.999',
+            score: '9,6/10',
+            imageFile: 'iphone18_pm_vs_s26u/galaxy_s26_ultra.webp',
+            badge: 'CUSTO-BENEFÍCIO',
+            winner: true,
+          },
+          highlights: [
+            'Galaxy S26 Ultra vence 8/15 specs e sai 44% mais barato (- R$ 5.610)',
+            'S26 Ultra traz 3,2M AnTuTu, 4 câmeras (200 MP · 8K) e tela QHD+',
+            '18 Pro Max responde com bateria 5.567 mAh, 60 W e 3.000 nits',
+          ],
+          footerNote: 'Veredito: Galaxy S26 Ultra é a escolha mais equilibrada',
         }}
       />
     </>

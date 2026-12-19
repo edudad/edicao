@@ -13,8 +13,8 @@ description: >-
 
 O estúdio fica em `d:\Projetos\edicao\studio` e importa automaticamente os tokens de `brand/theme.json`.
 
-## Layout Padrão Oficial de Shorts 9:16 (`1080x1920`, 30fps) — Estética Vetorial Clean
-Use [ShortsIphone17VsProVector.tsx](../../../studio/src/ShortsIphone17VsProVector.tsx) como base estrutural padrão (ou [ShortsIphone17RealFinal.tsx](../../../studio/src/ShortsIphone17RealFinal.tsx) somente quando o usuário enviar vídeo gravado para o gancho):
+## Layout Padrão Oficial de Shorts 9:16 (`1080x1920`, 30fps) — Estética Vetorial Clean (Reutilizável)
+**Regra de Reaproveitamento:** Para comparativos lado a lado, **reutilize diretamente o componente paramétrico [ShortsCompareVector.tsx](../../../studio/src/ShortsCompareVector.tsx)** passando apenas os dados reais via `defaultProps` em `Root.tsx` — reaproveitando todos os B-rolls vetoriais prontos (gancho 100% vetorial, barras de preço, chip/CPU, câmera+bateria, tela/destaques e medalha de custo-benefício). Só crie novos B-rolls vetoriais quando um tema/categoria inédita (ex.: TV, notebook, fone) exigir ilustrações novas. (Use [ShortsIphone17RealFinal.tsx](../../../studio/src/ShortsIphone17RealFinal.tsx) somente quando o usuário enviar vídeo gravado para o gancho.)
 
 1. **Abertura / Gancho (`0s` até o fim do gancho):**
    - **Padrão Principal (100% Tela Cheia Vetorial Clean):** ilustração SVG animada minimalista em cores sólidas da paleta Comparadois (`#0b4a94`, `#0071e3`, `#edf3fc`, `#ffffff`, `#1d9b4a`, `#ff7a1a`, `#181b22` — **sem fotos de fundo / imagens rasterizadas**), apresentando a chamada de interesse com legendas na zona segura (`top: 1480px`).

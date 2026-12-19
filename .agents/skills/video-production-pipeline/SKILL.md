@@ -55,6 +55,7 @@ Concatene o áudio tratado do gancho real + `voice_body.mp3` em `studio/public/<
    - **Opcional (se houver vídeo gravado):** Split-Screen `35%` topo (B-roll vetorial clean) / `65%` base (vídeo real tratado), legendas em `y = 684`.
 2. **Desenvolvimento (após o gancho até o veredito) — Split-Screen 65% / 35%:**
    - Transição suave para **Site `comparadois.com.br` em cima (`65%`)** + **B-rolls 100% vetoriais clean em SVG animado embaixo (`35%`)**, cores sólidas sem imagens rasterizadas de fundo, narrado pela voz clonada, com legendas na divisória (`y = 1240`).
+   - **Reaproveitar B-rolls prontos:** priorize reutilizar o componente paramétrico `ShortsCompareVector.tsx` (e os B-rolls vetoriais já criados) em vez de criar B-rolls do zero a cada vídeo; crie novos desenhos apenas quando o tema precisar.
 3. Renderize o vídeo principal (sem CTA final) para `projects/<slug>/work/main_body.mp4`:
    ```powershell
    Set-Location 'd:\Projetos\edicao\studio'
