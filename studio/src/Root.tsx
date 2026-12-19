@@ -17,6 +17,7 @@ import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
 import { ShortsCompareVector } from './ShortsCompareVector';
 import words18ProVsS26 from '../public/iphone18_pro_vs_s26/voice_full.words.json';
 import words18PmVsS26u from '../public/iphone18_pm_vs_s26u/voice_full.words.json';
+import wordsNotebookDellLenovo from '../public/notebook_lenovo_vs_dell/voice_full.words.json';
 import { DEFAULT_COMPARISON_PROPS } from './theme';
 
 export const RemotionRoot: React.FC = () => {
@@ -362,6 +363,105 @@ export const RemotionRoot: React.FC = () => {
           },
         }}
       />
+      <Composition
+        id="ShortsDellVsLenovoNotebook"
+        component={ShortsCompareVector}
+        durationInFrames={1440}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          category: 'notebook' as const,
+          audioFile: 'notebook_lenovo_vs_dell/voice_full.mp3',
+          words: wordsNotebookDellLenovo,
+          urlLabel: 'comparadois.com.br/notebook/dell-inspiron-15-vs-lenovo-ideapad-slim-3',
+          hookEndFrame: 366,
+          sceneStartsSec: [12.2, 19.4, 28.0, 36.1, 39.6],
+          scrollKeyframes: [580, 840, 1080, 1185],
+          hook: {
+            title: 'Dell Inspiron 15 vs IdeaPad Slim 3',
+            leftShort: 'Dell Inspiron 15',
+            rightShort: 'IdeaPad Slim 3',
+            leftPill: '16 GB · 512 GB',
+            rightPill: 'R$ 3.899',
+            priceDiffLabel: 'Diferença de preço:',
+            priceDiffValue: 'R$ 1.400',
+            bottomTag: '✓ Dell tem dobro de RAM/SSD · Lenovo sai 26% mais barato!',
+          },
+          left: {
+            name: 'Dell Inspiron 15',
+            shortName: 'Dell Inspiron 15',
+            price: 'R$ 5.299,00',
+            priceShort: 'R$ 5.299',
+            imageFile: 'notebook_lenovo_vs_dell/dell_inspiron_15.webp',
+            badge: '5 DE 7 SPECS',
+            meta: 'Novo · Mercado Livre',
+            wins: 5,
+            score: '7,5',
+            isCheaper: false,
+            isWinner: false,
+          },
+          right: {
+            name: 'Lenovo IdeaPad Slim 3',
+            shortName: 'IdeaPad Slim 3',
+            price: 'R$ 3.899,00',
+            priceShort: 'R$ 3.899',
+            imageFile: 'notebook_lenovo_vs_dell/lenovo_ideapad_slim_3.webp',
+            badge: 'MENOR PREÇO · -26%',
+            meta: 'Novo · Mercado Livre',
+            wins: 2,
+            score: '8,6',
+            isCheaper: true,
+            isWinner: true,
+          },
+          totalSpecs: 7,
+          diffPercent: '26%',
+          diffAmount: 'R$ 1.400',
+          verdictTitle: 'Lenovo IdeaPad Slim 3 é a escolha mais equilibrada',
+          verdictBullets: [
+            'Lenovo lidera em custo-benefício (8,6 contra 7,5)',
+            'Dell Inspiron 15 vence em 5 de 7 specs (16 GB RAM · 512 GB SSD)',
+            'Lenovo está 26% mais barato (- R$ 1.400) e tem 9 h de bateria',
+          ],
+          sections: {
+            perfRows: [
+              { label: 'Processador', leftVal: 'Core i5-1335U', rightVal: 'Ryzen 5 7520U', win: 'none' },
+              { label: 'Núcleos / Clock máx.', leftVal: '10 núcleos · 4,6 GHz', rightVal: '4 núcleos · 4,3 GHz', win: 'left' },
+              { label: 'Memória RAM', leftVal: '16 GB', rightVal: '8 GB', win: 'left' },
+              { label: 'Armazenamento SSD', leftVal: '512 GB', rightVal: '256 GB', win: 'left' },
+            ],
+            camBatRows: [
+              { label: 'Placa de vídeo', leftVal: 'Intel Iris Xe', rightVal: 'AMD Radeon 610M', win: 'none' },
+              { label: 'Autonomia de bateria', leftVal: '8 horas', rightVal: '9 horas', win: 'right' },
+              { label: 'Peso / Espessura', leftVal: '1,65 kg · 1,85 cm', rightVal: '1,62 kg · 1,99 cm', win: 'right' },
+            ],
+            screenDimRows: [
+              { label: 'Tela 15,6" Full HD', leftVal: 'WVA Antirreflexo', rightVal: 'Painel IPS', win: 'tie' },
+              { label: 'Conexões / Wi-Fi', leftVal: '3 USB · HDMI · Wi-Fi 6', rightVal: '3 USB · HDMI · Wi-Fi 6', win: 'tie' },
+              { label: 'Sistema / Teclado', leftVal: 'Win 11 · Numérico', rightVal: 'Win 11 · Numérico', win: 'tie' },
+            ],
+          },
+          brolls: {
+            priceBarLeftPct: 100,
+            priceBarRightPct: 74,
+            chipTitle: 'i5',
+            chipSub: '10 CORES',
+            chipHeadline: 'Dobro de RAM (16 GB) e SSD (512 GB)',
+            chipCardLeft: { label: 'Dell Inspiron 15 ✓', value: '16 GB · 512 GB', accent: true },
+            chipCardRight: { label: 'IdeaPad Slim 3', value: '8 GB · 256 GB' },
+            camCard: { eyebrow: 'RYZEN 5 + IPS', value: 'Full HD IPS', sub: '1,62 kg na mochila' },
+            batCard: { eyebrow: 'MAIS BATERIA', value: '9 horas', sub: 'vs 8 h no Dell' },
+            screenBadgeTop: '15,6"',
+            screenBadgeBottom: 'Wi-Fi 6',
+            screenEyebrow: 'IGUAIS NO DIA A DIA',
+            screenHeadline: 'Windows 11 · HDMI · Teclado Numérico',
+            screenTags: ['Tela 15,6" FHD', '3 Portas USB', 'Wi-Fi 6 ✓'],
+            winnerScore: '8,6',
+            winnerHeadline: 'IdeaPad Slim 3: 26% mais barato!',
+            ctaQuestion: 'Qual dos dois você levava? 👇',
+          },
+        }}
+      />
       <Still
         id="InstagramIphone18ProMax"
         component={InstagramPostCard}
@@ -509,6 +609,38 @@ export const RemotionRoot: React.FC = () => {
             '18 Pro Max responde com bateria 5.567 mAh, 60 W e 3.000 nits',
           ],
           footerNote: 'Veredito: Galaxy S26 Ultra é a escolha mais equilibrada',
+        }}
+      />
+      <Still
+        id="InstagramDellVsLenovoNotebook"
+        component={InstagramPostCard}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          mode: 'compare' as const,
+          eyebrow: 'DUELO NOTEBOOKS',
+          title: 'Dell Inspiron 15 vs IdeaPad Slim 3',
+          left: {
+            name: 'Dell Inspiron 15',
+            price: 'R$ 5.299',
+            score: '7,5/10',
+            imageFile: 'notebook_lenovo_vs_dell/dell_inspiron_15.webp',
+            badge: '5/7 SPECS',
+          },
+          right: {
+            name: 'IdeaPad Slim 3',
+            price: 'R$ 3.899',
+            score: '8,6/10',
+            imageFile: 'notebook_lenovo_vs_dell/lenovo_ideapad_slim_3.webp',
+            badge: 'CUSTO-BENEFÍCIO',
+            winner: true,
+          },
+          highlights: [
+            'Lenovo sai 26% mais barato (- R$ 1.400) e tem 9 h de bateria',
+            'Dell entrega dobro de RAM (16 GB), dobro de SSD (512 GB) e Core i5 10 núcleos',
+            'Os dois trazem tela 15,6" Full HD, Windows 11, Wi-Fi 6 e teclado numérico',
+          ],
+          footerNote: 'Veredito: IdeaPad Slim 3 é a escolha mais equilibrada',
         }}
       />
     </>

@@ -1,0 +1,802 @@
+[
+  {
+    "word": "Lenovo",
+    "start": 0.0,
+    "end": 0.78
+  },
+  {
+    "word": "ou",
+    "start": 0.78,
+    "end": 1.02
+  },
+  {
+    "word": "Dell.",
+    "start": 1.02,
+    "end": 1.26
+  },
+  {
+    "word": "O",
+    "start": 1.58,
+    "end": 1.7
+  },
+  {
+    "word": "pior",
+    "start": 1.7,
+    "end": 1.92
+  },
+  {
+    "word": "erro",
+    "start": 1.92,
+    "end": 2.18
+  },
+  {
+    "word": "na",
+    "start": 2.18,
+    "end": 2.32
+  },
+  {
+    "word": "hora",
+    "start": 2.32,
+    "end": 2.44
+  },
+  {
+    "word": "de",
+    "start": 2.44,
+    "end": 2.54
+  },
+  {
+    "word": "comprar",
+    "start": 2.54,
+    "end": 2.76
+  },
+  {
+    "word": "notebook",
+    "start": 2.76,
+    "end": 3.1
+  },
+  {
+    "word": "é",
+    "start": 3.1,
+    "end": 3.42
+  },
+  {
+    "word": "olhar",
+    "start": 3.42,
+    "end": 3.56
+  },
+  {
+    "word": "só",
+    "start": 3.56,
+    "end": 3.9
+  },
+  {
+    "word": "a",
+    "start": 3.9,
+    "end": 4.04
+  },
+  {
+    "word": "marca",
+    "start": 4.04,
+    "end": 4.28
+  },
+  {
+    "word": "e",
+    "start": 4.28,
+    "end": 4.54
+  },
+  {
+    "word": "ignorar",
+    "start": 4.54,
+    "end": 4.92
+  },
+  {
+    "word": "o",
+    "start": 4.92,
+    "end": 5.02
+  },
+  {
+    "word": "que",
+    "start": 5.02,
+    "end": 5.06
+  },
+  {
+    "word": "muda",
+    "start": 5.06,
+    "end": 5.26
+  },
+  {
+    "word": "por",
+    "start": 5.26,
+    "end": 5.4
+  },
+  {
+    "word": "dentro.",
+    "start": 5.4,
+    "end": 5.68
+  },
+  {
+    "word": "São",
+    "start": 5.9,
+    "end": 6.02
+  },
+  {
+    "word": "R$ 1.400",
+    "start": 6.02,
+    "end": 6.8
+  },
+  {
+    "word": "de",
+    "start": 6.8,
+    "end": 7.38
+  },
+  {
+    "word": "diferença",
+    "start": 7.38,
+    "end": 7.68
+  },
+  {
+    "word": "entre",
+    "start": 7.68,
+    "end": 8.04
+  },
+  {
+    "word": "o",
+    "start": 8.04,
+    "end": 8.16
+  },
+  {
+    "word": "IdeaPad",
+    "start": 8.16,
+    "end": 8.64
+  },
+  {
+    "word": "Slim",
+    "start": 8.64,
+    "end": 8.8
+  },
+  {
+    "word": "3",
+    "start": 8.8,
+    "end": 9.1
+  },
+  {
+    "word": "e",
+    "start": 9.1,
+    "end": 9.46
+  },
+  {
+    "word": "o",
+    "start": 9.46,
+    "end": 9.56
+  },
+  {
+    "word": "Dell",
+    "start": 9.56,
+    "end": 9.68
+  },
+  {
+    "word": "Inspiron",
+    "start": 9.68,
+    "end": 10.02
+  },
+  {
+    "word": "15.",
+    "start": 10.02,
+    "end": 10.28
+  },
+  {
+    "word": "Bora",
+    "start": 10.58,
+    "end": 10.76
+  },
+  {
+    "word": "comparar",
+    "start": 10.76,
+    "end": 11.2
+  },
+  {
+    "word": "aqui",
+    "start": 11.2,
+    "end": 11.38
+  },
+  {
+    "word": "no",
+    "start": 11.38,
+    "end": 11.46
+  },
+  {
+    "word": "Comparadois!",
+    "start": 11.46,
+    "end": 12.02
+  },
+  {
+    "word": "No",
+    "start": 12.26,
+    "end": 12.44
+  },
+  {
+    "word": "site,",
+    "start": 12.44,
+    "end": 12.7
+  },
+  {
+    "word": "o",
+    "start": 12.9,
+    "end": 12.9
+  },
+  {
+    "word": "Lenovo",
+    "start": 12.9,
+    "end": 13.22
+  },
+  {
+    "word": "sai",
+    "start": 13.22,
+    "end": 13.38
+  },
+  {
+    "word": "por",
+    "start": 13.38,
+    "end": 13.56
+  },
+  {
+    "word": "R$ 3.899,",
+    "start": 13.56,
+    "end": 14.92
+  },
+  {
+    "word": "enquanto",
+    "start": 15.22,
+    "end": 15.72
+  },
+  {
+    "word": "o",
+    "start": 15.72,
+    "end": 15.86
+  },
+  {
+    "word": "Dell",
+    "start": 15.86,
+    "end": 16.02
+  },
+  {
+    "word": "sobe",
+    "start": 16.02,
+    "end": 16.24
+  },
+  {
+    "word": "para",
+    "start": 16.24,
+    "end": 16.4
+  },
+  {
+    "word": "R$ 5.299,",
+    "start": 16.4,
+    "end": 17.72
+  },
+  {
+    "word": "26%",
+    "start": 18.0,
+    "end": 18.78
+  },
+  {
+    "word": "mais",
+    "start": 18.78,
+    "end": 19.0
+  },
+  {
+    "word": "caro.",
+    "start": 19.0,
+    "end": 19.46
+  },
+  {
+    "word": "Só",
+    "start": 19.46,
+    "end": 19.6
+  },
+  {
+    "word": "que",
+    "start": 19.6,
+    "end": 19.7
+  },
+  {
+    "word": "no",
+    "start": 19.7,
+    "end": 19.76
+  },
+  {
+    "word": "placar",
+    "start": 19.76,
+    "end": 20.08
+  },
+  {
+    "word": "técnico,",
+    "start": 20.08,
+    "end": 20.5
+  },
+  {
+    "word": "o",
+    "start": 20.58,
+    "end": 20.62
+  },
+  {
+    "word": "Dell",
+    "start": 20.62,
+    "end": 20.8
+  },
+  {
+    "word": "vence",
+    "start": 20.8,
+    "end": 21.06
+  },
+  {
+    "word": "5",
+    "start": 21.06,
+    "end": 21.42
+  },
+  {
+    "word": "de",
+    "start": 21.42,
+    "end": 21.58
+  },
+  {
+    "word": "7",
+    "start": 21.58,
+    "end": 21.88
+  },
+  {
+    "word": "pontos,",
+    "start": 21.88,
+    "end": 22.22
+  },
+  {
+    "word": "traz",
+    "start": 22.56,
+    "end": 22.64
+  },
+  {
+    "word": "core",
+    "start": 22.64,
+    "end": 22.88
+  },
+  {
+    "word": "e",
+    "start": 22.88,
+    "end": 23.06
+  },
+  {
+    "word": "5",
+    "start": 23.06,
+    "end": 23.26
+  },
+  {
+    "word": "de",
+    "start": 23.26,
+    "end": 23.4
+  },
+  {
+    "word": "10",
+    "start": 23.4,
+    "end": 23.56
+  },
+  {
+    "word": "núcleos,",
+    "start": 23.56,
+    "end": 23.98
+  },
+  {
+    "word": "o",
+    "start": 24.16,
+    "end": 24.26
+  },
+  {
+    "word": "dobro",
+    "start": 24.26,
+    "end": 24.56
+  },
+  {
+    "word": "de",
+    "start": 24.56,
+    "end": 24.68
+  },
+  {
+    "word": "memória",
+    "start": 24.68,
+    "end": 25.04
+  },
+  {
+    "word": "com",
+    "start": 25.04,
+    "end": 25.18
+  },
+  {
+    "word": "16",
+    "start": 25.18,
+    "end": 25.5
+  },
+  {
+    "word": "GB",
+    "start": 25.5,
+    "end": 25.68
+  },
+  {
+    "word": "de",
+    "start": 25.68,
+    "end": 25.84
+  },
+  {
+    "word": "RAM",
+    "start": 25.84,
+    "end": 26.02
+  },
+  {
+    "word": "e",
+    "start": 26.02,
+    "end": 26.36
+  },
+  {
+    "word": "o",
+    "start": 26.36,
+    "end": 26.46
+  },
+  {
+    "word": "dobro",
+    "start": 26.46,
+    "end": 26.72
+  },
+  {
+    "word": "de",
+    "start": 26.72,
+    "end": 26.82
+  },
+  {
+    "word": "SSD",
+    "start": 26.82,
+    "end": 27.1
+  },
+  {
+    "word": "com",
+    "start": 27.1,
+    "end": 27.4
+  },
+  {
+    "word": "512",
+    "start": 27.4,
+    "end": 27.8
+  },
+  {
+    "word": "GB.",
+    "start": 27.8,
+    "end": 28.12
+  },
+  {
+    "word": "Já",
+    "start": 28.12,
+    "end": 28.58
+  },
+  {
+    "word": "o",
+    "start": 28.58,
+    "end": 28.64
+  },
+  {
+    "word": "Lenovo",
+    "start": 28.64,
+    "end": 28.92
+  },
+  {
+    "word": "responde",
+    "start": 28.92,
+    "end": 29.34
+  },
+  {
+    "word": "com",
+    "start": 29.34,
+    "end": 29.42
+  },
+  {
+    "word": "Ryzen",
+    "start": 29.42,
+    "end": 29.72
+  },
+  {
+    "word": "5,",
+    "start": 29.72,
+    "end": 30.04
+  },
+  {
+    "word": "tela",
+    "start": 30.26,
+    "end": 30.4
+  },
+  {
+    "word": "Full",
+    "start": 30.4,
+    "end": 30.62
+  },
+  {
+    "word": "HD",
+    "start": 30.62,
+    "end": 30.82
+  },
+  {
+    "word": "IPS,",
+    "start": 30.82,
+    "end": 31.28
+  },
+  {
+    "word": "bateria",
+    "start": 31.5,
+    "end": 31.84
+  },
+  {
+    "word": "maior",
+    "start": 31.84,
+    "end": 32.1
+  },
+  {
+    "word": "de",
+    "start": 32.1,
+    "end": 32.28
+  },
+  {
+    "word": "9",
+    "start": 32.28,
+    "end": 32.44
+  },
+  {
+    "word": "horas",
+    "start": 32.44,
+    "end": 32.74
+  },
+  {
+    "word": "contra",
+    "start": 32.74,
+    "end": 32.98
+  },
+  {
+    "word": "8",
+    "start": 32.98,
+    "end": 33.3
+  },
+  {
+    "word": "e",
+    "start": 33.3,
+    "end": 33.62
+  },
+  {
+    "word": "é",
+    "start": 33.62,
+    "end": 33.7
+  },
+  {
+    "word": "mais",
+    "start": 33.7,
+    "end": 33.8
+  },
+  {
+    "word": "leve",
+    "start": 33.8,
+    "end": 34.04
+  },
+  {
+    "word": "na",
+    "start": 34.04,
+    "end": 34.14
+  },
+  {
+    "word": "mochila,",
+    "start": 34.14,
+    "end": 34.5
+  },
+  {
+    "word": "pesando",
+    "start": 34.58,
+    "end": 34.86
+  },
+  {
+    "word": "1,62",
+    "start": 34.86,
+    "end": 35.58
+  },
+  {
+    "word": "kg.",
+    "start": 35.58,
+    "end": 35.9
+  },
+  {
+    "word": "Os",
+    "start": 36.22,
+    "end": 36.36
+  },
+  {
+    "word": "dois",
+    "start": 36.36,
+    "end": 36.56
+  },
+  {
+    "word": "vem",
+    "start": 36.56,
+    "end": 36.74
+  },
+  {
+    "word": "com",
+    "start": 36.74,
+    "end": 36.86
+  },
+  {
+    "word": "Windows",
+    "start": 36.86,
+    "end": 37.04
+  },
+  {
+    "word": "11,",
+    "start": 37.04,
+    "end": 37.36
+  },
+  {
+    "word": "Wi-Fi",
+    "start": 37.48,
+    "end": 37.74
+  },
+  {
+    "word": "6,",
+    "start": 37.74,
+    "end": 38.0
+  },
+  {
+    "word": "HDMI",
+    "start": 38.16,
+    "end": 38.44
+  },
+  {
+    "word": "e",
+    "start": 38.44,
+    "end": 38.74
+  },
+  {
+    "word": "teclado",
+    "start": 38.74,
+    "end": 39.04
+  },
+  {
+    "word": "numérico.",
+    "start": 39.04,
+    "end": 39.46
+  },
+  {
+    "word": "No",
+    "start": 39.66,
+    "end": 39.74
+  },
+  {
+    "word": "custo",
+    "start": 39.74,
+    "end": 40.0
+  },
+  {
+    "word": "benefício",
+    "start": 40.0,
+    "end": 40.48
+  },
+  {
+    "word": "8,6",
+    "start": 40.48,
+    "end": 41.26
+  },
+  {
+    "word": "contra",
+    "start": 41.26,
+    "end": 41.48
+  },
+  {
+    "word": "7,5.",
+    "start": 41.48,
+    "end": 42.32
+  },
+  {
+    "word": "O",
+    "start": 42.52,
+    "end": 42.62
+  },
+  {
+    "word": "Lenovo",
+    "start": 42.62,
+    "end": 42.98
+  },
+  {
+    "word": "é",
+    "start": 42.98,
+    "end": 43.04
+  },
+  {
+    "word": "a",
+    "start": 43.04,
+    "end": 43.06
+  },
+  {
+    "word": "escolha",
+    "start": 43.06,
+    "end": 43.3
+  },
+  {
+    "word": "mais",
+    "start": 43.3,
+    "end": 43.44
+  },
+  {
+    "word": "equilibrada",
+    "start": 43.44,
+    "end": 43.96
+  },
+  {
+    "word": "para",
+    "start": 43.96,
+    "end": 44.1
+  },
+  {
+    "word": "economizar,",
+    "start": 44.1,
+    "end": 44.52
+  },
+  {
+    "word": "mas",
+    "start": 44.76,
+    "end": 44.86
+  },
+  {
+    "word": "para",
+    "start": 44.86,
+    "end": 44.98
+  },
+  {
+    "word": "multi-tarefa",
+    "start": 44.98,
+    "end": 45.6
+  },
+  {
+    "word": "pesada,",
+    "start": 45.6,
+    "end": 46.02
+  },
+  {
+    "word": "o",
+    "start": 46.1,
+    "end": 46.16
+  },
+  {
+    "word": "Dell",
+    "start": 46.16,
+    "end": 46.26
+  },
+  {
+    "word": "sobra.",
+    "start": 46.26,
+    "end": 46.64
+  },
+  {
+    "word": "Qual",
+    "start": 46.84,
+    "end": 46.96
+  },
+  {
+    "word": "dos",
+    "start": 46.96,
+    "end": 47.1
+  },
+  {
+    "word": "dois",
+    "start": 47.1,
+    "end": 47.26
+  },
+  {
+    "word": "você",
+    "start": 47.26,
+    "end": 47.44
+  },
+  {
+    "word": "levava?",
+    "start": 47.44,
+    "end": 47.78
+  }
+]

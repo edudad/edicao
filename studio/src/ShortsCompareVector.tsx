@@ -32,6 +32,7 @@ export interface SpecRowItem {
 }
 
 export interface ShortsCompareVectorProps {
+  category?: 'celular' | 'notebook';
   audioFile: string;
   words: WordItem[];
   urlLabel: string;
@@ -418,7 +419,7 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
               <div style={{ padding: '10px 26px 14px 26px', backgroundColor: LIGHT.bg }}>
                 <div style={{ backgroundColor: '#ffffff', borderRadius: 26, border: `2px solid ${LIGHT.line}`, padding: '22px' }}>
                   <div style={{ fontSize: 26, fontWeight: 800, color: LIGHT.ink, marginBottom: 14 }}>
-                    Câmeras & Bateria
+                    {props.category === 'notebook' ? 'Memória, SSD & Bateria' : 'Câmeras & Bateria'}
                   </div>
                   {props.sections.camBatRows.map((row, idx) => (
                     <div key={idx} style={{ marginBottom: 10 }}>
@@ -734,10 +735,25 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
                 }}
               >
                 <svg width="124" height="124" viewBox="0 0 124 124" style={{ flexShrink: 0 }}>
-                  <rect x="6" y="6" width="112" height="112" rx="28" fill="#181b22" />
-                  <circle cx="42" cy="40" r="20" fill="#0071e3" stroke="#ffffff" strokeWidth="4" />
-                  <circle cx="42" cy="84" r="20" fill="#0071e3" stroke="#ffffff" strokeWidth="4" />
-                  <circle cx="84" cy="62" r="20" fill="#ff7a1a" stroke="#ffffff" strokeWidth="4" />
+                  {props.category === 'notebook' ? (
+                    <>
+                      <rect x="6" y="16" width="112" height="92" rx="22" fill="#181b22" />
+                      <rect x="18" y="28" width="88" height="44" rx="12" fill="#0071e3" />
+                      <text x="62" y="57" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
+                        SSD
+                      </text>
+                      {[26, 44, 62, 80, 98].map((xPos, i) => (
+                        <rect key={i} x={xPos - 4} y="82" width="8" height="14" rx="3" fill="#ff7a1a" />
+                      ))}
+                    </>
+                  ) : (
+                    <>
+                      <rect x="6" y="6" width="112" height="112" rx="28" fill="#181b22" />
+                      <circle cx="42" cy="40" r="20" fill="#0071e3" stroke="#ffffff" strokeWidth="4" />
+                      <circle cx="42" cy="84" r="20" fill="#0071e3" stroke="#ffffff" strokeWidth="4" />
+                      <circle cx="84" cy="62" r="20" fill="#ff7a1a" stroke="#ffffff" strokeWidth="4" />
+                    </>
+                  )}
                 </svg>
                 <div>
                   <div style={{ fontSize: 19, fontWeight: 800, color: LIGHT.primary }}>{props.brolls.camCard.eyebrow}</div>
@@ -981,48 +997,100 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
 
             <svg width="860" height="360" viewBox="0 0 860 360">
               <rect x="0" y="0" width="860" height="360" rx="30" fill="#edf3fc" />
-              <g transform={`translate(110, ${38 + floatA})`}>
-                <rect x="0" y="0" width="170" height="284" rx="32" fill="#181b22" />
-                <rect x="10" y="10" width="150" height="264" rx="24" fill="#0b4a94" />
-                <rect x="56" y="22" width="58" height="14" rx="7" fill="#181b22" />
-                <circle cx="52" cy="86" r="14" fill="#ffffff" opacity="0.92" />
-                <circle cx="88" cy="86" r="14" fill="#ffffff" opacity="0.92" />
-                <circle cx="124" cy="86" r="14" fill="#ff7a1a" />
-                <rect x="28" y="122" width="114" height="16" rx="8" fill="#93c5fd" />
-                <rect x="24" y="152" width="122" height="58" rx="16" fill="#ffffff" opacity="0.18" />
-                <text x="85" y="190" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
-                  {props.hook.leftPill}
-                </text>
-                <rect x="18" y="230" width="134" height="30" rx="15" fill="#ff7a1a" />
-                <text x="85" y="251" textAnchor="middle" fill="#ffffff" fontSize="15" fontWeight="800" fontFamily="Inter, sans-serif">
-                  {props.hook.leftShort}
-                </text>
-              </g>
+              {props.category === 'notebook' ? (
+                <>
+                  {/* Left Clean Vector Laptop */}
+                  <g transform={`translate(56, ${78 + floatA})`}>
+                    <rect x="18" y="0" width="236" height="158" rx="18" fill="#181b22" />
+                    <rect x="28" y="10" width="216" height="138" rx="11" fill="#0b4a94" />
+                    <rect x="46" y="32" width="116" height="14" rx="7" fill="#93c5fd" />
+                    <rect x="46" y="58" width="180" height="46" rx="12" fill="#ffffff" opacity="0.18" />
+                    <text x="136" y="90" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.leftPill}
+                    </text>
+                    <rect x="52" y="114" width="168" height="24" rx="12" fill="#ff7a1a" />
+                    <text x="136" y="131" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.leftShort}
+                    </text>
+                    {/* Laptop Base */}
+                    <path d="M 0 162 L 272 162 L 260 184 L 12 184 Z" fill="#334155" />
+                    <rect x="108" y="166" width="56" height="6" rx="3" fill="#94a3b8" />
+                  </g>
 
-              <g transform="translate(430, 180)">
-                <circle cx="0" cy="0" r="54" fill="#181b22" />
-                <text x="0" y="14" textAnchor="middle" fill="#ffffff" fontSize="38" fontWeight="800" fontFamily="Inter, sans-serif">
-                  VS
-                </text>
-                <line x1="-145" y1="0" x2="-62" y2="0" stroke="#ff7a1a" strokeWidth="6" strokeDasharray="12 10" strokeDashoffset={-waveOffset} strokeLinecap="round" />
-                <line x1="62" y1="0" x2="145" y2="0" stroke="#0071e3" strokeWidth="6" strokeDasharray="12 10" strokeDashoffset={waveOffset} strokeLinecap="round" />
-              </g>
+                  {/* Center VS */}
+                  <g transform="translate(430, 174)">
+                    <circle cx="0" cy="0" r="46" fill="#181b22" />
+                    <text x="0" y="13" textAnchor="middle" fill="#ffffff" fontSize="34" fontWeight="800" fontFamily="Inter, sans-serif">
+                      VS
+                    </text>
+                    <line x1="-96" y1="0" x2="-52" y2="0" stroke="#ff7a1a" strokeWidth="6" strokeDasharray="10 8" strokeDashoffset={-waveOffset} strokeLinecap="round" />
+                    <line x1="52" y1="0" x2="96" y2="0" stroke="#0071e3" strokeWidth="6" strokeDasharray="10 8" strokeDashoffset={waveOffset} strokeLinecap="round" />
+                  </g>
 
-              <g transform={`translate(580, ${38 + floatB})`}>
-                <rect x="0" y="0" width="170" height="284" rx="32" fill="#181b22" />
-                <rect x="10" y="10" width="150" height="264" rx="24" fill="#0071e3" />
-                <circle cx="85" cy="28" r="7" fill="#181b22" />
-                <rect x="28" y="88" width="114" height="20" rx="10" fill="#ffffff" opacity="0.95" />
-                <rect x="28" y="122" width="86" height="16" rx="8" fill="#bfdbfe" />
-                <rect x="24" y="152" width="122" height="58" rx="16" fill="#ffffff" opacity="0.2" />
-                <text x="85" y="190" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
-                  {props.hook.rightPill}
-                </text>
-                <rect x="18" y="230" width="134" height="30" rx="15" fill="#1d9b4a" />
-                <text x="85" y="251" textAnchor="middle" fill="#ffffff" fontSize="15" fontWeight="800" fontFamily="Inter, sans-serif">
-                  {props.hook.rightShort}
-                </text>
-              </g>
+                  {/* Right Clean Vector Laptop */}
+                  <g transform={`translate(532, ${78 + floatB})`}>
+                    <rect x="18" y="0" width="236" height="158" rx="18" fill="#181b22" />
+                    <rect x="28" y="10" width="216" height="138" rx="11" fill="#0071e3" />
+                    <rect x="46" y="32" width="116" height="14" rx="7" fill="#bfdbfe" />
+                    <rect x="46" y="58" width="180" height="46" rx="12" fill="#ffffff" opacity="0.2" />
+                    <text x="136" y="90" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.rightPill}
+                    </text>
+                    <rect x="52" y="114" width="168" height="24" rx="12" fill="#1d9b4a" />
+                    <text x="136" y="131" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.rightShort}
+                    </text>
+                    {/* Laptop Base */}
+                    <path d="M 0 162 L 272 162 L 260 184 L 12 184 Z" fill="#334155" />
+                    <rect x="108" y="166" width="56" height="6" rx="3" fill="#94a3b8" />
+                  </g>
+                </>
+              ) : (
+                <>
+                  <g transform={`translate(110, ${38 + floatA})`}>
+                    <rect x="0" y="0" width="170" height="284" rx="32" fill="#181b22" />
+                    <rect x="10" y="10" width="150" height="264" rx="24" fill="#0b4a94" />
+                    <rect x="56" y="22" width="58" height="14" rx="7" fill="#181b22" />
+                    <circle cx="52" cy="86" r="14" fill="#ffffff" opacity="0.92" />
+                    <circle cx="88" cy="86" r="14" fill="#ffffff" opacity="0.92" />
+                    <circle cx="124" cy="86" r="14" fill="#ff7a1a" />
+                    <rect x="28" y="122" width="114" height="16" rx="8" fill="#93c5fd" />
+                    <rect x="24" y="152" width="122" height="58" rx="16" fill="#ffffff" opacity="0.18" />
+                    <text x="85" y="190" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.leftPill}
+                    </text>
+                    <rect x="18" y="230" width="134" height="30" rx="15" fill="#ff7a1a" />
+                    <text x="85" y="251" textAnchor="middle" fill="#ffffff" fontSize="15" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.leftShort}
+                    </text>
+                  </g>
+
+                  <g transform="translate(430, 180)">
+                    <circle cx="0" cy="0" r="54" fill="#181b22" />
+                    <text x="0" y="14" textAnchor="middle" fill="#ffffff" fontSize="38" fontWeight="800" fontFamily="Inter, sans-serif">
+                      VS
+                    </text>
+                    <line x1="-145" y1="0" x2="-62" y2="0" stroke="#ff7a1a" strokeWidth="6" strokeDasharray="12 10" strokeDashoffset={-waveOffset} strokeLinecap="round" />
+                    <line x1="62" y1="0" x2="145" y2="0" stroke="#0071e3" strokeWidth="6" strokeDasharray="12 10" strokeDashoffset={waveOffset} strokeLinecap="round" />
+                  </g>
+
+                  <g transform={`translate(580, ${38 + floatB})`}>
+                    <rect x="0" y="0" width="170" height="284" rx="32" fill="#181b22" />
+                    <rect x="10" y="10" width="150" height="264" rx="24" fill="#0071e3" />
+                    <circle cx="85" cy="28" r="7" fill="#181b22" />
+                    <rect x="28" y="88" width="114" height="20" rx="10" fill="#ffffff" opacity="0.95" />
+                    <rect x="28" y="122" width="86" height="16" rx="8" fill="#bfdbfe" />
+                    <rect x="24" y="152" width="122" height="58" rx="16" fill="#ffffff" opacity="0.2" />
+                    <text x="85" y="190" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.rightPill}
+                    </text>
+                    <rect x="18" y="230" width="134" height="30" rx="15" fill="#1d9b4a" />
+                    <text x="85" y="251" textAnchor="middle" fill="#ffffff" fontSize="15" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.rightShort}
+                    </text>
+                  </g>
+                </>
+              )}
             </svg>
 
             <div
