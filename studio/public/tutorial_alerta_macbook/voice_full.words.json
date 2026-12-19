@@ -1,0 +1,747 @@
+[
+  {
+    "word": "Para",
+    "start": 0.0,
+    "end": 0.38
+  },
+  {
+    "word": "de",
+    "start": 0.38,
+    "end": 0.54
+  },
+  {
+    "word": "ficar",
+    "start": 0.54,
+    "end": 0.72
+  },
+  {
+    "word": "dando",
+    "start": 0.72,
+    "end": 0.9
+  },
+  {
+    "word": "F5",
+    "start": 0.9,
+    "end": 1.32
+  },
+  {
+    "word": "em",
+    "start": 1.32,
+    "end": 1.46
+  },
+  {
+    "word": "loja",
+    "start": 1.46,
+    "end": 1.66
+  },
+  {
+    "word": "esperando",
+    "start": 1.66,
+    "end": 1.98
+  },
+  {
+    "word": "promoção.",
+    "start": 1.98,
+    "end": 2.54
+  },
+  {
+    "word": "Vou",
+    "start": 2.88,
+    "end": 2.98
+  },
+  {
+    "word": "te",
+    "start": 2.98,
+    "end": 3.08
+  },
+  {
+    "word": "mostrar",
+    "start": 3.08,
+    "end": 3.34
+  },
+  {
+    "word": "em",
+    "start": 3.34,
+    "end": 3.52
+  },
+  {
+    "word": "30",
+    "start": 3.52,
+    "end": 3.8
+  },
+  {
+    "word": "segundos",
+    "start": 3.8,
+    "end": 4.26
+  },
+  {
+    "word": "como",
+    "start": 4.26,
+    "end": 4.64
+  },
+  {
+    "word": "deixar",
+    "start": 4.64,
+    "end": 4.9
+  },
+  {
+    "word": "o",
+    "start": 4.9,
+    "end": 5.0
+  },
+  {
+    "word": "Comparadois",
+    "start": 5.0,
+    "end": 5.52
+  },
+  {
+    "word": "vigiando",
+    "start": 5.52,
+    "end": 6.14
+  },
+  {
+    "word": "o",
+    "start": 6.14,
+    "end": 6.26
+  },
+  {
+    "word": "preço",
+    "start": 6.26,
+    "end": 6.42
+  },
+  {
+    "word": "do",
+    "start": 6.42,
+    "end": 6.62
+  },
+  {
+    "word": "produto",
+    "start": 6.62,
+    "end": 6.84
+  },
+  {
+    "word": "que",
+    "start": 6.84,
+    "end": 7.02
+  },
+  {
+    "word": "você",
+    "start": 7.02,
+    "end": 7.2
+  },
+  {
+    "word": "quer.",
+    "start": 7.2,
+    "end": 7.44
+  },
+  {
+    "word": "Usando",
+    "start": 7.66,
+    "end": 8.02
+  },
+  {
+    "word": "o",
+    "start": 8.02,
+    "end": 8.12
+  },
+  {
+    "word": "MacBook",
+    "start": 8.12,
+    "end": 8.48
+  },
+  {
+    "word": "Air",
+    "start": 8.48,
+    "end": 8.72
+  },
+  {
+    "word": "M3",
+    "start": 8.72,
+    "end": 9.16
+  },
+  {
+    "word": "de",
+    "start": 9.16,
+    "end": 9.28
+  },
+  {
+    "word": "exemplo.",
+    "start": 9.28,
+    "end": 9.6
+  },
+  {
+    "word": "Primeiro,",
+    "start": 9.92,
+    "end": 10.34
+  },
+  {
+    "word": "abre",
+    "start": 10.6,
+    "end": 10.78
+  },
+  {
+    "word": "a",
+    "start": 10.78,
+    "end": 10.86
+  },
+  {
+    "word": "ficha",
+    "start": 10.86,
+    "end": 11.16
+  },
+  {
+    "word": "do",
+    "start": 11.16,
+    "end": 11.3
+  },
+  {
+    "word": "produto",
+    "start": 11.3,
+    "end": 11.56
+  },
+  {
+    "word": "no",
+    "start": 11.56,
+    "end": 11.78
+  },
+  {
+    "word": "site.",
+    "start": 11.78,
+    "end": 12.1
+  },
+  {
+    "word": "Hoje",
+    "start": 12.52,
+    "end": 12.72
+  },
+  {
+    "word": "esse",
+    "start": 12.72,
+    "end": 12.88
+  },
+  {
+    "word": "MacBook",
+    "start": 12.88,
+    "end": 13.24
+  },
+  {
+    "word": "Air",
+    "start": 13.24,
+    "end": 13.56
+  },
+  {
+    "word": "13 M3",
+    "start": 13.56,
+    "end": 14.36
+  },
+  {
+    "word": "está",
+    "start": 14.36,
+    "end": 14.52
+  },
+  {
+    "word": "saindo",
+    "start": 14.52,
+    "end": 14.74
+  },
+  {
+    "word": "por",
+    "start": 14.74,
+    "end": 14.96
+  },
+  {
+    "word": "R$ 7.297.",
+    "start": 14.96,
+    "end": 16.6
+  },
+  {
+    "word": "Logo",
+    "start": 17.16,
+    "end": 17.68
+  },
+  {
+    "word": "abaixo",
+    "start": 17.68,
+    "end": 17.94
+  },
+  {
+    "word": "do",
+    "start": 17.94,
+    "end": 18.04
+  },
+  {
+    "word": "preço,",
+    "start": 18.04,
+    "end": 18.3
+  },
+  {
+    "word": "é",
+    "start": 18.58,
+    "end": 18.72
+  },
+  {
+    "word": "só",
+    "start": 18.72,
+    "end": 18.84
+  },
+  {
+    "word": "clicar",
+    "start": 18.84,
+    "end": 19.08
+  },
+  {
+    "word": "no",
+    "start": 19.08,
+    "end": 19.22
+  },
+  {
+    "word": "coração",
+    "start": 19.22,
+    "end": 19.58
+  },
+  {
+    "word": "em",
+    "start": 19.58,
+    "end": 19.78
+  },
+  {
+    "word": "favoritar,",
+    "start": 19.78,
+    "end": 20.38
+  },
+  {
+    "word": "assim",
+    "start": 20.68,
+    "end": 20.94
+  },
+  {
+    "word": "ele",
+    "start": 20.94,
+    "end": 21.06
+  },
+  {
+    "word": "já",
+    "start": 21.06,
+    "end": 21.22
+  },
+  {
+    "word": "fica",
+    "start": 21.22,
+    "end": 21.38
+  },
+  {
+    "word": "salvo",
+    "start": 21.38,
+    "end": 21.8
+  },
+  {
+    "word": "na",
+    "start": 21.8,
+    "end": 21.92
+  },
+  {
+    "word": "sua",
+    "start": 21.92,
+    "end": 22.06
+  },
+  {
+    "word": "conta",
+    "start": 22.06,
+    "end": 22.36
+  },
+  {
+    "word": "para",
+    "start": 22.36,
+    "end": 22.52
+  },
+  {
+    "word": "você",
+    "start": 22.52,
+    "end": 22.74
+  },
+  {
+    "word": "não",
+    "start": 22.74,
+    "end": 22.94
+  },
+  {
+    "word": "perder",
+    "start": 22.94,
+    "end": 23.2
+  },
+  {
+    "word": "de",
+    "start": 23.2,
+    "end": 23.38
+  },
+  {
+    "word": "vista",
+    "start": 23.38,
+    "end": 23.64
+  },
+  {
+    "word": "e",
+    "start": 23.64,
+    "end": 23.72
+  },
+  {
+    "word": "comparar",
+    "start": 23.72,
+    "end": 24.04
+  },
+  {
+    "word": "depois.",
+    "start": 24.04,
+    "end": 24.32
+  },
+  {
+    "word": "Agora",
+    "start": 24.72,
+    "end": 25.02
+  },
+  {
+    "word": "rola",
+    "start": 25.02,
+    "end": 25.3
+  },
+  {
+    "word": "um",
+    "start": 25.3,
+    "end": 25.4
+  },
+  {
+    "word": "pouquinho",
+    "start": 25.4,
+    "end": 25.62
+  },
+  {
+    "word": "até",
+    "start": 25.62,
+    "end": 25.86
+  },
+  {
+    "word": "a",
+    "start": 25.86,
+    "end": 25.96
+  },
+  {
+    "word": "parte",
+    "start": 25.96,
+    "end": 26.2
+  },
+  {
+    "word": "Vale",
+    "start": 26.2,
+    "end": 26.54
+  },
+  {
+    "word": "Comprar",
+    "start": 26.54,
+    "end": 26.88
+  },
+  {
+    "word": "Agora.",
+    "start": 26.88,
+    "end": 27.16
+  },
+  {
+    "word": "Além",
+    "start": 27.16,
+    "end": 27.74
+  },
+  {
+    "word": "de",
+    "start": 27.74,
+    "end": 27.86
+  },
+  {
+    "word": "ver",
+    "start": 27.86,
+    "end": 27.98
+  },
+  {
+    "word": "o",
+    "start": 27.98,
+    "end": 28.04
+  },
+  {
+    "word": "histórico",
+    "start": 28.04,
+    "end": 28.36
+  },
+  {
+    "word": "de",
+    "start": 28.36,
+    "end": 28.5
+  },
+  {
+    "word": "preços,",
+    "start": 28.5,
+    "end": 28.86
+  },
+  {
+    "word": "você",
+    "start": 29.16,
+    "end": 29.32
+  },
+  {
+    "word": "encontra",
+    "start": 29.32,
+    "end": 29.6
+  },
+  {
+    "word": "o",
+    "start": 29.6,
+    "end": 29.78
+  },
+  {
+    "word": "alerta",
+    "start": 29.78,
+    "end": 30.2
+  },
+  {
+    "word": "de",
+    "start": 30.2,
+    "end": 30.32
+  },
+  {
+    "word": "queda",
+    "start": 30.32,
+    "end": 30.52
+  },
+  {
+    "word": "de",
+    "start": 30.52,
+    "end": 30.74
+  },
+  {
+    "word": "preço.",
+    "start": 30.74,
+    "end": 31.02
+  },
+  {
+    "word": "É",
+    "start": 31.3,
+    "end": 31.4
+  },
+  {
+    "word": "só",
+    "start": 31.4,
+    "end": 31.56
+  },
+  {
+    "word": "digitar",
+    "start": 31.56,
+    "end": 31.88
+  },
+  {
+    "word": "quanto",
+    "start": 31.88,
+    "end": 32.14
+  },
+  {
+    "word": "quer",
+    "start": 32.14,
+    "end": 32.34
+  },
+  {
+    "word": "pagar,",
+    "start": 32.34,
+    "end": 32.6
+  },
+  {
+    "word": "o",
+    "start": 32.9,
+    "end": 32.98
+  },
+  {
+    "word": "site",
+    "start": 32.98,
+    "end": 33.14
+  },
+  {
+    "word": "até",
+    "start": 33.14,
+    "end": 33.38
+  },
+  {
+    "word": "já",
+    "start": 33.38,
+    "end": 33.6
+  },
+  {
+    "word": "sugere",
+    "start": 33.6,
+    "end": 34.06
+  },
+  {
+    "word": "R$ 6.567,",
+    "start": 34.06,
+    "end": 35.68
+  },
+  {
+    "word": "clicar",
+    "start": 35.78,
+    "end": 36.48
+  },
+  {
+    "word": "em",
+    "start": 36.48,
+    "end": 36.64
+  },
+  {
+    "word": "Criar",
+    "start": 36.64,
+    "end": 36.98
+  },
+  {
+    "word": "alerta",
+    "start": 36.98,
+    "end": 37.42
+  },
+  {
+    "word": "e",
+    "start": 37.42,
+    "end": 37.6
+  },
+  {
+    "word": "pronto.",
+    "start": 37.6,
+    "end": 37.84
+  },
+  {
+    "word": "Você",
+    "start": 38.22,
+    "end": 38.34
+  },
+  {
+    "word": "acompanha",
+    "start": 38.34,
+    "end": 38.74
+  },
+  {
+    "word": "tudo",
+    "start": 38.74,
+    "end": 38.88
+  },
+  {
+    "word": "direto",
+    "start": 38.88,
+    "end": 39.36
+  },
+  {
+    "word": "no",
+    "start": 39.36,
+    "end": 39.46
+  },
+  {
+    "word": "painel",
+    "start": 39.46,
+    "end": 39.76
+  },
+  {
+    "word": "da",
+    "start": 39.76,
+    "end": 39.82
+  },
+  {
+    "word": "sua",
+    "start": 39.82,
+    "end": 39.96
+  },
+  {
+    "word": "conta",
+    "start": 39.96,
+    "end": 40.3
+  },
+  {
+    "word": "e",
+    "start": 40.3,
+    "end": 40.44
+  },
+  {
+    "word": "compra",
+    "start": 40.44,
+    "end": 40.66
+  },
+  {
+    "word": "só",
+    "start": 40.66,
+    "end": 40.88
+  },
+  {
+    "word": "quando",
+    "start": 40.88,
+    "end": 41.1
+  },
+  {
+    "word": "o",
+    "start": 41.1,
+    "end": 41.22
+  },
+  {
+    "word": "preço",
+    "start": 41.22,
+    "end": 41.38
+  },
+  {
+    "word": "realmente",
+    "start": 41.38,
+    "end": 41.84
+  },
+  {
+    "word": "valer",
+    "start": 41.84,
+    "end": 42.24
+  },
+  {
+    "word": "a",
+    "start": 42.24,
+    "end": 42.26
+  },
+  {
+    "word": "pena.",
+    "start": 42.26,
+    "end": 42.46
+  },
+  {
+    "word": "Qual",
+    "start": 42.88,
+    "end": 43.02
+  },
+  {
+    "word": "produto",
+    "start": 43.02,
+    "end": 43.36
+  },
+  {
+    "word": "você",
+    "start": 43.36,
+    "end": 43.52
+  },
+  {
+    "word": "vai",
+    "start": 43.52,
+    "end": 43.6
+  },
+  {
+    "word": "colocar",
+    "start": 43.6,
+    "end": 43.84
+  },
+  {
+    "word": "no",
+    "start": 43.84,
+    "end": 43.98
+  },
+  {
+    "word": "alerta",
+    "start": 43.98,
+    "end": 44.28
+  },
+  {
+    "word": "hoje?",
+    "start": 44.28,
+    "end": 44.5
+  }
+]

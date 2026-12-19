@@ -15,6 +15,7 @@ import { ShortsIphone18ProMax } from './ShortsIphone18ProMax';
 import { InstagramPostCard } from './InstagramPostCard';
 import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
 import { ShortsCompareVector } from './ShortsCompareVector';
+import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
 import words18ProVsS26 from '../public/iphone18_pro_vs_s26/voice_full.words.json';
 import words18PmVsS26u from '../public/iphone18_pm_vs_s26u/voice_full.words.json';
 import wordsNotebookDellLenovo from '../public/notebook_lenovo_vs_dell/voice_full.words.json';
@@ -462,6 +463,14 @@ export const RemotionRoot: React.FC = () => {
           },
         }}
       />
+      <Composition
+        id="ShortsTutorialAlertaPreco"
+        component={ShortsTutorialAlertaPreco}
+        durationInFrames={1342}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Still
         id="InstagramIphone18ProMax"
         component={InstagramPostCard}
@@ -641,6 +650,27 @@ export const RemotionRoot: React.FC = () => {
             'Os dois trazem tela 15,6" Full HD, Windows 11, Wi-Fi 6 e teclado numérico',
           ],
           footerNote: 'Veredito: IdeaPad Slim 3 é a escolha mais equilibrada',
+        }}
+      />
+      <Still
+        id="InstagramTutorialAlertaPreco"
+        component={InstagramPostCard}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          mode: 'single' as const,
+          eyebrow: 'DICA COMPARADOIS',
+          title: 'Pare de dar F5: crie seu Alerta de Preço!',
+          price: 'R$ 7.297',
+          priceSub: 'Exemplo: Apple MacBook Air 13 M3',
+          imageFile: 'tutorial_alerta_macbook/macbook_air_m3.webp',
+          highlights: [
+            { label: 'Passo 1 · Salvar', value: 'Clique em ♡ Favoritar', accent: true },
+            { label: 'Passo 2 · Meta', value: 'Defina quanto quer pagar', accent: true },
+            { label: 'Histórico Real', value: 'Veja se vale comprar agora' },
+            { label: 'Painel da Conta', value: '100% grátis e sem F5' },
+          ],
+          footerNote: 'Meta sugerida: R$ 6.567 (-10%)',
         }}
       />
     </>
