@@ -28,6 +28,8 @@ footage/audio/*
 !footage/audio/.gitkeep
 exports/*
 !exports/.gitkeep
+em_producao/*
+!em_producao/.gitkeep
 prontos_para_publicar/*
 !prontos_para_publicar/.gitkeep
 projects/*/work/

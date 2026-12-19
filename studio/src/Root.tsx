@@ -13,6 +13,7 @@ import { ShortsIphone17RealFinal } from './ShortsIphone17RealFinal';
 import { OutroComparadois9x16 } from './OutroComparadois9x16';
 import { ShortsIphone18ProMax } from './ShortsIphone18ProMax';
 import { InstagramPostCard } from './InstagramPostCard';
+import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
 import { DEFAULT_COMPARISON_PROPS } from './theme';
 
 export const RemotionRoot: React.FC = () => {
@@ -154,6 +155,14 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition
+        id="ShortsIphone17VsProVector"
+        component={ShortsIphone17VsProVector}
+        durationInFrames={1484}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Still
         id="InstagramIphone18ProMax"
         component={InstagramPostCard}
@@ -203,6 +212,38 @@ export const RemotionRoot: React.FC = () => {
             'Os dois já têm tela OLED LTPO de 120 Hz e 3.000 nits',
             'iPhone 17 sai 41% mais barato (- R$ 4.159 no bolso)',
             'Pro Max entrega 12 GB RAM, 3 câmeras e 4.823 mAh',
+          ],
+          footerNote: 'Veredito: iPhone 17 é a escolha mais equilibrada',
+        }}
+      />
+      <Still
+        id="InstagramIphone17VsPro"
+        component={InstagramPostCard}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          mode: 'compare' as const,
+          eyebrow: 'DUELO COMPARADOIS',
+          title: 'iPhone 17 vs iPhone 17 Pro',
+          left: {
+            name: 'iPhone 17',
+            price: 'R$ 5.828',
+            score: '9,6/10',
+            imageFile: 'iphone17_vs_pro/iphone17.webp',
+            badge: 'CUSTO-BENEFÍCIO',
+            winner: true,
+          },
+          right: {
+            name: '17 Pro',
+            price: 'R$ 9.138',
+            score: '6,7/10',
+            imageFile: 'iphone17_vs_pro/iphone17_pro.webp',
+            badge: '6/8 SPECS',
+          },
+          highlights: [
+            'Exatamente a mesma tela 6,3" OLED de 120 Hz e 3.000 nits',
+            'iPhone 17 sai 36% mais barato (- R$ 3.310) e pesa só 177 g',
+            '17 Pro traz chip A19 Pro, 12 GB RAM, 3 câmeras e 4K 120 fps',
           ],
           footerNote: 'Veredito: iPhone 17 é a escolha mais equilibrada',
         }}
