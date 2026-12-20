@@ -16,6 +16,7 @@ import { InstagramPostCard } from './InstagramPostCard';
 import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
 import { ShortsCompareVector } from './ShortsCompareVector';
 import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
+import { FeedPostTemplates } from './FeedPostTemplates';
 import words18ProVsS26 from '../public/iphone18_pro_vs_s26/voice_full.words.json';
 import words18PmVsS26u from '../public/iphone18_pm_vs_s26u/voice_full.words.json';
 import wordsNotebookDellLenovo from '../public/notebook_lenovo_vs_dell/voice_full.words.json';
@@ -473,204 +474,319 @@ export const RemotionRoot: React.FC = () => {
       />
       <Still
         id="InstagramIphone18ProMax"
-        component={InstagramPostCard}
+        component={FeedPostTemplates}
         width={1080}
         height={1350}
         defaultProps={{
-          mode: 'single' as const,
-          eyebrow: 'NOVO LANÇAMENTO',
-          title: 'iPhone 18 Pro Max: vale mais de R$ 12.600?',
-          price: 'R$ 12.609',
-          priceSub: 'Menor preço hoje · Mercado Livre',
+          variant: 'pros-cons' as const,
+          eyebrow: 'VALE A PENA EM 2026?',
+          eyebrowPill: 'RESUMO SINCERO',
+          productName: 'IPHONE 18 PRO MAX',
           imageFile: 'iphone18/iphone18_promax.webp',
-          highlights: [
-            { label: 'Chip & Desempenho', value: 'A20 Pro · 2,92M AnTuTu', accent: true },
-            { label: 'Bateria & Recarga', value: '5.567 mAh · 60 W', accent: true },
-            { label: 'Câmeras & Vídeo', value: '3× 48 MP · 4K 120 fps' },
-            { label: 'Tela & Conexão', value: '6,9" 120 Hz · Wi-Fi 7' },
+          pros: [
+            'Chip A20 Pro (2,92M AnTuTu)',
+            'Bateria de 5.567 mAh + 60 W',
+            'Tela 6,9" OLED · 120 Hz · 3.000 nits',
+            '3 câmeras 48 MP + 4K 120 fps',
           ],
-          footerNote: '+ R$ 2.793 vs iPhone 17 Pro Max',
+          cons: [
+            'Preço elevado: R$ 12.609',
+            'R$ 2.793 acima do 17 Pro Max',
+            'Mais pesado na mão (249 g)',
+            'Armazenamento base de 256 GB',
+          ],
+          verdictTitle: 'VEREDITO: EXCELENTE, MAS CARO',
+          verdictSub: 'Crie alerta de preço abaixo de R$ 11.348',
+          highlightBadgeTop: 'MENOR PREÇO',
+          highlightBadgeValue: 'R$ 12.609',
+          footerCta: 'SALVE ESTE POST PARA NÃO ESQUECER',
         }}
       />
       <Still
         id="InstagramIphone17VsProMax"
-        component={InstagramPostCard}
+        component={FeedPostTemplates}
         width={1080}
         height={1350}
         defaultProps={{
-          mode: 'compare' as const,
-          eyebrow: 'DUELO COMPARADOIS',
-          title: 'iPhone 17 vs iPhone 17 Pro Max',
+          variant: 'alert' as const,
+          headlineTop: 'NÃO COMPRE',
+          headlineBottom: 'O ERRADO!',
+          alertBanner: 'DIFERENÇA DE R$ 4.159',
           left: {
-            name: 'iPhone 17',
-            price: 'R$ 5.909',
-            score: '9,3/10',
-            imageFile: 'iphone17/iphone17.webp',
-            badge: 'CUSTO-BENEFÍCIO',
-            winner: true,
+            name: '17 PRO MAX',
+            imageFile: 'iphone17/iphone17_promax.webp',
+            price: 'R$ 10.069',
+            sub: 'SÓ ELE TEM:',
+            callouts: ['Tela 6,9" + 4.823 mAh', '12 GB RAM + 3 Câmeras'],
           },
           right: {
-            name: '17 Pro Max',
-            price: 'R$ 10.069',
-            score: '6,2/10',
-            imageFile: 'iphone17/iphone17_promax.webp',
-            badge: '5/7 SPECS',
+            name: 'IPHONE 17',
+            imageFile: 'iphone17/iphone17.webp',
+            price: 'R$ 5.909',
+            sub: '41% MAIS BARATO · NOTA 9,3/10',
           },
-          highlights: [
-            'Os dois já têm tela OLED LTPO de 120 Hz e 3.000 nits',
-            'iPhone 17 sai 41% mais barato (- R$ 4.159 no bolso)',
-            'Pro Max entrega 12 GB RAM, 3 câmeras e 4.823 mAh',
-          ],
-          footerNote: 'Veredito: iPhone 17 é a escolha mais equilibrada',
+          questionBanner: 'OS DOIS TÊM TELA 120 HZ: VALE PAGAR R$ 4.159 A MAIS?',
+          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
         }}
       />
       <Still
         id="InstagramIphone17VsPro"
-        component={InstagramPostCard}
+        component={FeedPostTemplates}
         width={1080}
         height={1350}
         defaultProps={{
-          mode: 'compare' as const,
-          eyebrow: 'DUELO COMPARADOIS',
-          title: 'iPhone 17 vs iPhone 17 Pro',
+          variant: 'vs-split' as const,
+          headerTitle: 'QUAL VALE MAIS A PENA?',
+          headerPill: 'COMPARAÇÃO DIRETA',
           left: {
-            name: 'iPhone 17',
-            price: 'R$ 5.828',
-            score: '9,6/10',
-            imageFile: 'iphone17_vs_pro/iphone17.webp',
-            badge: 'CUSTO-BENEFÍCIO',
-            winner: true,
+            name: 'IPHONE 17 PRO',
+            imageFile: 'iphone17_vs_pro/iphone17_pro.webp',
+            specs: [
+              '⚡ Chip A19 Pro · 12 GB RAM',
+              '📸 3 Câmeras · 4K 120 fps',
+              '📱 Tela 6,3" OLED · 120 Hz',
+            ],
+            price: 'R$ 9.138',
           },
           right: {
-            name: '17 Pro',
-            price: 'R$ 9.138',
-            score: '6,7/10',
-            imageFile: 'iphone17_vs_pro/iphone17_pro.webp',
-            badge: '6/8 SPECS',
+            name: 'IPHONE 17',
+            imageFile: 'iphone17_vs_pro/iphone17.webp',
+            specs: [
+              '📱 Mesma Tela 6,3" · 120 Hz',
+              '🪶 Mais leve: apenas 177 g',
+              '🏆 Nota 9,6/10 · -36% preço',
+            ],
+            price: 'R$ 5.828',
           },
-          highlights: [
-            'Exatamente a mesma tela 6,3" OLED de 120 Hz e 3.000 nits',
-            'iPhone 17 sai 36% mais barato (- R$ 3.310) e pesa só 177 g',
-            '17 Pro traz chip A19 Pro, 12 GB RAM, 3 câmeras e 4K 120 fps',
-          ],
-          footerNote: 'Veredito: iPhone 17 é a escolha mais equilibrada',
+          footerQuestion: 'COMENTE: QUAL VOCÊ ESCOLHE?',
         }}
       />
       <Still
         id="InstagramIphone18ProVsS26"
-        component={InstagramPostCard}
+        component={FeedPostTemplates}
         width={1080}
         height={1350}
         defaultProps={{
-          mode: 'compare' as const,
-          eyebrow: 'DUELO COMPARADOIS',
-          title: 'iPhone 18 Pro vs Galaxy S26',
+          variant: 'alert' as const,
+          headlineTop: 'NÃO COMPRE',
+          headlineBottom: 'O ERRADO!',
+          alertBanner: 'DIFERENÇA DE R$ 7.440',
           left: {
-            name: 'iPhone 18 Pro',
-            price: 'R$ 11.639',
-            score: '4,1/10',
+            name: 'IPHONE 18 PRO',
             imageFile: 'iphone18_pro_vs_s26/iphone18_pro.webp',
-            badge: '8/14 SPECS',
+            price: 'R$ 11.639',
+            sub: 'SÓ ELE TEM:',
+            callouts: ['Chip A20 Pro · 2,85M AnTuTu', 'Recarga 60 W + 3.000 nits'],
           },
           right: {
-            name: 'Galaxy S26',
-            price: 'R$ 4.199',
-            score: '9,2/10',
+            name: 'GALAXY S26',
             imageFile: 'iphone18_pro_vs_s26/galaxy_s26.webp',
-            badge: 'CUSTO-BENEFÍCIO',
-            winner: true,
+            price: 'R$ 4.199',
+            sub: '64% MAIS BARATO · NOTA 9,2/10',
           },
-          highlights: [
-            'Galaxy S26 sai 64% mais barato (- R$ 7.440 no bolso)',
-            'S26 entrega 12 GB RAM, 50 MP em 8K, 4.300 mAh e pesa só 164 g',
-            'iPhone 18 Pro lidera no chip A20 Pro (2,85M) e recarga 60 W',
-          ],
-          footerNote: 'Veredito: Galaxy S26 é a escolha mais equilibrada',
+          questionBanner: '12 GB RAM E 50 MP POR 64% MENOS: QUAL VOCÊ LEVA?',
+          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
         }}
       />
       <Still
         id="InstagramIphone18ProMaxVsS26Ultra"
-        component={InstagramPostCard}
+        component={FeedPostTemplates}
         width={1080}
         height={1350}
         defaultProps={{
-          mode: 'compare' as const,
-          eyebrow: 'DUELO COMPARADOIS',
-          title: '18 Pro Max vs Galaxy S26 Ultra',
+          variant: 'vs-split' as const,
+          headerTitle: 'QUAL VALE MAIS A PENA?',
+          headerPill: 'DUELO DE TOPOS DE LINHA',
           left: {
-            name: '18 Pro Max',
-            price: 'R$ 12.609',
-            score: '5,5/10',
+            name: '18 PRO MAX',
             imageFile: 'iphone18_pm_vs_s26u/iphone18_promax.webp',
-            badge: '7/15 SPECS',
+            specs: [
+              '🔋 Bateria 5.567 mAh · 60 W',
+              '📱 6,9" 120 Hz · 3.000 nits',
+              '⚡ Chip A20 Pro · Frontal 18 MP',
+            ],
+            price: 'R$ 12.609',
           },
           right: {
-            name: 'S26 Ultra',
-            price: 'R$ 6.999',
-            score: '9,6/10',
+            name: 'S26 ULTRA',
             imageFile: 'iphone18_pm_vs_s26u/galaxy_s26_ultra.webp',
-            badge: 'CUSTO-BENEFÍCIO',
-            winner: true,
+            specs: [
+              '📸 4 Câmeras · 200 MP · 8K',
+              '⚡ 3,20M AnTuTu · Tela QHD+',
+              '🏆 Nota 9,6/10 · -44% preço',
+            ],
+            price: 'R$ 6.999',
           },
-          highlights: [
-            'Galaxy S26 Ultra vence 8/15 specs e sai 44% mais barato (- R$ 5.610)',
-            'S26 Ultra traz 3,2M AnTuTu, 4 câmeras (200 MP · 8K) e tela QHD+',
-            '18 Pro Max responde com bateria 5.567 mAh, 60 W e 3.000 nits',
-          ],
-          footerNote: 'Veredito: Galaxy S26 Ultra é a escolha mais equilibrada',
+          footerQuestion: 'COMENTE: QUAL DOS DOIS VOCÊ LEVA?',
         }}
       />
       <Still
         id="InstagramDellVsLenovoNotebook"
-        component={InstagramPostCard}
+        component={FeedPostTemplates}
         width={1080}
         height={1350}
         defaultProps={{
-          mode: 'compare' as const,
-          eyebrow: 'DUELO NOTEBOOKS',
-          title: 'Dell Inspiron 15 vs IdeaPad Slim 3',
+          variant: 'vs-split' as const,
+          headerTitle: 'QUAL NOTEBOOK ESCOLHER?',
+          headerPill: 'DELL VS LENOVO',
           left: {
-            name: 'Dell Inspiron 15',
-            price: 'R$ 5.299',
-            score: '7,5/10',
+            name: 'DELL INSPIRON 15',
             imageFile: 'notebook_lenovo_vs_dell/dell_inspiron_15.webp',
-            badge: '5/7 SPECS',
+            specs: [
+              '⚡ Core i5 · 10 Núcleos',
+              '💾 16 GB RAM · 512 GB SSD',
+              '💻 Tela 15,6" FHD · Wi-Fi 6',
+            ],
+            price: 'R$ 5.299',
           },
           right: {
-            name: 'IdeaPad Slim 3',
-            price: 'R$ 3.899',
-            score: '8,6/10',
+            name: 'IDEAPAD SLIM 3',
             imageFile: 'notebook_lenovo_vs_dell/lenovo_ideapad_slim_3.webp',
-            badge: 'CUSTO-BENEFÍCIO',
-            winner: true,
+            specs: [
+              '🔋 9 horas de bateria · 1,62 kg',
+              '💻 Tela 15,6" IPS · Ryzen 5',
+              '🏆 Nota 8,6/10 · -26% preço',
+            ],
+            price: 'R$ 3.899',
           },
-          highlights: [
-            'Lenovo sai 26% mais barato (- R$ 1.400) e tem 9 h de bateria',
-            'Dell entrega dobro de RAM (16 GB), dobro de SSD (512 GB) e Core i5 10 núcleos',
-            'Os dois trazem tela 15,6" Full HD, Windows 11, Wi-Fi 6 e teclado numérico',
-          ],
-          footerNote: 'Veredito: IdeaPad Slim 3 é a escolha mais equilibrada',
+          footerQuestion: 'COMENTE: MAIS RAM OU ECONOMIA?',
         }}
       />
       <Still
         id="InstagramTutorialAlertaPreco"
-        component={InstagramPostCard}
+        component={FeedPostTemplates}
         width={1080}
         height={1350}
         defaultProps={{
-          mode: 'single' as const,
-          eyebrow: 'DICA COMPARADOIS',
-          title: 'Pare de dar F5: crie seu Alerta de Preço!',
-          price: 'R$ 7.297',
-          priceSub: 'Exemplo: Apple MacBook Air 13 M3',
+          variant: 'alert-single' as const,
+          headlineTop: 'PARE DE DAR F5',
+          headlineBottom: 'NO PREÇO!',
+          alertBanner: 'ATIVE O ALERTA GRÁTIS',
+          productName: 'MACBOOK AIR 13 M3',
           imageFile: 'tutorial_alerta_macbook/macbook_air_m3.webp',
-          highlights: [
-            { label: 'Passo 1 · Salvar', value: 'Clique em ♡ Favoritar', accent: true },
-            { label: 'Passo 2 · Meta', value: 'Defina quanto quer pagar', accent: true },
-            { label: 'Histórico Real', value: 'Veja se vale comprar agora' },
-            { label: 'Painel da Conta', value: '100% grátis e sem F5' },
+          price: 'R$ 7.297',
+          priceSub: 'COMO ECONOMIZAR EM 2 PASSOS:',
+          callouts: [
+            { label: '♡ 1. Clique em Favoritar no produto', highlight: 'blue' as const },
+            { label: '🔔 2. Defina o valor que quer pagar', highlight: 'green' as const },
+            { label: '📊 Veja o histórico real de preço', highlight: 'blue' as const },
+            { label: '💸 Meta sugerida: R$ 6.567 (-10%)', highlight: 'orange' as const },
           ],
-          footerNote: 'Meta sugerida: R$ 6.567 (-10%)',
+          questionBanner: 'O SITE AVISA VOCÊ QUANDO O PREÇO CAIR!',
+          footerCta: 'SALVE ESTE POST E TESTE GRÁTIS',
+        }}
+      />
+      <Still
+        id="FeedTestIphone18ProMax"
+        component={FeedPostTemplates}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'pros-cons' as const,
+          eyebrow: 'VALE A PENA EM 2026?',
+          eyebrowPill: 'RESUMO SINCERO',
+          productName: 'IPHONE 18 PRO MAX',
+          imageFile: 'iphone18/iphone18_promax.webp',
+          pros: [
+            'Chip A20 Pro (2,92M AnTuTu)',
+            'Bateria de 5.567 mAh + 60 W',
+            'Tela 6,9" OLED · 120 Hz · 3.000 nits',
+            '3 câmeras 48 MP + 4K 120 fps',
+          ],
+          cons: [
+            'Preço elevado: R$ 12.609',
+            'R$ 2.793 acima do 17 Pro Max',
+            'Mais pesado na mão (249 g)',
+            'Armazenamento base de 256 GB',
+          ],
+          verdictTitle: 'VEREDITO: EXCELENTE, MAS CARO',
+          verdictSub: 'Crie alerta de preço abaixo de R$ 11.348',
+          highlightBadgeTop: 'MENOR PREÇO',
+          highlightBadgeValue: 'R$ 12.609',
+          footerCta: 'SALVE ESTE POST PARA NÃO ESQUECER',
+        }}
+      />
+      <Still
+        id="FeedTestAlertIphone17Pro"
+        component={FeedPostTemplates}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert' as const,
+          headlineTop: 'NÃO COMPRE',
+          headlineBottom: 'O ERRADO!',
+          alertBanner: 'DIFERENÇA DE R$ 3.310',
+          left: {
+            name: 'IPHONE 17 PRO',
+            imageFile: 'iphone17_vs_pro/iphone17_pro.webp',
+            price: 'R$ 9.138',
+            sub: 'SÓ ELE TEM:',
+            callouts: ['3 Câmeras + 4K 120 fps', 'Chip A19 Pro + 12 GB RAM'],
+          },
+          right: {
+            name: 'IPHONE 17',
+            imageFile: 'iphone17_vs_pro/iphone17.webp',
+            price: 'R$ 5.828',
+            sub: '36% MAIS BARATO · NOTA 9,6/10',
+          },
+          questionBanner: 'OS DOIS JÁ TÊM TELA 120 HZ: VALE A DIFERENÇA?',
+          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
+        }}
+      />
+      <Still
+        id="FeedTestAlertSingleIphone18ProMax"
+        component={FeedPostTemplates}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert-single' as const,
+          headlineTop: 'ATENÇÃO ANTES',
+          headlineBottom: 'DE COMPRAR!',
+          alertBanner: 'R$ 12.609 NO LANÇAMENTO',
+          productName: 'IPHONE 18 PRO MAX',
+          imageFile: 'iphone18/iphone18_promax.webp',
+          price: 'R$ 12.609',
+          priceSub: 'O QUE VOCÊ PRECISA SABER:',
+          callouts: [
+            { label: '⚡ Chip A20 Pro · 2,92M AnTuTu', highlight: 'blue' as const },
+            { label: '🔋 Bateria 5.567 mAh · Recarga 60 W', highlight: 'green' as const },
+            { label: '📸 3× 48 MP · 4K 120 fps · Wi-Fi 7', highlight: 'blue' as const },
+            { label: '⚠️ + R$ 2.793 vs 17 Pro Max', highlight: 'orange' as const },
+          ],
+          questionBanner: 'VALE PAGAR MAIS DE R$ 12.600 NELE?',
+          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
+        }}
+      />
+      <Still
+        id="FeedTestVsSplitIphone17Pro"
+        component={FeedPostTemplates}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'vs-split' as const,
+          headerTitle: 'QUAL VALE MAIS A PENA?',
+          headerPill: 'COMPARAÇÃO DIRETA',
+          left: {
+            name: 'IPHONE 17 PRO',
+            imageFile: 'iphone17_vs_pro/iphone17_pro.webp',
+            specs: [
+              '⚡ Chip A19 Pro · 12 GB RAM',
+              '📸 3 Câmeras · 4K 120 fps',
+              '📱 Tela 6,3" OLED · 120 Hz',
+            ],
+            price: 'R$ 9.138',
+          },
+          right: {
+            name: 'IPHONE 17',
+            imageFile: 'iphone17_vs_pro/iphone17.webp',
+            specs: [
+              '📱 Mesma Tela 6,3" · 120 Hz',
+              '🪶 Mais leve: apenas 177 g',
+              '🏆 Nota 9,6/10 · -36% preço',
+            ],
+            price: 'R$ 5.828',
+          },
+          footerQuestion: 'COMENTE: QUAL VOCÊ ESCOLHE? 👇',
         }}
       />
     </>

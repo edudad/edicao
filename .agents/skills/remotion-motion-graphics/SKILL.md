@@ -28,8 +28,13 @@ O estúdio fica em `d:\Projetos\edicao\studio` e importa automaticamente os toke
 3. **Encerramento Reutilizável (NÃO renderizar de novo a cada vídeo):**
    - A composição da vinheta final já existe em [OutroComparadois9x16.tsx](../../../studio/src/OutroComparadois9x16.tsx) e está pré-renderizada em `assets/outros/outro_comparadois_9x16.mp4`.
    - Renderize cada novo Short até o final do veredito e anexe a vinheta com `pipeline/concat_outro.py`.
-4. **Imagem para Instagram (`1080×1350`, 4:5 — Custo Zero):**
-   - Use [InstagramPostCard.tsx](../../../studio/src/InstagramPostCard.tsx) (suporta `mode: 'single'` para ficha de produto ou `mode: 'compare'` para duelo lado a lado) registrado como `<Still>` em `studio/src/Root.tsx` e renderizado com `npx remotion still` em `prontos_para_publicar/<slug>/instagram_post.png` assim que o vídeo for aprovado.
+4. **Imagem para Feed / Capa de Reels (`1080×1350`, 4:5 — Custo Zero):**
+   - Use **[FeedPostTemplates.tsx](../../../studio/src/FeedPostTemplates.tsx)** com cores sólidas da paleta ComparaDois, logo oficial (`studio/public/brand/logo_comparadois.png`) e **rodapé unificado em todos os estilos** (`BrandFooter` com CTA + `[Logo] comparadois.com.br`, **sem repetir o texto "ComparaDois ·"**).
+   - **Escolha o estilo de acordo com o contexto do post:**
+     - `variant: 'vs-split'` (**Estilo VS Tela Dividida**): ideal para duelos/comparativos diretos lado a lado — metade esquerda clara (`#f3f6fb`), metade direita azul sólido (`#0b4a94`) e **logo oficial do ComparaDois no centro como `"VS"`**.
+     - `variant: 'alert'` (comparativo) ou `variant: 'alert-single'` (produto único) (**Estilo Alerta**): fundo azul-marinho sólido (`#0e1726`) + faixa de alerta laranja (`#ff7a1a`) — ideal quando o gancho chama atenção para diferença grande de preço, lançamento caro ou risco de escolher errado.
+     - `variant: 'pros-cons'` (**Estilo Infográfico Prós e Contras**): card claro limpo com colunas ✓ Prós / ✕ Contras + caixa de veredito — ideal para análise sincera de produto único ou guia/tutorial de recurso do site.
+   - Registre como `<Still>` em `studio/src/Root.tsx` e renderize com `npx remotion still` em `em_producao/<slug>/instagram_post.png` (área central `1080×1080` legível).
 
 ## Comandos Principais (executar dentro de `studio/`)
 - **Preview interativo:** `npm run dev`
