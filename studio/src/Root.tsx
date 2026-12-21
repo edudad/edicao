@@ -20,6 +20,7 @@ import { FeedPostTemplates } from './FeedPostTemplates';
 import words18ProVsS26 from '../public/iphone18_pro_vs_s26/voice_full.words.json';
 import words18PmVsS26u from '../public/iphone18_pm_vs_s26u/voice_full.words.json';
 import wordsNotebookDellLenovo from '../public/notebook_lenovo_vs_dell/voice_full.words.json';
+import wordsDolphinVsTera from '../public/byd_dolphin_vs_vw_tera/voice_full.words.json';
 import { DEFAULT_COMPARISON_PROPS } from './theme';
 
 export const RemotionRoot: React.FC = () => {
@@ -472,6 +473,114 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition
+        id="ShortsDolphinVsTera"
+        component={ShortsCompareVector}
+        durationInFrames={1487}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          category: 'carro' as const,
+          audioFile: 'byd_dolphin_vs_vw_tera/voice_full.mp3',
+          words: wordsDolphinVsTera,
+          urlLabel: 'comparadois.com.br/carro/byd-dolphin-mini-vs-volkswagen-tera-high-200-tsi',
+          hookEndFrame: 230,
+          sceneStartsSec: [7.7, 24.0, 37.5, 42.8, 46.8],
+          scrollKeyframes: [465, 930, 1125, 1285],
+          sectionTitles: {
+            camBat: 'Motor & Desempenho',
+            screenDim: 'Espaço & Segurança',
+            scoreBox: 'Custo para rodar 1.000 km',
+            scoreSuffix: '',
+            priceHeader: 'CUSTO PARA RODAR 1.000 KM',
+            winnerEyebrow: 'ECONOMIA PARA RODAR NO DIA A DIA',
+            winnerUnit: 'mais barato',
+          },
+          hook: {
+            title: 'Elétrico vs Combustão: custo por 1.000 km',
+            leftShort: 'Elétrico · Dolphin',
+            rightShort: 'Combustão · Tera',
+            leftPill: 'R$ 138 / 1.000 km',
+            rightPill: 'R$ 489 / 1.000 km',
+            priceDiffLabel: 'Economia a cada 1.000 km:',
+            priceDiffValue: 'R$ 351',
+            bottomTag: '✓ Carro elétrico sai 72% mais barato para rodar!',
+          },
+          left: {
+            name: 'BYD Dolphin Mini',
+            shortName: 'Dolphin Mini',
+            price: 'R$ 138 / 1.000 km',
+            priceShort: 'R$ 138',
+            imageFile: 'byd_dolphin_vs_vw_tera/dolphin_mini.webp',
+            badge: 'ELÉTRICO · -72% CUSTO',
+            meta: '65,5 km/l equiv. na cidade',
+            wins: 4,
+            score: 'R$ 138',
+            isCheaper: true,
+            isWinner: true,
+          },
+          right: {
+            name: 'VW Tera High 200 TSI',
+            shortName: 'VW Tera TSI',
+            price: 'R$ 489 / 1.000 km',
+            priceShort: 'R$ 489',
+            imageFile: 'byd_dolphin_vs_vw_tera/vw_tera.jpg',
+            badge: 'COMBUSTÃO · 8 DE 12 SPECS',
+            meta: '12,2 km/l na cidade',
+            wins: 8,
+            score: 'R$ 489',
+            isCheaper: false,
+            isWinner: false,
+          },
+          totalSpecs: 12,
+          diffPercent: '72%',
+          diffAmount: 'R$ 351',
+          verdictTitle: 'Elétrico economiza 72% para rodar todo dia',
+          verdictBullets: [
+            'Dolphin Mini gasta R$ 138 a cada 1.000 km (vs R$ 489 do Tera)',
+            'Economia de R$ 351 por 1.000 km — mais de 3,5x mais barato',
+            'Combustão (Tera) vence em estrada: 128 cv, 5 lugares e 350 L',
+          ],
+          sections: {
+            perfRows: [
+              { label: 'Custo para rodar 1.000 km', leftVal: 'R$ 138', rightVal: 'R$ 489', win: 'left' },
+              { label: 'Consumo na cidade', leftVal: '65,5 km/l equiv.', rightVal: '12,2 km/l', win: 'left' },
+              { label: 'Consumo na estrada', leftVal: '57,4 km/l equiv.', rightVal: '14,4 km/l', win: 'left' },
+              { label: 'Combustível / Motor', leftVal: 'Elétrico (38 kWh)', rightVal: 'Flex 1.0 200 TSI', win: 'none' },
+            ],
+            camBatRows: [
+              { label: 'Potência / Torque', leftVal: '75 cv · 13,8 kgfm', rightVal: '128 cv · 20,4 kgfm', win: 'right' },
+              { label: 'Aceleração 0–100 km/h', leftVal: '14,9 s', rightVal: '9,8 s', win: 'right' },
+              { label: 'Velocidade máxima', leftVal: '130 km/h', rightVal: '192 km/h', win: 'right' },
+            ],
+            screenDimRows: [
+              { label: 'Porta-malas', leftVal: '230 L', rightVal: '350 L', win: 'right' },
+              { label: 'Lugares', leftVal: '4 lugares', rightVal: '5 lugares', win: 'right' },
+              { label: 'Segurança (Airbags / NCAP)', leftVal: '6 airbags · 5★', rightVal: '6 airbags · 5★', win: 'tie' },
+            ],
+          },
+          brolls: {
+            priceBarLeftPct: 28,
+            priceBarRightPct: 100,
+            chipTitle: '65,5',
+            chipSub: 'KM/L EQ.',
+            chipHeadline: 'Economia de R$ 351 a cada 1.000 km!',
+            chipCardLeft: { label: 'Dolphin Mini ⚡ ✓', value: '65,5 km/l cidade', accent: true },
+            chipCardRight: { label: 'VW Tera ⛽', value: '12,2 km/l cidade' },
+            camCard: { eyebrow: 'VANTAGEM COMBUSTÃO', value: '128 cv · 9,8 s', sub: 'Mais fôlego na estrada' },
+            batCard: { eyebrow: 'ESPAÇO NO TERA', value: '350 L · 5 lug.', sub: 'vs 230 L · 4 lug. Dolphin' },
+            screenBadgeTop: '-72%',
+            screenBadgeBottom: '1.000 km',
+            screenEyebrow: 'PARA RODAR TODO DIA NA CIDADE',
+            screenHeadline: 'Elétrico dá um banho no bolso!',
+            screenTags: ['R$ 138 vs R$ 489', '6 airbags · 5★', 'Elétrico: -72% ✓'],
+            winnerScore: '-72%',
+            winnerHeadline: 'R$ 351 de economia por 1.000 km!',
+            ctaQuestion: 'Elétrico ou combustão? Comenta! 👇',
+          },
+        }}
+      />
       <Still
         id="InstagramIphone18ProMax"
         component={FeedPostTemplates}
@@ -674,6 +783,33 @@ export const RemotionRoot: React.FC = () => {
           ],
           questionBanner: 'O SITE AVISA VOCÊ QUANDO O PREÇO CAIR!',
           footerCta: 'SALVE ESTE POST E TESTE GRÁTIS',
+        }}
+      />
+      <Still
+        id="InstagramDolphinVsTera"
+        component={FeedPostTemplates}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert' as const,
+          headlineTop: 'ELÉTRICO VS',
+          headlineBottom: 'COMBUSTÃO!',
+          alertBanner: 'DIFERENÇA DE R$ 351 / 1.000 KM',
+          left: {
+            name: 'VW TERA TSI',
+            imageFile: 'byd_dolphin_vs_vw_tera/vw_tera.jpg',
+            price: 'R$ 489',
+            sub: 'COMBUSTÃO · 1.0 TURBO:',
+            callouts: ['12,2 km/l na cidade', '128 cv · 5 lug. · 350 L'],
+          },
+          right: {
+            name: 'DOLPHIN MINI',
+            imageFile: 'byd_dolphin_vs_vw_tera/dolphin_mini.webp',
+            price: 'R$ 138',
+            sub: '72% MAIS BARATO · 65,5 KM/L EQ.',
+          },
+          questionBanner: 'PARA RODAR TODO DIA: ELÉTRICO OU COMBUSTÃO?',
+          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
         }}
       />
       <Still

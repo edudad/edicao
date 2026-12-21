@@ -32,13 +32,22 @@ export interface SpecRowItem {
 }
 
 export interface ShortsCompareVectorProps {
-  category?: 'celular' | 'notebook';
+  category?: 'celular' | 'notebook' | 'carro';
   audioFile: string;
   words: WordItem[];
   urlLabel: string;
   hookEndFrame: number;
   sceneStartsSec: [number, number, number, number, number];
   scrollKeyframes: [number, number, number, number]; // frame triggers for sections 2,3,4,5
+  sectionTitles?: {
+    camBat?: string;
+    screenDim?: string;
+    scoreBox?: string;
+    scoreSuffix?: string;
+    priceHeader?: string;
+    winnerEyebrow?: string;
+    winnerUnit?: string;
+  };
   hook: {
     title: string;
     leftShort: string;
@@ -419,7 +428,7 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
               <div style={{ padding: '10px 26px 14px 26px', backgroundColor: LIGHT.bg }}>
                 <div style={{ backgroundColor: '#ffffff', borderRadius: 26, border: `2px solid ${LIGHT.line}`, padding: '22px' }}>
                   <div style={{ fontSize: 26, fontWeight: 800, color: LIGHT.ink, marginBottom: 14 }}>
-                    {props.category === 'notebook' ? 'Memória, SSD & Bateria' : 'Câmeras & Bateria'}
+                    {props.sectionTitles?.camBat || (props.category === 'notebook' ? 'Memória, SSD & Bateria' : props.category === 'carro' ? 'Motor & Desempenho' : 'Câmeras & Bateria')}
                   </div>
                   {props.sections.camBatRows.map((row, idx) => (
                     <div key={idx} style={{ marginBottom: 10 }}>
@@ -463,7 +472,7 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
               <div style={{ padding: '10px 26px 14px 26px', backgroundColor: LIGHT.bg }}>
                 <div style={{ backgroundColor: '#ffffff', borderRadius: 26, border: `2px solid ${LIGHT.line}`, padding: '22px' }}>
                   <div style={{ fontSize: 26, fontWeight: 800, color: LIGHT.ink, marginBottom: 14 }}>
-                    Tela, Conectividade & Peso
+                    {props.sectionTitles?.screenDim || (props.category === 'carro' ? 'Espaço & Segurança' : 'Tela, Conectividade & Peso')}
                   </div>
                   {props.sections.screenDimRows.map((row, idx) => (
                     <div key={idx} style={{ marginBottom: 10 }}>
@@ -507,7 +516,7 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
               <div style={{ padding: '14px 26px 140px 26px', backgroundColor: LIGHT.sectionCompareBg }}>
                 <div style={{ backgroundColor: '#ffffff', borderRadius: 26, border: `2.5px solid ${LIGHT.primary}`, padding: '24px', marginBottom: 18 }}>
                   <div style={{ fontSize: 26, fontWeight: 800, color: LIGHT.ink, marginBottom: 14 }}>
-                    Nota de Custo-benefício
+                    {props.sectionTitles?.scoreBox || 'Nota de Custo-benefício'}
                   </div>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
                     {[props.left, props.right].map((p, idx) => (
@@ -522,9 +531,9 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
                         }}
                       >
                         <div style={{ fontSize: 22, fontWeight: 800, color: LIGHT.ink, marginBottom: 4 }}>{p.shortName}</div>
-                        <div style={{ fontSize: 58, fontWeight: 800, color: p.isWinner ? LIGHT.primary : LIGHT.ink, lineHeight: 1 }}>
+                        <div style={{ fontSize: 52, fontWeight: 800, color: p.isWinner ? LIGHT.primary : LIGHT.ink, lineHeight: 1 }}>
                           {p.score}
-                          <span style={{ fontSize: 26, color: LIGHT.muted }}>/10</span>
+                          <span style={{ fontSize: 24, color: LIGHT.muted }}>{props.sectionTitles?.scoreSuffix ?? '/10'}</span>
                         </div>
                       </div>
                     ))}
@@ -589,7 +598,7 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
               <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 16 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                   <span style={{ fontSize: 22, fontWeight: 800, color: LIGHT.primary, letterSpacing: '0.04em' }}>
-                    COMPARATIVO DE PREÇO
+                    {props.sectionTitles?.priceHeader || 'COMPARATIVO DE PREÇO'}
                   </span>
                   <span
                     style={{
@@ -746,6 +755,13 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
                         <rect key={i} x={xPos - 4} y="82" width="8" height="14" rx="3" fill="#ff7a1a" />
                       ))}
                     </>
+                  ) : props.category === 'carro' ? (
+                    <>
+                      <rect x="6" y="6" width="112" height="112" rx="28" fill="#181b22" />
+                      <circle cx="62" cy="62" r="38" fill="none" stroke="#ff7a1a" strokeWidth="10" strokeDasharray="170 70" strokeLinecap="round" transform="rotate(145 62 62)" />
+                      <line x1="62" y1="62" x2="88" y2="42" stroke="#ffffff" strokeWidth="7" strokeLinecap="round" />
+                      <circle cx="62" cy="62" r="9" fill="#0071e3" />
+                    </>
                   ) : (
                     <>
                       <rect x="6" y="6" width="112" height="112" rx="28" fill="#181b22" />
@@ -875,17 +891,17 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
               <svg width="200" height="200" viewBox="0 0 200 200" style={{ flexShrink: 0 }}>
                 <circle cx="100" cy="100" r="88" fill="#1d9b4a" />
                 <circle cx="100" cy="100" r="72" fill="#ffffff" />
-                <text x="100" y="96" textAnchor="middle" fill="#1d9b4a" fontSize="50" fontWeight="800" fontFamily="Inter, sans-serif">
+                <text x="100" y="96" textAnchor="middle" fill="#1d9b4a" fontSize="46" fontWeight="800" fontFamily="Inter, sans-serif">
                   {props.brolls.winnerScore}
                 </text>
-                <text x="100" y="130" textAnchor="middle" fill="#5e6573" fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
-                  de 10
+                <text x="100" y="130" textAnchor="middle" fill="#5e6573" fontSize="20" fontWeight="800" fontFamily="Inter, sans-serif">
+                  {props.sectionTitles?.winnerUnit || 'de 10'}
                 </text>
               </svg>
 
               <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 14 }}>
                 <div style={{ color: '#86efac', fontSize: 22, fontWeight: 800, letterSpacing: '0.04em' }}>
-                  CAMPEÃO EM CUSTO-BENEFÍCIO
+                  {props.sectionTitles?.winnerEyebrow || 'CAMPEÃO EM CUSTO-BENEFÍCIO'}
                 </div>
                 <div style={{ color: '#ffffff', fontSize: 36, fontWeight: 800, lineHeight: 1.08 }}>
                   {props.brolls.winnerHeadline}
@@ -997,7 +1013,63 @@ export const ShortsCompareVector: React.FC<ShortsCompareVectorProps> = (props) =
 
             <svg width="860" height="360" viewBox="0 0 860 360">
               <rect x="0" y="0" width="860" height="360" rx="30" fill="#edf3fc" />
-              {props.category === 'notebook' ? (
+              {props.category === 'carro' ? (
+                <>
+                  {/* Left Clean Vector Electric Car */}
+                  <g transform={`translate(46, ${78 + floatA})`}>
+                    <rect x="0" y="0" width="286" height="204" rx="28" fill="#0071e3" />
+                    <rect x="20" y="18" width="246" height="36" rx="18" fill="#1d9b4a" />
+                    <text x="143" y="42" textAnchor="middle" fill="#ffffff" fontSize="19" fontWeight="800" fontFamily="Inter, sans-serif">
+                      ⚡ {props.hook.leftShort}
+                    </text>
+                    {/* Minimalist Flat Car Silhouette */}
+                    <path d="M 52 126 L 76 86 Q 82 78 96 78 L 188 78 Q 202 78 210 88 L 234 126 Z" fill="#ffffff" />
+                    <rect x="34" y="114" width="218" height="36" rx="16" fill="#ffffff" />
+                    <rect x="86" y="88" width="52" height="24" rx="6" fill="#93c5fd" />
+                    <rect x="146" y="88" width="52" height="24" rx="6" fill="#93c5fd" />
+                    <circle cx="84" cy="150" r="18" fill="#181b22" />
+                    <circle cx="84" cy="150" r="7" fill="#ffffff" />
+                    <circle cx="202" cy="150" r="18" fill="#181b22" />
+                    <circle cx="202" cy="150" r="7" fill="#ffffff" />
+                    <rect x="48" y="170" width="190" height="26" rx="13" fill="#0b4a94" />
+                    <text x="143" y="189" textAnchor="middle" fill="#ffffff" fontSize="18" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.leftPill}
+                    </text>
+                  </g>
+
+                  {/* Center VS */}
+                  <g transform="translate(430, 180)">
+                    <circle cx="0" cy="0" r="48" fill="#181b22" />
+                    <text x="0" y="13" textAnchor="middle" fill="#ffffff" fontSize="34" fontWeight="800" fontFamily="Inter, sans-serif">
+                      VS
+                    </text>
+                    <line x1="-96" y1="0" x2="-54" y2="0" stroke="#1d9b4a" strokeWidth="6" strokeDasharray="10 8" strokeDashoffset={-waveOffset} strokeLinecap="round" />
+                    <line x1="54" y1="0" x2="96" y2="0" stroke="#ff7a1a" strokeWidth="6" strokeDasharray="10 8" strokeDashoffset={waveOffset} strokeLinecap="round" />
+                  </g>
+
+                  {/* Right Clean Vector Combustion SUV */}
+                  <g transform={`translate(528, ${78 + floatB})`}>
+                    <rect x="0" y="0" width="286" height="204" rx="28" fill="#0b4a94" />
+                    <rect x="20" y="18" width="246" height="36" rx="18" fill="#ff7a1a" />
+                    <text x="143" y="42" textAnchor="middle" fill="#ffffff" fontSize="19" fontWeight="800" fontFamily="Inter, sans-serif">
+                      ⛽ {props.hook.rightShort}
+                    </text>
+                    {/* Minimalist Flat SUV Silhouette */}
+                    <path d="M 46 126 L 68 82 Q 74 74 90 74 L 198 74 Q 212 74 220 86 L 240 126 Z" fill="#ffffff" />
+                    <rect x="32" y="112" width="222" height="38" rx="14" fill="#ffffff" />
+                    <rect x="82" y="84" width="54" height="24" rx="6" fill="#fed7aa" />
+                    <rect x="144" y="84" width="56" height="24" rx="6" fill="#fed7aa" />
+                    <circle cx="84" cy="150" r="19" fill="#181b22" />
+                    <circle cx="84" cy="150" r="7" fill="#ffffff" />
+                    <circle cx="202" cy="150" r="19" fill="#181b22" />
+                    <circle cx="202" cy="150" r="7" fill="#ffffff" />
+                    <rect x="48" y="170" width="190" height="26" rx="13" fill="#181b22" />
+                    <text x="143" y="189" textAnchor="middle" fill="#ffffff" fontSize="18" fontWeight="800" fontFamily="Inter, sans-serif">
+                      {props.hook.rightPill}
+                    </text>
+                  </g>
+                </>
+              ) : props.category === 'notebook' ? (
                 <>
                   {/* Left Clean Vector Laptop */}
                   <g transform={`translate(56, ${78 + floatA})`}>
