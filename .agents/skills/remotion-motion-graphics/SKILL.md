@@ -2,32 +2,32 @@
 name: remotion-motion-graphics
 description: >-
   Use this skill to create, customize, preview, or render programmatic React/Remotion
-  motion graphics following the official Comparadois Shorts 9:16 Clean Vector standard:
-  100% full-screen animated SVG vector hook (or optional 35/65 if creator supplies a real
-  recorded hook video), transitioning to 65/35 (Comparadois site top 65% / clean flat
-  solid-color SVG vector B-rolls bottom 35%) with Whisper-synced captions, plus the
-  reusable CTA outro and 4:5 Instagram post compositions.
+  motion graphics following the official Comparadois V04 Dark Tech standard:
+  100% full-screen kinetic Motion Graphics Shorts (9:16) with animated counters, showroom
+  product cards, bar charts, circular SVG gauges, and Whisper-synced captions, plus the
+  reusable CTA outro and V04 Dark Tech Showroom 4:5 Instagram feed compositions.
 ---
 
 # Estúdio de Motion Graphics (Remotion) — Padrão Oficial Comparadois
 
 O estúdio fica em `d:\Projetos\edicao\studio` e importa automaticamente os tokens de `brand/theme.json`.
 
-## Layout Padrão Oficial de Shorts 9:16 (`1080x1920`, 30fps) — Estética Vetorial Clean (Reutilizável)
-**Regra de Reaproveitamento:** Para comparativos lado a lado, **reutilize diretamente o componente paramétrico [ShortsCompareVector.tsx](../../../studio/src/ShortsCompareVector.tsx)** passando apenas os dados reais via `defaultProps` em `Root.tsx` — reaproveitando todos os B-rolls vetoriais prontos (gancho 100% vetorial, barras de preço, chip/CPU, câmera+bateria, tela/destaques e medalha de custo-benefício). Só crie novos B-rolls vetoriais quando um tema/categoria inédita (ex.: TV, notebook, fone) exigir ilustrações novas. (Use [ShortsIphone17RealFinal.tsx](../../../studio/src/ShortsIphone17RealFinal.tsx) somente quando o usuário enviar vídeo gravado para o gancho.)
+## Layout Padrão Oficial de Shorts 9:16 (`1080x1920`, 30fps) — 100% Motion Graphics V04 Dark Tech
+**Referência Oficial:** Use **[ShortsDolphinVsTeraMotion.tsx](../../../studio/src/ShortsDolphinVsTeraMotion.tsx)** como modelo-base para todos os novos Shorts — mesma identidade visual **V04 Dark Tech Showroom** das capas de feed (`#090f1a`, cards `#111b2e`/`#16233a`, destaques `#1d9b4a`/`#4ade80` vencedor, `#ff7a1a` alerta/rival, `#0071e3`/`#4da3ff` marca, grid animado de telemetria no fundo e pílula fixa no topo `[Logo] comparadois.com.br` em `top: 290px`).
 
-1. **Abertura / Gancho (`0s` até o fim do gancho):**
-   - **Padrão Principal (100% Tela Cheia Vetorial Clean):** ilustração SVG animada minimalista em cores sólidas da paleta Comparadois (`#0b4a94`, `#0071e3`, `#edf3fc`, `#ffffff`, `#1d9b4a`, `#ff7a1a`, `#181b22` — **sem fotos de fundo / imagens rasterizadas**), apresentando a chamada de interesse com legendas na zona segura (`top: 1480px`).
-   - **Modo Opcional (se o usuário enviar vídeo real para o gancho):** Split-Screen `35%` topo (`634px`, B-roll vetorial clean) + `65%` base (`1190px`, `OffthreadVideo` do vídeo gravado tratado), legendas na divisória (`top: 684px`).
-2. **Desenvolvimento (após o gancho até o veredito — Proporção 65% / 35%):**
-   - Transição suave (`0,45s`, `Easing.inOut(Easing.cubic)`) para:
-     - **Topo (`65%`, `height: 1190px`):** Navegação interativa completa no site `comparadois.com.br` (`🔒 comparadois.com.br/...`, header `vs Comparadois`, cards de preço `MENOR PREÇO`, placar azul `#0071e3` vs laranja `#ff7a1a`, tabela técnica com `✓` verde `#eaf8ef`/`#0f5a2a`, nota de custo-benefício e veredito `Qual escolher?`).
-     - **Base (`35%`, `height: 634px`):** **B-rolls 100% vetoriais clean em SVG animado** com cores sólidas da paleta do site (ex.: barras de preço + carteira vetorial, chip/CPU vetorial, módulo de lentes + bateria preenchendo, tela vetorial, troféu/medalha de nota) — **zero imagens/fotos de fundo**.
-   - **Áudio:** Voz clonada oficial (`voice_jpe9hji9h37c`) via Gemini TTS.
-   - **Legendas:** Na divisória (`top: 1240px`), pílula `#181b22` com palavra ativa em `#4da3ff`, lidas de `voice_full.words.json`.
-3. **Encerramento Reutilizável (NÃO renderizar de novo a cada vídeo):**
+1. **Estrutura Cinética em 5 a 6 Cenas Sincronizadas aos Timestamps do Whisper:**
+   - **Cena 1 — Gancho Cinético:** contadores numéricos animados (`0 → valor`), cards deslizando de lados opostos com física `spring`, logo oficial do ComparaDois pulsando no centro e faixa laranja de impacto.
+   - **Cena 2 — Showroom dos Produtos:** cards largos com bordas coloridas e leve zoom Ken Burns (foto full-bleed `objectFit: 'cover'` para carros/cenários ou palco estúdio branco limpo para celulares/notebooks).
+   - **Cena 3 — Gráfico / Choque de Preço ou Custo:** barras verticais ou horizontais crescendo suavemente com contadores `R$` rolando em sincronia exata com a narração.
+   - **Cena 4 — Métricas & Economia:** selo gigante de destaque (`-72%`, nota `9,6/10`, etc.) + medidores circulares SVG animados (`strokeDasharray`).
+   - **Cena 5 — Contraponto / Destaques Técnicos:** cards escalonados entrando no tempo exato de cada benefício falado.
+   - **Cena 6 — Veredito + Enquete CTA:** spotlight do vencedor + botões de enquete (`Opção A vs Opção B`) chamando comentários antes da vinheta final.
+   - **Áudio:** Voz clonada oficial (`voice_jpe9hji9h37c`) via Gemini TTS (`-14 LUFS`).
+   - **Legendas Cinéticas:** Sempre na zona segura (`top: 1475px`), pílula escura translúcida `rgba(17,27,46,0.92)` com palavra ativa em `#4ade80` / `#4da3ff`, lidas de `voice_full.words.json`.
+   - *(Modo legado `ShortsCompareVector.tsx` 65/35 fica mantido apenas para referência dos vídeos antigos — não usar como padrão nos novos.)*
+2. **Encerramento Reutilizável (NÃO renderizar de novo a cada vídeo):**
    - A composição da vinheta final já existe em [OutroComparadois9x16.tsx](../../../studio/src/OutroComparadois9x16.tsx) e está pré-renderizada em `assets/outros/outro_comparadois_9x16.mp4`.
-   - Renderize cada novo Short até o final do veredito e anexe a vinheta com `pipeline/concat_outro.py`.
+   - Renderize cada novo Short até o final do veredito/pergunta CTA e anexe a vinheta com `pipeline/concat_outro.py`.
 4. **Imagem para Feed / Capa de Reels (`1080×1350`, 4:5 — Padrão Oficial V04 Dark Tech Showroom, Custo Zero):**
    - Use **[FeedV04System.tsx](../../../studio/src/FeedV04System.tsx)** (substitui `FeedPostTemplates.tsx` e `InstagramPostCard.tsx` como padrão oficial): fundo escuro obsidian `#090f1a`, cards showroom com bordas de destaque (`#1d9b4a` vencedor, `#ff7a1a` alerta/rival, `#0071e3` marca), logo oficial (`studio/public/brand/logo_comparadois.png`) e **rodapé unificado em todos os estilos** (`V04Footer` com CTA + `[Logo] comparadois.com.br`, **sem repetir o texto "ComparaDois ·"**).
    - **Escolha o estilo V04 de acordo com o contexto do post:**
@@ -55,5 +55,5 @@ O estúdio fica em `d:\Projetos\edicao\studio` e importa automaticamente os toke
 1. Importe cores e raios de `studio/src/theme.ts` (`LIGHT`, `DARK`, `RADIUS`).
 2. Carregue `Inter` via `@remotion/google-fonts/Inter` e salve fotos/áudios/vídeos locais em `studio/public/<slug>/` referenciados com `staticFile()`.
 3. Registre toda nova composição em `studio/src/Root.tsx`.
-4. **Trava Anti-Overscroll (zero tela branca no final):** o `scrollY` máximo da página do site **nunca** pode ultrapassar `alturaTotalConteudo - alturaViewport` (~`1098px` no painel `65%`). Sempre pré-validar o frame do meio e os **últimos 3 segundos do corpo** com `npx remotion still` antes do render final.
+4. **Pré-Validação Obrigatória de Cenas (Safe Zones 9:16):** sempre gerar stills (`npx remotion still`) de pelo menos 3–4 cenas-chave (gancho, gráfico/meio e veredito final) antes do render completo para garantir zero sobreposição, zero corte de texto e total respeito às zonas seguras (`15%` topo, `22%` base, `12%` direita).
 5. **Revisão Obrigatória de Legendas:** sempre revisar `voice_full.words.json` antes de renderizar para fundir símbolos (`R$ 12.609`), nomes da marca (`Comparadois`) e corrigir termos técnicos (`GHz`, `mAh`, `fps`, `gigas`).

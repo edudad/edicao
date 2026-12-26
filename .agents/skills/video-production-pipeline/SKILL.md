@@ -2,11 +2,11 @@
 name: video-production-pipeline
 description: >-
   Use this skill to autonomously produce a complete Comparadois Shorts (9:16) or YouTube
-  (16:9) video following the official Clean Vector standard: 100% full-screen animated
-  vector hook (or optional 35/65 split-screen if the creator provides a real recorded
-  hook video), transitioning to 65/35 (Comparadois site top / solid-color clean SVG
-  vector B-rolls bottom) narrated ONLY via cloned voice (voice_jpe9hji9h37c, zero AI
-  video generation), and automatically concatenated with the reusable Comparadois CTA outro.
+  (16:9) video following the official V04 Dark Tech 100% Motion Graphics standard:
+  full-screen kinetic motion scenes (animated counters, showroom product reveals, bar charts,
+  circular SVG gauges, and interactive poll CTA) narrated ONLY via cloned voice
+  (voice_jpe9hji9h37c, zero AI video generation), and automatically concatenated with the
+  reusable Comparadois CTA outro.
 ---
 
 # Pipeline Autônomo de Produção de Vídeo — Padrão Oficial Comparadois
@@ -49,14 +49,18 @@ Concatene o áudio tratado do gancho real + `voice_body.mp3` em `studio/public/<
   --model small --language pt
 ```
 
-## Passo 5: Montar e Renderizar no Remotion (100% Vetorial Clean → 65/35 Site + B-Rolls Vetoriais)
-1. **Abertura (`0s` até o fim do gancho):**
-   - **Padrão (sem vídeo gravado):** **100% tela cheia** com **B-roll vetorial clean** em SVG animado nas cores sólidas do site (`#0b4a94`, `#0071e3`, `#edf3fc`, `#ffffff`, `#1d9b4a`, `#ff7a1a`) e legendas na zona segura (`y = 1480`).
-   - **Opcional (se houver vídeo gravado):** Split-Screen `35%` topo (B-roll vetorial clean) / `65%` base (vídeo real tratado), legendas em `y = 684`.
-2. **Desenvolvimento (após o gancho até o veredito) — Split-Screen 65% / 35%:**
-   - Transição suave para **Site `comparadois.com.br` em cima (`65%`)** + **B-rolls 100% vetoriais clean em SVG animado embaixo (`35%`)**, cores sólidas sem imagens rasterizadas de fundo, narrado pela voz clonada, com legendas na divisória (`y = 1240`).
-   - **Reaproveitar B-rolls prontos:** priorize reutilizar o componente paramétrico `ShortsCompareVector.tsx` (e os B-rolls vetoriais já criados) em vez de criar B-rolls do zero a cada vídeo; crie novos desenhos apenas quando o tema precisar.
-3. Renderize o vídeo principal (sem CTA final) para `projects/<slug>/work/main_body.mp4`:
+## Passo 5: Montar e Renderizar no Remotion (100% Motion Graphics V04 Dark Tech)
+1. **Estética e Estrutura Oficial (`ShortsDolphinVsTeraMotion.tsx` como referência):**
+   - Fundo escuro obsidian `#090f1a` com grid animado de telemetria, pílula de marca fixa no topo (`[Logo] comparadois.com.br` em `y = 290`) e **5 a 6 cenas cinéticas full-screen sincronizadas aos timestamps do Whisper**:
+     - Gancho cinético (contadores rolando + entrada com `spring` + logo central + faixa de impacto);
+     - Showroom dos produtos (cards largos com bordas verde/laranja/azul + leve zoom Ken Burns);
+     - Gráfico animado de preço/custo com contadores `R$` rolando;
+     - Selo de destaque + medidores circulares SVG animados;
+     - Cards técnicos escalonados no ritmo da fala;
+     - Veredito + enquete visual final (`A vs B`) chamando comentários.
+   - Legendas cinéticas na zona segura (`y = 1475`) com palavra ativa destacada em `#4ade80` / `#4da3ff`.
+   - Pré-validar 3–4 frames críticos (`npx remotion still`) antes de iniciar o render final.
+2. Renderize o vídeo principal (sem CTA final) para `projects/<slug>/work/main_body.mp4`:
    ```powershell
    Set-Location 'd:\Projetos\edicao\studio'
    npx remotion render src/index.ts <CompositionId> 'd:\Projetos\edicao\projects\<slug>\work\main_body.mp4' --timeout=60000 --concurrency=4

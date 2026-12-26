@@ -16,6 +16,7 @@ import { InstagramPostCard } from './InstagramPostCard';
 import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
 import { ShortsCompareVector } from './ShortsCompareVector';
 import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
+import { ShortsDolphinVsTeraMotion } from './ShortsDolphinVsTeraMotion';
 import { FeedPostTemplates } from './FeedPostTemplates';
 import { FeedDesignLab10 } from './FeedDesignLab10';
 import { FeedV04System } from './FeedV04System';
@@ -471,6 +472,14 @@ export const RemotionRoot: React.FC = () => {
         id="ShortsTutorialAlertaPreco"
         component={ShortsTutorialAlertaPreco}
         durationInFrames={1342}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ShortsDolphinVsTeraMotion"
+        component={ShortsDolphinVsTeraMotion}
+        durationInFrames={1487}
         fps={30}
         width={1080}
         height={1920}
