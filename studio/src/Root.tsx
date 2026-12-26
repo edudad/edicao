@@ -17,6 +17,8 @@ import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
 import { ShortsCompareVector } from './ShortsCompareVector';
 import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
 import { FeedPostTemplates } from './FeedPostTemplates';
+import { FeedDesignLab10 } from './FeedDesignLab10';
+import { FeedV04System } from './FeedV04System';
 import words18ProVsS26 from '../public/iphone18_pro_vs_s26/voice_full.words.json';
 import words18PmVsS26u from '../public/iphone18_pm_vs_s26u/voice_full.words.json';
 import wordsNotebookDellLenovo from '../public/notebook_lenovo_vs_dell/voice_full.words.json';
@@ -583,56 +585,61 @@ export const RemotionRoot: React.FC = () => {
       />
       <Still
         id="InstagramIphone18ProMax"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
           variant: 'pros-cons' as const,
           eyebrow: 'VALE A PENA EM 2026?',
           eyebrowPill: 'RESUMO SINCERO',
-          productName: 'IPHONE 18 PRO MAX',
+          productName: 'iPhone 18 Pro Max',
+          price: 'R$ 12.609',
+          priceLabel: 'MENOR PREÇO',
           imageFile: 'iphone18/iphone18_promax.webp',
+          photoMode: 'studio' as const,
           pros: [
             'Chip A20 Pro (2,92M AnTuTu)',
-            'Bateria de 5.567 mAh + 60 W',
-            'Tela 6,9" OLED · 120 Hz · 3.000 nits',
-            '3 câmeras 48 MP + 4K 120 fps',
+            'Bateria 5.567 mAh + 60 W',
+            'Tela 6,9" 120 Hz · 3.000 nits',
+            '3× 48 MP + vídeo 4K 120 fps',
           ],
           cons: [
             'Preço elevado: R$ 12.609',
-            'R$ 2.793 acima do 17 Pro Max',
+            '+ R$ 2.793 vs 17 Pro Max',
             'Mais pesado na mão (249 g)',
-            'Armazenamento base de 256 GB',
+            'Base ainda em 256 GB',
           ],
           verdictTitle: 'VEREDITO: EXCELENTE, MAS CARO',
           verdictSub: 'Crie alerta de preço abaixo de R$ 11.348',
-          highlightBadgeTop: 'MENOR PREÇO',
-          highlightBadgeValue: 'R$ 12.609',
           footerCta: 'SALVE ESTE POST PARA NÃO ESQUECER',
         }}
       />
       <Still
         id="InstagramIphone17VsProMax"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
-          variant: 'alert' as const,
-          headlineTop: 'NÃO COMPRE',
-          headlineBottom: 'O ERRADO!',
-          alertBanner: 'DIFERENÇA DE R$ 4.159',
+          variant: 'alert-compare' as const,
+          eyebrow: 'ALERTA DE PREÇO · LINHA IPHONE 17',
+          headline: 'NÃO COMPRE O ERRADO!',
+          alertPill: 'DIFERENÇA DE R$ 4.159',
           left: {
-            name: '17 PRO MAX',
-            imageFile: 'iphone17/iphone17_promax.webp',
+            pill: '⚡ 5 DE 7 SPECS',
+            name: '17 Pro Max',
             price: 'R$ 10.069',
-            sub: 'SÓ ELE TEM:',
-            callouts: ['Tela 6,9" + 4.823 mAh', '12 GB RAM + 3 Câmeras'],
+            imageFile: 'iphone17/iphone17_promax.webp',
+            photoMode: 'studio' as const,
+            bullets: ['Tela 6,9" + 4.823 mAh', '12 GB RAM + 3 Câmeras'],
           },
           right: {
-            name: 'IPHONE 17',
-            imageFile: 'iphone17/iphone17.webp',
+            pill: '🏆 MENOR PREÇO · -41%',
+            name: 'iPhone 17',
             price: 'R$ 5.909',
-            sub: '41% MAIS BARATO · NOTA 9,3/10',
+            imageFile: 'iphone17/iphone17.webp',
+            photoMode: 'studio' as const,
+            highlightPill: '41% MAIS BARATO · NOTA 9,3/10',
+            subNote: 'Mesma tela 120 Hz · 3.000 nits',
           },
           questionBanner: 'OS DOIS TÊM TELA 120 HZ: VALE PAGAR R$ 4.159 A MAIS?',
           footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
@@ -640,58 +647,63 @@ export const RemotionRoot: React.FC = () => {
       />
       <Still
         id="InstagramIphone17VsPro"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
-          variant: 'vs-split' as const,
-          headerTitle: 'QUAL VALE MAIS A PENA?',
-          headerPill: 'COMPARAÇÃO DIRETA',
-          left: {
-            name: 'IPHONE 17 PRO',
-            imageFile: 'iphone17_vs_pro/iphone17_pro.webp',
-            specs: [
-              '⚡ Chip A19 Pro · 12 GB RAM',
-              '📸 3 Câmeras · 4K 120 fps',
-              '📱 Tela 6,3" OLED · 120 Hz',
-            ],
-            price: 'R$ 9.138',
-          },
-          right: {
-            name: 'IPHONE 17',
-            imageFile: 'iphone17_vs_pro/iphone17.webp',
-            specs: [
-              '📱 Mesma Tela 6,3" · 120 Hz',
-              '🪶 Mais leve: apenas 177 g',
-              '🏆 Nota 9,6/10 · -36% preço',
-            ],
+          variant: 'vs-showroom' as const,
+          eyebrow: 'COMPARAÇÃO DIRETA · APPLE',
+          title: 'iPhone 17 vs 17 Pro',
+          cornerBadgeTop: 'ECONOMIA',
+          cornerBadgeValue: '-36%',
+          centerDividerLabel: 'DUELO IPHONE 17',
+          topItem: {
+            pill: '🏆 CUSTO-BENEFÍCIO · NOTA 9,6/10',
+            name: 'iPhone 17',
             price: 'R$ 5.828',
+            specs: 'Mesma tela 6,3" 120 Hz · 177 g · - R$ 3.310',
+            imageFile: 'iphone17_vs_pro/iphone17.webp',
+            photoMode: 'studio' as const,
+            accent: 'green' as const,
           },
-          footerQuestion: 'COMENTE: QUAL VOCÊ ESCOLHE?',
+          bottomItem: {
+            pill: '⚡ CHIP A19 PRO · 12 GB RAM',
+            name: 'iPhone 17 Pro',
+            price: 'R$ 9.138',
+            specs: '3 Câmeras · 4K 120 fps · 6 de 8 specs',
+            imageFile: 'iphone17_vs_pro/iphone17_pro.webp',
+            photoMode: 'studio' as const,
+            accent: 'blue' as const,
+          },
+          footerCta: 'COMENTE: QUAL VOCÊ ESCOLHE?',
         }}
       />
       <Still
         id="InstagramIphone18ProVsS26"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
-          variant: 'alert' as const,
-          headlineTop: 'NÃO COMPRE',
-          headlineBottom: 'O ERRADO!',
-          alertBanner: 'DIFERENÇA DE R$ 7.440',
+          variant: 'alert-compare' as const,
+          eyebrow: 'ALERTA DE PREÇO · CELULARES',
+          headline: 'NÃO COMPRE O ERRADO!',
+          alertPill: 'DIFERENÇA DE R$ 7.440',
           left: {
-            name: 'IPHONE 18 PRO',
-            imageFile: 'iphone18_pro_vs_s26/iphone18_pro.webp',
+            pill: '🍎 APPLE A20 PRO',
+            name: 'iPhone 18 Pro',
             price: 'R$ 11.639',
-            sub: 'SÓ ELE TEM:',
-            callouts: ['Chip A20 Pro · 2,85M AnTuTu', 'Recarga 60 W + 3.000 nits'],
+            imageFile: 'iphone18_pro_vs_s26/iphone18_pro.webp',
+            photoMode: 'studio' as const,
+            bullets: ['2,85M AnTuTu · Recarga 60 W', '8 de 14 specs · Nota 4,1/10'],
           },
           right: {
-            name: 'GALAXY S26',
-            imageFile: 'iphone18_pro_vs_s26/galaxy_s26.webp',
+            pill: '🏆 MENOR PREÇO · -64%',
+            name: 'Galaxy S26',
             price: 'R$ 4.199',
-            sub: '64% MAIS BARATO · NOTA 9,2/10',
+            imageFile: 'iphone18_pro_vs_s26/galaxy_s26.webp',
+            photoMode: 'studio' as const,
+            highlightPill: '64% MAIS BARATO · NOTA 9,2/10',
+            subNote: '12 GB RAM · 50 MP 8K · 164 g',
           },
           questionBanner: '12 GB RAM E 50 MP POR 64% MENOS: QUAL VOCÊ LEVA?',
           footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
@@ -699,87 +711,90 @@ export const RemotionRoot: React.FC = () => {
       />
       <Still
         id="InstagramIphone18ProMaxVsS26Ultra"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
-          variant: 'vs-split' as const,
-          headerTitle: 'QUAL VALE MAIS A PENA?',
-          headerPill: 'DUELO DE TOPOS DE LINHA',
-          left: {
-            name: '18 PRO MAX',
-            imageFile: 'iphone18_pm_vs_s26u/iphone18_promax.webp',
-            specs: [
-              '🔋 Bateria 5.567 mAh · 60 W',
-              '📱 6,9" 120 Hz · 3.000 nits',
-              '⚡ Chip A20 Pro · Frontal 18 MP',
-            ],
-            price: 'R$ 12.609',
-          },
-          right: {
-            name: 'S26 ULTRA',
-            imageFile: 'iphone18_pm_vs_s26u/galaxy_s26_ultra.webp',
-            specs: [
-              '📸 4 Câmeras · 200 MP · 8K',
-              '⚡ 3,20M AnTuTu · Tela QHD+',
-              '🏆 Nota 9,6/10 · -44% preço',
-            ],
+          variant: 'vs-showroom' as const,
+          eyebrow: 'COMPARAÇÃO DIRETA · FLAGSHIPS',
+          title: '18 Pro Max vs S26 Ultra',
+          cornerBadgeTop: 'DIFERENÇA',
+          cornerBadgeValue: '-44%',
+          centerDividerLabel: 'DUELO DE TOPOS DE LINHA',
+          topItem: {
+            pill: '🏆 CUSTO-BENEFÍCIO · NOTA 9,6/10',
+            name: 'Galaxy S26 Ultra',
             price: 'R$ 6.999',
+            specs: '200 MP · 8K · 3,20M AnTuTu · Tela QHD+',
+            imageFile: 'iphone18_pm_vs_s26u/galaxy_s26_ultra.webp',
+            photoMode: 'studio' as const,
+            accent: 'green' as const,
           },
-          footerQuestion: 'COMENTE: QUAL DOS DOIS VOCÊ LEVA?',
+          bottomItem: {
+            pill: '⚡ CHIP A20 PRO · 5.567 MAH',
+            name: 'iPhone 18 Pro Max',
+            price: 'R$ 12.609',
+            specs: 'Recarga 60 W · 3.000 nits · Frontal 18 MP',
+            imageFile: 'iphone18_pm_vs_s26u/iphone18_promax.webp',
+            photoMode: 'studio' as const,
+            accent: 'blue' as const,
+          },
+          footerCta: 'COMENTE: QUAL DOS DOIS VOCÊ LEVA?',
         }}
       />
       <Still
         id="InstagramDellVsLenovoNotebook"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
-          variant: 'vs-split' as const,
-          headerTitle: 'QUAL NOTEBOOK ESCOLHER?',
-          headerPill: 'DELL VS LENOVO',
-          left: {
-            name: 'DELL INSPIRON 15',
-            imageFile: 'notebook_lenovo_vs_dell/dell_inspiron_15.webp',
-            specs: [
-              '⚡ Core i5 · 10 Núcleos',
-              '💾 16 GB RAM · 512 GB SSD',
-              '💻 Tela 15,6" FHD · Wi-Fi 6',
-            ],
-            price: 'R$ 5.299',
-          },
-          right: {
-            name: 'IDEAPAD SLIM 3',
-            imageFile: 'notebook_lenovo_vs_dell/lenovo_ideapad_slim_3.webp',
-            specs: [
-              '🔋 9 horas de bateria · 1,62 kg',
-              '💻 Tela 15,6" IPS · Ryzen 5',
-              '🏆 Nota 8,6/10 · -26% preço',
-            ],
+          variant: 'vs-showroom' as const,
+          eyebrow: 'DUELO DE NOTEBOOKS · 15,6" FHD',
+          title: 'Dell vs Lenovo',
+          cornerBadgeTop: 'ECONOMIA',
+          cornerBadgeValue: '-26%',
+          centerDividerLabel: 'DELL VS LENOVO',
+          topItem: {
+            pill: '🏆 CUSTO-BENEFÍCIO · NOTA 8,6/10',
+            name: 'Lenovo IdeaPad Slim 3',
             price: 'R$ 3.899',
+            specs: 'Ryzen 5 · Tela IPS · 9 h bateria · - R$ 1.400',
+            imageFile: 'notebook_lenovo_vs_dell/lenovo_ideapad_slim_3.webp',
+            photoMode: 'studio' as const,
+            accent: 'green' as const,
           },
-          footerQuestion: 'COMENTE: MAIS RAM OU ECONOMIA?',
+          bottomItem: {
+            pill: '⚡ 5 DE 7 SPECS · 16 GB RAM',
+            name: 'Dell Inspiron 15',
+            price: 'R$ 5.299',
+            specs: 'Core i5 10 núcleos · 512 GB SSD · Wi-Fi 6',
+            imageFile: 'notebook_lenovo_vs_dell/dell_inspiron_15.webp',
+            photoMode: 'studio' as const,
+            accent: 'blue' as const,
+          },
+          footerCta: 'COMENTE: MAIS RAM OU ECONOMIA?',
         }}
       />
       <Still
         id="InstagramTutorialAlertaPreco"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
           variant: 'alert-single' as const,
-          headlineTop: 'PARE DE DAR F5',
-          headlineBottom: 'NO PREÇO!',
-          alertBanner: 'ATIVE O ALERTA GRÁTIS',
-          productName: 'MACBOOK AIR 13 M3',
-          imageFile: 'tutorial_alerta_macbook/macbook_air_m3.webp',
+          eyebrow: 'DICA COMPARADOIS · ECONOMIA REAL',
+          headline: 'PARE DE DAR F5 NO PREÇO!',
+          alertPill: 'ATIVE O ALERTA GRÁTIS',
+          productName: 'MacBook Air 13 M3',
           price: 'R$ 7.297',
-          priceSub: 'COMO ECONOMIZAR EM 2 PASSOS:',
+          priceSub: 'EXEMPLO NO SITE · MENOR PREÇO HOJE',
+          imageFile: 'tutorial_alerta_macbook/macbook_air_m3.webp',
+          photoMode: 'studio' as const,
           callouts: [
-            { label: '♡ 1. Clique em Favoritar no produto', highlight: 'blue' as const },
-            { label: '🔔 2. Defina o valor que quer pagar', highlight: 'green' as const },
-            { label: '📊 Veja o histórico real de preço', highlight: 'blue' as const },
-            { label: '💸 Meta sugerida: R$ 6.567 (-10%)', highlight: 'orange' as const },
+            { label: '♡ 1. Clique em Favoritar no produto', tone: 'blue' as const },
+            { label: '🔔 2. Defina o valor que quer pagar', tone: 'green' as const },
+            { label: '📊 Veja o histórico real de preços', tone: 'blue' as const },
+            { label: '💸 Meta sugerida: R$ 6.567 (-10%)', tone: 'orange' as const },
           ],
           questionBanner: 'O SITE AVISA VOCÊ QUANDO O PREÇO CAIR!',
           footerCta: 'SALVE ESTE POST E TESTE GRÁTIS',
@@ -787,29 +802,35 @@ export const RemotionRoot: React.FC = () => {
       />
       <Still
         id="InstagramDolphinVsTera"
-        component={FeedPostTemplates}
+        component={FeedV04System}
         width={1080}
         height={1350}
         defaultProps={{
-          variant: 'alert' as const,
-          headlineTop: 'ELÉTRICO VS',
-          headlineBottom: 'COMBUSTÃO!',
-          alertBanner: 'DIFERENÇA DE R$ 351 / 1.000 KM',
-          left: {
-            name: 'VW TERA TSI',
-            imageFile: 'byd_dolphin_vs_vw_tera/vw_tera.jpg',
-            price: 'R$ 489',
-            sub: 'COMBUSTÃO · 1.0 TURBO:',
-            callouts: ['12,2 km/l na cidade', '128 cv · 5 lug. · 350 L'],
-          },
-          right: {
-            name: 'DOLPHIN MINI',
-            imageFile: 'byd_dolphin_vs_vw_tera/dolphin_mini.webp',
+          variant: 'vs-showroom' as const,
+          eyebrow: 'TESTE DE CUSTO · 1.000 KM',
+          title: 'Elétrico vs Combustão',
+          cornerBadgeTop: 'ECONOMIA',
+          cornerBadgeValue: 'R$ 351',
+          centerDividerLabel: 'DUELO POR 1.000 KM',
+          topItem: {
+            pill: '⚡ ELÉTRICO · 72% MAIS BARATO',
+            name: 'BYD Dolphin Mini',
             price: 'R$ 138',
-            sub: '72% MAIS BARATO · 65,5 KM/L EQ.',
+            specs: '65,5 km/l eq. cidade · 57,4 km/l estrada',
+            imageFile: 'byd_dolphin_vs_vw_tera/dolphin_mini.webp',
+            photoMode: 'cover' as const,
+            accent: 'green' as const,
           },
-          questionBanner: 'PARA RODAR TODO DIA: ELÉTRICO OU COMBUSTÃO?',
-          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
+          bottomItem: {
+            pill: '⛽ COMBUSTÃO · 1.0 TURBO',
+            name: 'VW Tera High 200 TSI',
+            price: 'R$ 489',
+            specs: '12,2 km/l cidade · 128 cv · 5 lug. · 350 L',
+            imageFile: 'byd_dolphin_vs_vw_tera/vw_tera.jpg',
+            photoMode: 'cover' as const,
+            accent: 'orange' as const,
+          },
+          footerCta: 'QUAL VOCÊ COLOCAVA NA GARAGEM?',
         }}
       />
       <Still
@@ -923,6 +944,198 @@ export const RemotionRoot: React.FC = () => {
             price: 'R$ 5.828',
           },
           footerQuestion: 'COMENTE: QUAL VOCÊ ESCOLHE? 👇',
+        }}
+      />
+      <Still
+        id="FeedLabStyle"
+        component={FeedDesignLab10}
+        width={1080}
+        height={1350}
+        defaultProps={{ styleId: 1 as const }}
+      />
+      {/* V04 DARK TECH SHOWROOM — 2 EXEMPLOS POR ESTILO (6 IMAGENS) */}
+      <Still
+        id="V04Ex1AVsCarros"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'vs-showroom' as const,
+          eyebrow: 'TESTE DE CUSTO · 1.000 KM',
+          title: 'Elétrico vs Combustão',
+          cornerBadgeTop: 'ECONOMIA',
+          cornerBadgeValue: 'R$ 351',
+          centerDividerLabel: 'DUELO POR 1.000 KM',
+          topItem: {
+            pill: '⚡ ELÉTRICO · 72% MAIS BARATO',
+            name: 'BYD Dolphin Mini',
+            price: 'R$ 138',
+            specs: '65,5 km/l eq. cidade · 57,4 km/l estrada',
+            imageFile: 'byd_dolphin_vs_vw_tera/dolphin_mini.webp',
+            photoMode: 'cover' as const,
+            accent: 'green' as const,
+          },
+          bottomItem: {
+            pill: '⛽ COMBUSTÃO · 1.0 TURBO',
+            name: 'VW Tera High 200 TSI',
+            price: 'R$ 489',
+            specs: '12,2 km/l cidade · 128 cv · 5 lug. · 350 L',
+            imageFile: 'byd_dolphin_vs_vw_tera/vw_tera.jpg',
+            photoMode: 'cover' as const,
+            accent: 'orange' as const,
+          },
+          footerCta: 'QUAL VOCÊ COLOCAVA NA GARAGEM?',
+        }}
+      />
+      <Still
+        id="V04Ex1BVsCelulares"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'vs-showroom' as const,
+          eyebrow: 'COMPARAÇÃO DIRETA · FLAGSHIPS',
+          title: '18 Pro Max vs S26 Ultra',
+          cornerBadgeTop: 'DIFERENÇA',
+          cornerBadgeValue: '-44%',
+          centerDividerLabel: 'DUELO DE TOPOS DE LINHA',
+          topItem: {
+            pill: '🏆 CUSTO-BENEFÍCIO · NOTA 9,6/10',
+            name: 'Galaxy S26 Ultra',
+            price: 'R$ 6.999',
+            specs: '200 MP · 8K · 3,20M AnTuTu · Tela QHD+',
+            imageFile: 'iphone18_pm_vs_s26u/galaxy_s26_ultra.webp',
+            photoMode: 'studio' as const,
+            accent: 'green' as const,
+          },
+          bottomItem: {
+            pill: '⚡ CHIP A20 PRO · 5.567 MAH',
+            name: 'iPhone 18 Pro Max',
+            price: 'R$ 12.609',
+            specs: 'Recarga 60 W · 3.000 nits · Frontal 18 MP',
+            imageFile: 'iphone18_pm_vs_s26u/iphone18_promax.webp',
+            photoMode: 'studio' as const,
+            accent: 'blue' as const,
+          },
+          footerCta: 'COMENTE: QUAL DOS DOIS VOCÊ LEVA?',
+        }}
+      />
+      <Still
+        id="V04Ex2AAlertaCompare"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert-compare' as const,
+          eyebrow: 'ALERTA DE PREÇO · CELULARES',
+          headline: 'NÃO COMPRE O ERRADO!',
+          alertPill: 'DIFERENÇA DE R$ 7.440',
+          left: {
+            pill: '🍎 APPLE A20 PRO',
+            name: 'iPhone 18 Pro',
+            price: 'R$ 11.639',
+            imageFile: 'iphone18_pro_vs_s26/iphone18_pro.webp',
+            photoMode: 'studio' as const,
+            bullets: ['2,85M AnTuTu · Recarga 60 W', '8 de 14 specs · Nota 4,1/10'],
+          },
+          right: {
+            pill: '🏆 MENOR PREÇO · -64%',
+            name: 'Galaxy S26',
+            price: 'R$ 4.199',
+            imageFile: 'iphone18_pro_vs_s26/galaxy_s26.webp',
+            photoMode: 'studio' as const,
+            highlightPill: '64% MAIS BARATO · NOTA 9,2/10',
+            subNote: '12 GB RAM · 50 MP 8K · 164 g',
+          },
+          questionBanner: '12 GB RAM E 50 MP POR 64% MENOS: QUAL VOCÊ LEVA?',
+          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
+        }}
+      />
+      <Still
+        id="V04Ex2BAlertaSingle"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert-single' as const,
+          eyebrow: 'DICA COMPARADOIS · ECONOMIA REAL',
+          headline: 'PARE DE DAR F5 NO PREÇO!',
+          alertPill: 'ATIVE O ALERTA GRÁTIS',
+          productName: 'MacBook Air 13 M3',
+          price: 'R$ 7.297',
+          priceSub: 'EXEMPLO NO SITE · MENOR PREÇO HOJE',
+          imageFile: 'tutorial_alerta_macbook/macbook_air_m3.webp',
+          photoMode: 'studio' as const,
+          callouts: [
+            { label: '♡ 1. Clique em Favoritar no produto', tone: 'blue' as const },
+            { label: '🔔 2. Defina o valor que quer pagar', tone: 'green' as const },
+            { label: '📊 Veja o histórico real de preços', tone: 'blue' as const },
+            { label: '💸 Meta sugerida: R$ 6.567 (-10%)', tone: 'orange' as const },
+          ],
+          questionBanner: 'O SITE AVISA VOCÊ QUANDO O PREÇO CAIR!',
+          footerCta: 'SALVE ESTE POST E TESTE GRÁTIS',
+        }}
+      />
+      <Still
+        id="V04Ex3AProsConsCelular"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'pros-cons' as const,
+          eyebrow: 'VALE A PENA EM 2026?',
+          eyebrowPill: 'RESUMO SINCERO',
+          productName: 'iPhone 18 Pro Max',
+          price: 'R$ 12.609',
+          priceLabel: 'MENOR PREÇO',
+          imageFile: 'iphone18/iphone18_promax.webp',
+          photoMode: 'studio' as const,
+          pros: [
+            'Chip A20 Pro (2,92M AnTuTu)',
+            'Bateria 5.567 mAh + 60 W',
+            'Tela 6,9" 120 Hz · 3.000 nits',
+            '3× 48 MP + vídeo 4K 120 fps',
+          ],
+          cons: [
+            'Preço elevado: R$ 12.609',
+            '+ R$ 2.793 vs 17 Pro Max',
+            'Mais pesado na mão (249 g)',
+            'Base ainda em 256 GB',
+          ],
+          verdictTitle: 'VEREDITO: EXCELENTE, MAS CARO',
+          verdictSub: 'Crie alerta de preço abaixo de R$ 11.348',
+          footerCta: 'SALVE ESTE POST PARA NÃO ESQUECER',
+        }}
+      />
+      <Still
+        id="V04Ex3BProsConsNotebook"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'pros-cons' as const,
+          eyebrow: 'ANÁLISE RÁPIDA · NOTEBOOK',
+          eyebrowPill: 'PRÓS E CONTRAS',
+          productName: 'Dell Inspiron 15',
+          price: 'R$ 5.299',
+          priceLabel: 'MENOR PREÇO',
+          imageFile: 'notebook_lenovo_vs_dell/dell_inspiron_15.webp',
+          photoMode: 'studio' as const,
+          pros: [
+            'Core i5-1335U (10 núcleos)',
+            '16 GB RAM de fábrica',
+            'SSD rápido de 512 GB',
+            'Tela 15,6" FHD + Wi-Fi 6',
+          ],
+          cons: [
+            '26% mais caro que o IdeaPad',
+            'R$ 1.400 acima do rival',
+            'Bateria de 8 h (vs 9 h Lenovo)',
+            'Painel WVA (não IPS)',
+          ],
+          verdictTitle: 'VEREDITO: IDEAL PARA MULTITAREFA',
+          verdictSub: 'Vale se você precisa de 16 GB RAM e 512 GB SSD',
+          footerCta: 'SALVE ANTES DE COMPRAR SEU NOTEBOOK',
         }}
       />
     </>

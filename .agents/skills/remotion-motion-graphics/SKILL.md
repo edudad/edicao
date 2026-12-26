@@ -28,12 +28,12 @@ O estúdio fica em `d:\Projetos\edicao\studio` e importa automaticamente os toke
 3. **Encerramento Reutilizável (NÃO renderizar de novo a cada vídeo):**
    - A composição da vinheta final já existe em [OutroComparadois9x16.tsx](../../../studio/src/OutroComparadois9x16.tsx) e está pré-renderizada em `assets/outros/outro_comparadois_9x16.mp4`.
    - Renderize cada novo Short até o final do veredito e anexe a vinheta com `pipeline/concat_outro.py`.
-4. **Imagem para Feed / Capa de Reels (`1080×1350`, 4:5 — Custo Zero):**
-   - Use **[FeedPostTemplates.tsx](../../../studio/src/FeedPostTemplates.tsx)** com cores sólidas da paleta ComparaDois, logo oficial (`studio/public/brand/logo_comparadois.png`) e **rodapé unificado em todos os estilos** (`BrandFooter` com CTA + `[Logo] comparadois.com.br`, **sem repetir o texto "ComparaDois ·"**).
-   - **Escolha o estilo de acordo com o contexto do post:**
-     - `variant: 'vs-split'` (**Estilo VS Tela Dividida**): ideal para duelos/comparativos diretos lado a lado — metade esquerda clara (`#f3f6fb`), metade direita azul sólido (`#0b4a94`) e **logo oficial do ComparaDois no centro como `"VS"`**.
-     - `variant: 'alert'` (comparativo) ou `variant: 'alert-single'` (produto único) (**Estilo Alerta**): fundo azul-marinho sólido (`#0e1726`) + faixa de alerta laranja (`#ff7a1a`) — ideal quando o gancho chama atenção para diferença grande de preço, lançamento caro ou risco de escolher errado.
-     - `variant: 'pros-cons'` (**Estilo Infográfico Prós e Contras**): card claro limpo com colunas ✓ Prós / ✕ Contras + caixa de veredito — ideal para análise sincera de produto único ou guia/tutorial de recurso do site.
+4. **Imagem para Feed / Capa de Reels (`1080×1350`, 4:5 — Padrão Oficial V04 Dark Tech Showroom, Custo Zero):**
+   - Use **[FeedV04System.tsx](../../../studio/src/FeedV04System.tsx)** (substitui `FeedPostTemplates.tsx` e `InstagramPostCard.tsx` como padrão oficial): fundo escuro obsidian `#090f1a`, cards showroom com bordas de destaque (`#1d9b4a` vencedor, `#ff7a1a` alerta/rival, `#0071e3` marca), logo oficial (`studio/public/brand/logo_comparadois.png`) e **rodapé unificado em todos os estilos** (`V04Footer` com CTA + `[Logo] comparadois.com.br`, **sem repetir o texto "ComparaDois ·"**).
+   - **Escolha o estilo V04 de acordo com o contexto do post:**
+     - `variant: 'vs-showroom'` (**VS Showroom**): 2 banners largos empilhados + divisória central com o logo oficial do ComparaDois — use `photoMode: 'cover'` para fotos com cenário (carros, ambientes) e `photoMode: 'studio'` para fotos recortadas/fundo branco (celulares, notebooks).
+     - `variant: 'alert-compare'` (comparativo) ou `variant: 'alert-single'` (produto único/tutorial) (**Alerta Showroom**): cabeçalho de impacto + pílula laranja `#ff7a1a` + cards showroom de alto contraste — ideal para grande diferença de preço, lançamento caro ou dicas/tutoriais do site.
+     - `variant: 'pros-cons'` (**Infográfico Prós e Contras Showroom**): palco hero no topo + colunas escuras `✓ PRÓS` (verde) / `✕ CONTRAS` (vermelho) + faixa de veredito com logo — ideal para review sincero de produto único.
    - Registre como `<Still>` em `studio/src/Root.tsx` e renderize com `npx remotion still` em `em_producao/<slug>/instagram_post.png` (área central `1080×1080` legível).
 
 ## Comandos Principais (executar dentro de `studio/`)

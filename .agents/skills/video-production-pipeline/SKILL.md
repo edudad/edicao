@@ -75,10 +75,10 @@ Confira duração (`< 59,5s`, ideal `35s–58s`), resolução (`1080x1920`), Saf
   - **NUNCA** grave ou envie arquivos parciais/incompletos.
   - Monte e valide o pacote completo primeiro em `em_producao/<slug>/` (`<slug>` minúsculo com hífens, sem acentos):
     1. `video_shorts_<slug>.mp4` (movido de `exports/`, `< 59,5s`);
-    2. `instagram_post.png` (`1080×1350`, 4:5 via `FeedPostTemplates.tsx`, cores sólidas, rodapé unificado `[Logo] comparadois.com.br` sem texto "ComparaDois ·", área central `1080×1080` legível, `< 5 MB`), escolhendo automaticamente o melhor estilo para o contexto do post:
-       - `vs-split` (VS Tela Dividida com logo no centro) para comparativos diretos;
-       - `alert` / `alert-single` (Estilo Alerta) para ganchos de atenção/preço alto/diferença forte de valor;
-       - `pros-cons` (Infográfico Prós e Contras) para review sincero de produto único ou guia/tutorial;
+    2. `instagram_post.png` (`1080×1350`, 4:5 via **`FeedV04System.tsx`** — **Padrão Oficial V04 Dark Tech Showroom**, fundo `#090f1a`, rodapé unificado `[Logo] comparadois.com.br` sem texto "ComparaDois ·", área central `1080×1080` legível, `< 5 MB`), escolhendo automaticamente o melhor estilo V04 para o contexto do post:
+       - `vs-showroom` (2 banners showroom empilhados + divisória central com logo; `photoMode: 'cover'` para carros/cenário ou `'studio'` para celulares/notebooks) para comparativos diretos;
+       - `alert-compare` / `alert-single` (Alerta Showroom com pílula laranja `#ff7a1a`) para ganchos de atenção/preço alto/diferença forte de valor ou dicas/tutoriais;
+       - `pros-cons` (Infográfico Prós e Contras Showroom) para review sincero de produto único;
     3. `publicacao_redes.md` no formato exato do parser da agência (blocos ```` ```text ````, link limpo do `comparadois.com.br` sem UTM/encurtador, título YouTube Shorts `<= 70` chars com `#shorts`, copys para TikTok, YouTube Shorts, Instagram e opcionalmente Facebook).
   - Só quando os 3 arquivos estiverem 100% prontos e validados:
     1. Mova a pasta inteira atomicamente para `prontos_para_publicar/<slug>/`.
