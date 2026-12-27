@@ -59,6 +59,27 @@ Cada subpasta `D:\Projetos\edicao\prontos_para_publicar\<slug>\` deve conter exa
 
 ---
 
+## 3B. Modelo B — Vídeo Longo Exclusivo YouTube (`youtube_long`)
+
+Na mesma pasta `produtos_para_publicar` (`1yc2SXiNKkXACMr_5xr5LQ98XTISEonVz`), a agência detecta automaticamente pacotes de **vídeo longo horizontal** e publica **exclusivamente no YouTube** (com capa personalizada e URL `/watch?v=...`, sem `#shorts`).
+
+Cada subpasta `<slug>/` do Modelo B deve conter exatamente 3 arquivos:
+
+```text
+<slug>/
+├── video_longo_<slug>.mp4    # Vídeo horizontal 16:9 (1920×1080 ou 3840×2160, H.264 + AAC 48 kHz, > 65s)
+├── thumbnail.png             # Capa YouTube 16:9 (1280×720, < 2 MB, alto contraste) — ou thumbnail.jpg
+└── publicacao_redes.md       # Com `- **Tipo:** youtube_long` no topo e seção `## 1. YouTube (Vídeo Longo)`
+```
+
+### Formato Obrigatório do `publicacao_redes.md` (Modelo B — `youtube_long`)
+- Manter `- **Tipo:** youtube_long` no cabeçalho e usar o prefixo `video_longo_` no `.mp4`.
+- **NÃO** colocar `#shorts` no título nem na descrição.
+- Título otimizado para busca com **até 100 caracteres** e descrição com **capítulos (`⏱️ Capítulos:`)** e **link oficial limpo** do `comparadois.com.br` (sem `?utm_...` — a agência injeta `utm_source=youtube&utm_content=long_video` automaticamente).
+- Só subir a pasta `<slug>/` para o Google Drive quando todos os 3 arquivos estiverem 100% prontos.
+
+---
+
 ## 4. Formato Exato do `publicacao_redes.md`
 
 O parser da agência extrai automaticamente título, URL oficial, hashtags e textos de cada rede a partir dos blocos ```` ```text ````. **Mantenha exatamente esta estrutura de títulos e blocos:**

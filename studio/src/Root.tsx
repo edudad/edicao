@@ -19,6 +19,10 @@ import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
 import { ShortsDolphinVsTeraMotion } from './ShortsDolphinVsTeraMotion';
 import { ShortsWatchMotion } from './ShortsWatchMotion';
 import { ShortsLavaLoucasMotion } from './ShortsLavaLoucasMotion';
+import { YoutubeMelhoresCelulares2026 } from './YoutubeMelhoresCelulares2026';
+import { YoutubeCelulares2026HyperPreview } from './YoutubeCelulares2026HyperPreview';
+import { YoutubeThumbCelulares2026 } from './YoutubeThumbCelulares2026';
+import ytCelularesChapters from '../public/yt_melhores_celulares_2026/chapters.json';
 import { FeedPostTemplates } from './FeedPostTemplates';
 import { FeedDesignLab10 } from './FeedDesignLab10';
 import { FeedV04System } from './FeedV04System';
@@ -501,6 +505,28 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="YoutubeMelhoresCelulares2026"
+        component={YoutubeMelhoresCelulares2026}
+        durationInFrames={ytCelularesChapters.totalFrames30fps}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="YoutubeCelulares2026HyperPreview"
+        component={YoutubeCelulares2026HyperPreview}
+        durationInFrames={1800}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="YoutubeThumbCelulares2026"
+        component={YoutubeThumbCelulares2026}
+        width={1280}
+        height={720}
       />
       <Composition
         id="ShortsDolphinVsTera"

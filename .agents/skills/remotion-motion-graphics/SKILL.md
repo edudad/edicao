@@ -36,6 +36,20 @@ O estúdio fica em `d:\Projetos\edicao\studio` e importa automaticamente os toke
      - `variant: 'pros-cons'` (**Infográfico Prós e Contras Showroom**): palco hero no topo + colunas escuras `✓ PRÓS` (verde) / `✕ CONTRAS` (vermelho) + faixa de veredito com logo — ideal para review sincero de produto único.
    - Registre como `<Still>` em `studio/src/Root.tsx` e renderize com `npx remotion still` em `em_producao/<slug>/instagram_post.png` (área central `1080×1080` legível).
 
+## Layout Padrão Oficial de Vídeos Longos YouTube 16:9 (`1920×1080`, 30fps) — Light Tech Hiperdinâmico + Barra Lateral Conceitual
+**Referência Oficial:** Use **[YoutubeMelhoresCelulares2026.tsx](../../../studio/src/YoutubeMelhoresCelulares2026.tsx)** como modelo-base obrigatório para todos os novos vídeos longos (`7–10 min`, Modelo B `youtube_long`):
+1. **Paleta Light Tech (Clara e Tecnológica — DNA `comparadois.com.br`):**
+   - Fundo claro luminoso (`#F8FAFC → #EFF6FF`) com grid blueprint tecnológico sutil animado, orbes de brilho suave por capítulo e formas geométricas vetoriais flutuantes.
+   - Cards brancos elevados (`#FFFFFF`, sombras suaves, bordas de destaque coloridas) com tipografia escura de altíssimo contraste (`#0F172A`), azul elétrico (`#2563EB`), verde esmeralda (`#16A34A`), âmbar (`#D97706`), vermelho alerta (`#DC2626`) e roxo (`#7C3AED`).
+2. **Edição Hiperdinâmica (Cortes a cada 4–12s sincronizados ao Whisper):**
+   - Nunca deixar telas estáticas longas; dividir cada capítulo em múltiplos *beats* rápidos com transições `zoom/slide/drop`, leve movimento de câmera contínuo, ilustrações vetoriais SVG customizadas, gráficos de barras animados, contadores, cards showroom flutuantes e janela ao vivo do comparador `comparadois.com.br`.
+   - **Legenda Cinética Sincronizada** em pílula escura de alto contraste no rodapé (`voice_full.words.json`) destacando a palavra ativa em `#4ADE80`.
+3. **Barra Lateral Direita Conceitual e Expansível (`ConceptualRightRail`):**
+   - Trilho vertical limpo e minimalista (`width: 148px`, sem poluição textual nem contador numérico de segundos) conectando todos os capítulos em medalhões circulares com ícones vetoriais exclusivos.
+   - O capítulo **ativo** se expande suavemente (*accordion spring*) revelando um **anel circular de tempo restante** envolvendo o **ícone vetorial** daquele tema + rótulo curto (`1–2` palavras); capítulos concluídos recolhem com o selo azul `✓`.
+4. **Thumbnail YouTube 16:9 (`1280×720`, `< 2 MB`):**
+   - Renderizada via `<Still>` no Remotion (ex.: `YoutubeThumbCelulares2026.tsx`) com título grande de alto contraste e fotos reais dos produtos.
+
 ## Comandos Principais (executar dentro de `studio/`)
 - **Preview interativo:** `npm run dev`
 - **Renderizar vídeo principal (sem outro):**

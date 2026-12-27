@@ -78,12 +78,15 @@ Confira duração (`< 59,5s`, ideal `35s–58s`), resolução (`1080x1920`), Saf
 - **Após aprovação do usuário (Entrega Atômica Local + Google Drive — Agência 24/7):**
   - **NUNCA** grave ou envie arquivos parciais/incompletos.
   - Monte e valide o pacote completo primeiro em `em_producao/<slug>/` (`<slug>` minúsculo com hífens, sem acentos):
-    1. `video_shorts_<slug>.mp4` (movido de `exports/`, `< 59,5s`);
-    2. `instagram_post.png` (`1080×1350`, 4:5 via **`FeedV04System.tsx`** — **Padrão Oficial V04 Dark Tech Showroom**, fundo `#090f1a`, rodapé unificado `[Logo] comparadois.com.br` sem texto "ComparaDois ·", área central `1080×1080` legível, `< 5 MB`), escolhendo automaticamente o melhor estilo V04 para o contexto do post:
-       - `vs-showroom` (2 banners showroom empilhados + divisória central com logo; `photoMode: 'cover'` para carros/cenário ou `'studio'` para celulares/notebooks) para comparativos diretos;
-       - `alert-compare` / `alert-single` (Alerta Showroom com pílula laranja `#ff7a1a`) para ganchos de atenção/preço alto/diferença forte de valor ou dicas/tutoriais;
-       - `pros-cons` (Infográfico Prós e Contras Showroom) para review sincero de produto único;
-    3. `publicacao_redes.md` no formato exato do parser da agência (blocos ```` ```text ````, link limpo do `comparadois.com.br` sem UTM/encurtador, título YouTube Shorts `<= 70` chars com `#shorts`, copys para TikTok, YouTube Shorts, Instagram e opcionalmente Facebook).
+    - **Modelo A (Vídeo Curto Multi-Redes):**
+      1. `video_shorts_<slug>.mp4` (movido de `exports/`, `< 59,5s`);
+      2. `instagram_post.png` (`1080×1350`, 4:5 via **`FeedV04System.tsx`** — **Padrão Oficial V04 Dark Tech Showroom**, fundo `#090f1a`, rodapé unificado `[Logo] comparadois.com.br` sem texto "ComparaDois ·", área central `1080×1080` legível, `< 5 MB`), escolhendo automaticamente o melhor estilo V04 para o contexto do post (`vs-showroom`, `alert-compare`/`alert-single` ou `pros-cons`);
+      3. `publicacao_redes.md` no formato exato do parser da agência (blocos ```` ```text ````, link limpo do `comparadois.com.br` sem UTM/encurtador, título YouTube Shorts `<= 70` chars com `#shorts`, copys para TikTok, YouTube Shorts, Instagram e opcionalmente Facebook).
+    - **Modelo B (Vídeo Longo Exclusivo YouTube — `youtube_long`):**
+      - **Visual Oficial Obrigatório (`YoutubeMelhoresCelulares2026.tsx`):** estética **Light Tech Hiperdinâmica** (fundo claro tecnológico `#F8FAFC → #EFF6FF` com grid blueprint, cards brancos elevados, cortes rápidos sincronizados palavra por palavra via Whisper, vetores animados, comparador ao vivo do site, legenda cinética no rodapé e **barra lateral direita conceitual expansível** com ícones vetoriais + anel circular de progresso no tema ativo, sem contador textual de segundos).
+      1. `video_longo_<slug>.mp4` (`1920×1080` 16:9, H.264 + AAC 48 kHz, `> 65s`, ideal `7–10 min`);
+      2. `thumbnail.png` (`1280×720` 16:9, `< 2 MB`);
+      3. `publicacao_redes.md` com `- **Tipo:** youtube_long`, seção `## 1. YouTube (Vídeo Longo)`, título até 100 chars **SEM `#shorts`**, capítulos/timestamps e link limpo do `comparadois.com.br`.
   - Só quando os 3 arquivos estiverem 100% prontos e validados:
     1. Mova a pasta inteira atomicamente para `prontos_para_publicar/<slug>/`.
     2. Faça o upload da subpasta `<slug>/` completa para **`produtos_para_publicar` no Google Drive** (`1yc2SXiNKkXACMr_5xr5LQ98XTISEonVz`) via `gdrive` CLI para que a agência 24/7 publique automaticamente nas 4 redes.
