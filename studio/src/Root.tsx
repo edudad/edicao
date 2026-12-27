@@ -19,6 +19,9 @@ import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
 import { ShortsDolphinVsTeraMotion } from './ShortsDolphinVsTeraMotion';
 import { ShortsWatchMotion } from './ShortsWatchMotion';
 import { ShortsLavaLoucasMotion } from './ShortsLavaLoucasMotion';
+import { ShortsVentiladorMotion } from './ShortsVentiladorMotion';
+import { ShortsTvOledMotion } from './ShortsTvOledMotion';
+import { InstagramVentiladorV04 } from './InstagramVentiladorV04';
 import { YoutubeMelhoresCelulares2026 } from './YoutubeMelhoresCelulares2026';
 import { YoutubeCelulares2026HyperPreview } from './YoutubeCelulares2026HyperPreview';
 import { YoutubeThumbCelulares2026 } from './YoutubeThumbCelulares2026';
@@ -505,6 +508,59 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="ShortsVentiladorMotion"
+        component={ShortsVentiladorMotion}
+        durationInFrames={1465}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ShortsTvOledMotion"
+        component={ShortsTvOledMotion}
+        durationInFrames={1523}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Still
+        id="InstagramVentiladorV04"
+        component={InstagramVentiladorV04}
+        width={1080}
+        height={1350}
+      />
+      <Still
+        id="InstagramTvOledVsSamsung"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert-compare' as const,
+          eyebrow: 'DUELO OLED 55" 4K · TV',
+          headline: 'NÃO PAGUE O DOBRO!',
+          alertPill: 'DIFERENÇA DE R$ 4.214',
+          left: {
+            pill: '⚡ 3 DE 4 SPECS',
+            name: 'LG OLED evo C4',
+            price: 'R$ 9.840',
+            imageFile: 'lg_oled_vs_samsung_oled/lg_oled_c4.webp',
+            photoMode: 'studio' as const,
+            bullets: ['OLED evo 144 Hz + Dolby Vision', 'Som 40 W (2×) · 3 USB'],
+          },
+          right: {
+            pill: '🏆 MENOR PREÇO · -43%',
+            name: 'Samsung S85H',
+            price: 'R$ 5.626',
+            imageFile: 'lg_oled_vs_samsung_oled/samsung_oled_s85h.webp',
+            photoMode: 'studio' as const,
+            highlightPill: '43% MAIS BARATA · NOTA 8,9/10',
+            subNote: 'OLED 4K 120 Hz · 4 HDMI · 13 kg',
+          },
+          questionBanner: 'AS DUAS SÃO OLED 4K 55": VALE PAGAR R$ 4.214 A MAIS?',
+          footerCta: 'COMENTE: QUAL VOCÊ COLOCAVA NA SALA?',
+        }}
       />
       <Composition
         id="YoutubeMelhoresCelulares2026"
