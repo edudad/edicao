@@ -18,6 +18,7 @@ import { ShortsCompareVector } from './ShortsCompareVector';
 import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
 import { ShortsDolphinVsTeraMotion } from './ShortsDolphinVsTeraMotion';
 import { ShortsWatchMotion } from './ShortsWatchMotion';
+import { ShortsLavaLoucasMotion } from './ShortsLavaLoucasMotion';
 import { FeedPostTemplates } from './FeedPostTemplates';
 import { FeedDesignLab10 } from './FeedDesignLab10';
 import { FeedV04System } from './FeedV04System';
@@ -494,6 +495,14 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="ShortsLavaLoucasMotion"
+        component={ShortsLavaLoucasMotion}
+        durationInFrames={1460}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="ShortsDolphinVsTera"
         component={ShortsCompareVector}
         durationInFrames={1487}
@@ -882,6 +891,37 @@ export const RemotionRoot: React.FC = () => {
             accent: 'blue' as const,
           },
           footerCta: 'TELA APPLE OU 13 DIAS DE BATERIA NO GARMIN?',
+        }}
+      />
+      <Still
+        id="InstagramBrastempVsElectrolux"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert-compare' as const,
+          eyebrow: 'GUIA DE COMPRA · LAVA-LOUÇAS 8 SERVIÇOS',
+          headline: 'NÃO COMPRE A ERRADA!',
+          alertPill: 'ELECTROLUX VENCE 4×0 E CUSTA -R$ 149',
+          left: {
+            pill: '🍽️ 51 CM LARGURA',
+            name: 'Brastemp BLF08BB',
+            price: 'R$ 1.804',
+            imageFile: 'brastemp_vs_electrolux/brastemp_blf08bb.webp',
+            photoMode: 'studio' as const,
+            bullets: ['5 programas · 50 dB · 8,5 L', 'Nota 7,8/10 · 4 cm mais estreita'],
+          },
+          right: {
+            pill: '🏆 VENCE 4×0 · -8% PREÇO',
+            name: 'Electrolux LB08E',
+            price: 'R$ 1.655',
+            imageFile: 'brastemp_vs_electrolux/electrolux_lb08e.webp',
+            photoMode: 'studio' as const,
+            highlightPill: 'NOTA 9,4/10 · 7 PROGRAMAS',
+            subNote: 'Higienizar + 46 dB + 0,74 kWh',
+          },
+          questionBanner: 'MAIS RECURSOS E R$ 149 MAIS BARATA: QUAL VOCÊ LEVA?',
+          footerCta: 'LEIA A LEGENDA ANTES DE DECIDIR',
         }}
       />
       <Still
