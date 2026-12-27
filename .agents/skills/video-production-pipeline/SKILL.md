@@ -86,7 +86,7 @@ Confira duração (`< 59,5s`, ideal `35s–58s`), resolução (`1080x1920`), Saf
       - **Visual Oficial Obrigatório (`YoutubeMelhoresCelulares2026.tsx`):** estética **Light Tech Hiperdinâmica** (fundo claro tecnológico `#F8FAFC → #EFF6FF` com grid blueprint, cards brancos elevados, cortes rápidos sincronizados palavra por palavra via Whisper, vetores animados, comparador ao vivo do site, legenda cinética no rodapé e **barra lateral direita conceitual expansível** com ícones vetoriais + anel circular de progresso no tema ativo, sem contador textual de segundos).
       1. `video_longo_<slug>.mp4` (`1920×1080` 16:9, H.264 + AAC 48 kHz, `> 65s`, ideal `7–10 min`);
       2. `thumbnail.png` (`1280×720` 16:9, `< 2 MB`);
-      3. `publicacao_redes.md` com `- **Tipo:** youtube_long`, seção `## 1. YouTube (Vídeo Longo)`, título até 100 chars **SEM `#shorts`**, capítulos/timestamps e link limpo do `comparadois.com.br`.
+      3. `publicacao_redes.md` com `- **Tipo:** youtube_long`, `- **Link do artigo:** https://comparadois.com.br/artigos/<slug-do-artigo>` (sempre que o vídeo longo for baseado em um artigo, para a agência preencher automaticamente a coluna `youtube_url` no site), seção `## 1. YouTube (Vídeo Longo)`, título até 100 chars **SEM `#shorts`**, capítulos/timestamps e link limpo do `comparadois.com.br`.
   - Só quando os 3 arquivos estiverem 100% prontos e validados:
     1. Mova a pasta inteira atomicamente para `prontos_para_publicar/<slug>/`.
     2. Faça o upload da subpasta `<slug>/` completa para **`produtos_para_publicar` no Google Drive** (`1yc2SXiNKkXACMr_5xr5LQ98XTISEonVz`) via `gdrive` CLI para que a agência 24/7 publique automaticamente nas 4 redes.

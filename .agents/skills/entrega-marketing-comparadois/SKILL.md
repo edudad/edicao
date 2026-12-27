@@ -74,6 +74,7 @@ Cada subpasta `<slug>/` do Modelo B deve conter exatamente 3 arquivos:
 
 ### Formato Obrigatório do `publicacao_redes.md` (Modelo B — `youtube_long`)
 - Manter `- **Tipo:** youtube_long` no cabeçalho e usar o prefixo `video_longo_` no `.mp4`.
+- **Vídeos longos baseados em artigos do site:** incluir obrigatoriamente a linha `- **Link do artigo:** https://comparadois.com.br/artigos/<slug-do-artigo>` (URL limpa, sem `?utm_...`) no cabeçalho do `publicacao_redes.md` e também na descrição do YouTube — assim a agência preenche automaticamente a coluna `youtube_url` do artigo no site ComparaDois após publicar.
 - **NÃO** colocar `#shorts` no título nem na descrição.
 - Título otimizado para busca com **até 100 caracteres** e descrição com **capítulos (`⏱️ Capítulos:`)** e **link oficial limpo** do `comparadois.com.br` (sem `?utm_...` — a agência injeta `utm_source=youtube&utm_content=long_video` automaticamente).
 - Só subir a pasta `<slug>/` para o Google Drive quando todos os 3 arquivos estiverem 100% prontos.
