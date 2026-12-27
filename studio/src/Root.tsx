@@ -17,6 +17,7 @@ import { ShortsIphone17VsProVector } from './ShortsIphone17VsProVector';
 import { ShortsCompareVector } from './ShortsCompareVector';
 import { ShortsTutorialAlertaPreco } from './ShortsTutorialAlertaPreco';
 import { ShortsDolphinVsTeraMotion } from './ShortsDolphinVsTeraMotion';
+import { ShortsWatchMotion } from './ShortsWatchMotion';
 import { FeedPostTemplates } from './FeedPostTemplates';
 import { FeedDesignLab10 } from './FeedDesignLab10';
 import { FeedV04System } from './FeedV04System';
@@ -485,6 +486,14 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="ShortsWatchMotion"
+        component={ShortsWatchMotion}
+        durationInFrames={1532}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="ShortsDolphinVsTera"
         component={ShortsCompareVector}
         durationInFrames={1487}
@@ -840,6 +849,39 @@ export const RemotionRoot: React.FC = () => {
             accent: 'orange' as const,
           },
           footerCta: 'QUAL VOCÊ COLOCAVA NA GARAGEM?',
+        }}
+      />
+      <Still
+        id="InstagramAppleWatchVsGarmin"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'vs-showroom' as const,
+          eyebrow: 'COMPARATIVO DIRETO · SMARTWATCH',
+          title: 'Apple Watch vs Garmin',
+          cornerBadgeTop: 'ECONOMIA',
+          cornerBadgeValue: '-18%',
+          centerDividerLabel: 'DUELO SMARTWATCHES',
+          topItem: {
+            pill: '🏆 CUSTO-BENEFÍCIO · NOTA 8,4/10',
+            name: 'Garmin Forerunner 265',
+            price: 'R$ 2.607',
+            specs: '13 dias de bateria · 30 esportes · Android e iOS',
+            imageFile: 'apple_watch_vs_garmin/garmin_265.webp',
+            photoMode: 'studio' as const,
+            accent: 'green' as const,
+          },
+          bottomItem: {
+            pill: '⌚ 5 DE 7 SPECS · NOTA 7,6/10',
+            name: 'Apple Watch Series 10',
+            price: 'R$ 3.197',
+            specs: 'Tela 1,96" · 2.000 nits · ECG · 18 h bateria',
+            imageFile: 'apple_watch_vs_garmin/apple_watch_s10.webp',
+            photoMode: 'studio' as const,
+            accent: 'blue' as const,
+          },
+          footerCta: 'TELA APPLE OU 13 DIAS DE BATERIA NO GARMIN?',
         }}
       />
       <Still
