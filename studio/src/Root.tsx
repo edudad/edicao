@@ -25,7 +25,10 @@ import { InstagramVentiladorV04 } from './InstagramVentiladorV04';
 import { YoutubeMelhoresCelulares2026 } from './YoutubeMelhoresCelulares2026';
 import { YoutubeCelulares2026HyperPreview } from './YoutubeCelulares2026HyperPreview';
 import { YoutubeThumbCelulares2026 } from './YoutubeThumbCelulares2026';
+import { YoutubeMelhoresClimatizadores2027 } from './YoutubeMelhoresClimatizadores2027';
+import { YoutubeThumbClimatizadores2027 } from './YoutubeThumbClimatizadores2027';
 import ytCelularesChapters from '../public/yt_melhores_celulares_2026/chapters.json';
+import ytClimatizadoresChapters from '../public/yt_melhores_climatizadores_2027/chapters.json';
 import { FeedPostTemplates } from './FeedPostTemplates';
 import { FeedDesignLab10 } from './FeedDesignLab10';
 import { FeedV04System } from './FeedV04System';
@@ -581,6 +584,20 @@ export const RemotionRoot: React.FC = () => {
       <Still
         id="YoutubeThumbCelulares2026"
         component={YoutubeThumbCelulares2026}
+        width={1280}
+        height={720}
+      />
+      <Composition
+        id="YoutubeMelhoresClimatizadores2027"
+        component={YoutubeMelhoresClimatizadores2027}
+        durationInFrames={ytClimatizadoresChapters.totalFrames30fps}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="YoutubeThumbClimatizadores2027"
+        component={YoutubeThumbClimatizadores2027}
         width={1280}
         height={720}
       />
