@@ -21,7 +21,9 @@ import { ShortsWatchMotion } from './ShortsWatchMotion';
 import { ShortsLavaLoucasMotion } from './ShortsLavaLoucasMotion';
 import { ShortsVentiladorMotion } from './ShortsVentiladorMotion';
 import { ShortsTvOledMotion } from './ShortsTvOledMotion';
+import { ShortsVentiladorPasMotion } from './ShortsVentiladorPasMotion';
 import { InstagramVentiladorV04 } from './InstagramVentiladorV04';
+import { InstagramVentiladorPasV04 } from './InstagramVentiladorPasV04';
 import { YoutubeMelhoresCelulares2026 } from './YoutubeMelhoresCelulares2026';
 import { YoutubeCelulares2026HyperPreview } from './YoutubeCelulares2026HyperPreview';
 import { YoutubeThumbCelulares2026 } from './YoutubeThumbCelulares2026';
@@ -528,9 +530,23 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition
+        id="ShortsVentiladorPasMotion"
+        component={ShortsVentiladorPasMotion}
+        durationInFrames={1487}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Still
         id="InstagramVentiladorV04"
         component={InstagramVentiladorV04}
+        width={1080}
+        height={1350}
+      />
+      <Still
+        id="InstagramVentiladorPasV04"
+        component={InstagramVentiladorPasV04}
         width={1080}
         height={1350}
       />
