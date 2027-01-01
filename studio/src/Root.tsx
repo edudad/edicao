@@ -22,6 +22,8 @@ import { ShortsLavaLoucasMotion } from './ShortsLavaLoucasMotion';
 import { ShortsVentiladorMotion } from './ShortsVentiladorMotion';
 import { ShortsTvOledMotion } from './ShortsTvOledMotion';
 import { ShortsVentiladorPasMotion } from './ShortsVentiladorPasMotion';
+import { ShortsVentiladorVet6Motion } from './ShortsVentiladorVet6Motion';
+import { ShortsTabletMotion } from './ShortsTabletMotion';
 import { InstagramVentiladorV04 } from './InstagramVentiladorV04';
 import { InstagramVentiladorPasV04 } from './InstagramVentiladorPasV04';
 import { YoutubeMelhoresCelulares2026 } from './YoutubeMelhoresCelulares2026';
@@ -537,6 +539,86 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="ShortsVentiladorVet6Motion"
+        component={ShortsVentiladorVet6Motion}
+        durationInFrames={1465}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ShortsTabletMotion"
+        component={ShortsTabletMotion}
+        durationInFrames={1486}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Still
+        id="InstagramVentiladorVet6"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'alert-compare' as const,
+          eyebrow: 'GUIA DE COMPRA · VENTILADOR COLUNA 40 CM',
+          headline: 'NÃO PAGUE O DOBRO!',
+          alertPill: 'DIFERENÇA DE R$ 337 (-53%)',
+          left: {
+            pill: '🤫 25 dB · MOTOR DC 32 W',
+            name: 'Arno Silence VET6',
+            price: 'R$ 635',
+            imageFile: 'arno_vet6_vs_mondial_vtx/arno_vet6.webp',
+            photoMode: 'studio' as const,
+            bullets: ['5 de 6 specs · 8 velocidades', 'Controle remoto + Timer + Bivolt'],
+          },
+          right: {
+            pill: '🏆 MENOR PREÇO · -53%',
+            name: 'Mondial VTX 8P',
+            price: 'R$ 298',
+            imageFile: 'arno_vet6_vs_mondial_vtx/mondial_vtx.webp',
+            photoMode: 'studio' as const,
+            highlightPill: '53% MAIS BARATO · NOTA 7,0/10',
+            subNote: '8 pás · 78 m³/min · 5,8 kg',
+          },
+          questionBanner: 'SILÊNCIO DE 25 dB OU ECONOMIZAR R$ 337?',
+          footerCta: 'COMENTE: QUAL SALVA O SEU VERÃO?',
+        }}
+      />
+      <Still
+        id="InstagramTabletIpadVsS9Fe"
+        component={FeedV04System}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          variant: 'vs-showroom' as const,
+          eyebrow: 'MELHOR TABLET 2026 · 10,9"',
+          title: 'iPad 10 vs Tab S9 FE',
+          cornerBadgeTop: 'DIFERENÇA',
+          cornerBadgeValue: 'R$ 5',
+          centerDividerLabel: 'MESMO PREÇO · 5 × 4',
+          topItem: {
+            pill: '🏆 CUSTO-BENEFÍCIO · NOTA 9,0/10',
+            name: 'Galaxy Tab S9 FE',
+            price: 'R$ 3.699',
+            specs: '90 Hz · 6 GB RAM · 128 GB · 8.000 mAh',
+            imageFile: 'ipad10_vs_tabs9fe/tab_s9_fe.webp',
+            photoMode: 'studio' as const,
+            accent: 'green' as const,
+          },
+          bottomItem: {
+            pill: '🍎 CHIP A14 BIONIC · iPadOS',
+            name: 'Apple iPad 10ª Ger.',
+            price: 'R$ 3.704',
+            specs: '800k AnTuTu · 12 MP · 477 g · 64 GB',
+            imageFile: 'ipad10_vs_tabs9fe/ipad_10.webp',
+            photoMode: 'studio' as const,
+            accent: 'blue' as const,
+          },
+          footerCta: 'COMENTE: IPAD OU ANDROID?',
+        }}
       />
       <Still
         id="InstagramVentiladorV04"
